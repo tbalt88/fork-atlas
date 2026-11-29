@@ -12,10 +12,10 @@
     "full_name": "OpenWhispr/openwhispr",
     "url": "https://github.com/OpenWhispr/openwhispr",
     "description": "Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud models (BYOK). Privacy-first and available cross-platform.",
-    "stars": 12356,
-    "forks": 1650,
+    "stars": 12403,
+    "forks": 1660,
     "watchers": 26,
-    "open_issues": 518,
+    "open_issues": 522,
     "language": "JavaScript",
     "topics": [
       "ai",
@@ -44,7 +44,7 @@
   },
   "meta": {
     "discovered_at": "2026-11-25T17:19:18Z",
-    "metadata_refreshed_at": "2026-11-28T15:37:49Z",
+    "metadata_refreshed_at": "2026-11-29T15:38:57Z",
     "actions_checked_at": null,
     "signals": [],
     "languages": {}

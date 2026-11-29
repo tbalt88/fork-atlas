@@ -15,10 +15,10 @@
     "full_name": "Kilo-Org/kilocode",
     "url": "https://github.com/Kilo-Org/kilocode",
     "description": "Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open source coding agent.",
-    "stars": 28149,
-    "forks": 3406,
+    "stars": 28154,
+    "forks": 3411,
     "watchers": 115,
-    "open_issues": 1003,
+    "open_issues": 1010,
     "language": "TypeScript",
     "topics": [
       "ai",
@@ -38,13 +38,13 @@
     "homepage": "https://kilo.ai/",
     "default_branch": "main",
     "created_at": "2025-03-10T15:34:26Z",
-    "pushed_at": "2026-11-28T13:46:13Z",
+    "pushed_at": "2026-11-29T06:10:49Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:23Z",
-    "metadata_refreshed_at": "2026-11-28T15:39:42Z",
+    "metadata_refreshed_at": "2026-11-29T15:40:05Z",
     "signals": [
       "gh-actions"
     ],

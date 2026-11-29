@@ -15,7 +15,7 @@
     "full_name": "adithya-s-k/omniparse",
     "url": "https://github.com/adithya-s-k/omniparse",
     "description": "Ingest, parse, and optimize any data format ➡️ from documents to multimedia ➡️ for enhanced compatibility with GenAI frameworks",
-    "stars": 7939,
+    "stars": 7942,
     "forks": 669,
     "watchers": 47,
     "open_issues": 75,
@@ -40,7 +40,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:32Z",
-    "metadata_refreshed_at": "2026-11-28T15:39:52Z",
+    "metadata_refreshed_at": "2026-11-29T15:40:11Z",
     "signals": [
       "docker",
       "gh-actions",

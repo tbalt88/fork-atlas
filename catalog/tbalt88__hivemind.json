@@ -15,7 +15,7 @@
     "full_name": "activeloopai/hivemind",
     "url": "https://github.com/activeloopai/hivemind",
     "description": "Hivemind turns your traces into reusable skills across agents",
-    "stars": 1660,
+    "stars": 1664,
     "forks": 112,
     "watchers": 9,
     "open_issues": 131,
@@ -50,7 +50,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:11:51Z",
-    "metadata_refreshed_at": "2026-11-28T15:39:01Z",
+    "metadata_refreshed_at": "2026-11-29T15:39:39Z",
     "signals": [
       "claude-skill",
       "gh-actions",

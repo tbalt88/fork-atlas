@@ -15,10 +15,10 @@
     "full_name": "rasbt/LLMs-from-scratch",
     "url": "https://github.com/rasbt/LLMs-from-scratch",
     "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
-    "stars": 109176,
-    "forks": 16876,
-    "watchers": 873,
-    "open_issues": 5,
+    "stars": 109266,
+    "forks": 16881,
+    "watchers": 875,
+    "open_issues": 8,
     "language": "Jupyter Notebook",
     "topics": [
       "ai",
@@ -51,7 +51,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:14:27Z",
-    "metadata_refreshed_at": "2026-11-28T15:41:51Z",
+    "metadata_refreshed_at": "2026-11-29T15:41:21Z",
     "signals": [
       "gh-actions"
     ],
