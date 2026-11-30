@@ -15,10 +15,10 @@
     "full_name": "Agent-Field/agentfield",
     "url": "https://github.com/Agent-Field/agentfield",
     "description": "Build, run and scale AI agents like API and microservices",
-    "stars": 2674,
-    "forks": 451,
+    "stars": 2673,
+    "forks": 453,
     "watchers": 15,
-    "open_issues": 52,
+    "open_issues": 53,
     "language": "Go",
     "topics": [
       "agent",
@@ -52,7 +52,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:09Z",
-    "metadata_refreshed_at": "2026-11-29T15:40:32Z",
+    "metadata_refreshed_at": "2026-11-30T19:26:23Z",
     "signals": [
       "claude-md",
       "gh-actions",

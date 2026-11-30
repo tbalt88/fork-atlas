@@ -15,7 +15,7 @@
     "full_name": "yee-yore/DorkAgent",
     "url": "https://github.com/yee-yore/DorkAgent",
     "description": "🤖 LLM-powered agent for automated Google Dorking in bug hunting & pentesting.",
-    "stars": 342,
+    "stars": 341,
     "forks": 55,
     "watchers": 4,
     "open_issues": 1,
@@ -43,7 +43,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T14:00:22Z",
-    "metadata_refreshed_at": "2026-11-29T15:39:32Z",
+    "metadata_refreshed_at": "2026-11-30T19:24:48Z",
     "signals": [
       "claude-md"
     ],

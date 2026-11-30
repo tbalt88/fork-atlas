@@ -14,11 +14,11 @@
   "upstream": {
     "full_name": "beenuar/AiSOC",
     "url": "https://github.com/beenuar/AiSOC",
-    "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, MIT licensed. Ships an MCP server for Claude, Cursor and Continue.",
-    "stars": 8522,
-    "forks": 910,
+    "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.",
+    "stars": 8638,
+    "forks": 918,
     "watchers": 366,
-    "open_issues": 2,
+    "open_issues": 3,
     "language": "Python",
     "topics": [
       "agentic-ai",
@@ -42,17 +42,17 @@
       "threat-detection",
       "threat-intelligence"
     ],
-    "license": "MIT",
+    "license": "AGPL-3.0",
     "homepage": "https://beenuar.github.io/AiSOC/",
     "default_branch": "main",
     "created_at": "2026-05-02T03:30:19Z",
-    "pushed_at": "2026-11-29T10:33:06Z",
+    "pushed_at": "2026-11-30T18:50:14Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:11:56Z",
-    "metadata_refreshed_at": "2026-11-29T15:39:44Z",
+    "metadata_refreshed_at": "2026-11-30T19:25:05Z",
     "signals": [
       "docker",
       "gh-actions",

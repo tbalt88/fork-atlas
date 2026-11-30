@@ -12,10 +12,10 @@
     "full_name": "Billionmail/BillionMail",
     "url": "https://github.com/Billionmail/BillionMail",
     "description": "BillionMail gives you open-source MailServer, NewsLetter,  Email Marketing — fully self-hosted, dev-friendly, and free from monthly fees. Join the discord: https://discord.gg/asfXzBUhZr",
-    "stars": 16504,
-    "forks": 1840,
+    "stars": 16510,
+    "forks": 1841,
     "watchers": 65,
-    "open_issues": 261,
+    "open_issues": 262,
     "language": "Go",
     "topics": [
       "dovecot",
@@ -40,7 +40,7 @@
   },
   "meta": {
     "discovered_at": "2026-10-31T12:41:12Z",
-    "metadata_refreshed_at": "2026-11-29T15:39:03Z",
+    "metadata_refreshed_at": "2026-11-30T19:24:01Z",
     "actions_checked_at": null,
     "signals": [],
     "languages": {}

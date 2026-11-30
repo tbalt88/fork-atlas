@@ -15,10 +15,10 @@
     "full_name": "OpenMontageInc/OpenMontage",
     "url": "https://github.com/OpenMontageInc/OpenMontage",
     "description": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.",
-    "stars": 84236,
-    "forks": 11495,
-    "watchers": 418,
-    "open_issues": 363,
+    "stars": 84546,
+    "forks": 11534,
+    "watchers": 419,
+    "open_issues": 366,
     "language": "Python",
     "topics": [
       "agent",
@@ -51,7 +51,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:20Z",
-    "metadata_refreshed_at": "2026-11-29T15:40:03Z",
+    "metadata_refreshed_at": "2026-11-30T19:25:37Z",
     "signals": [
       "claude-skill"
     ],

@@ -15,9 +15,9 @@
     "full_name": "ultraworkers/claw-code",
     "url": "https://github.com/ultraworkers/claw-code",
     "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
-    "stars": 194702,
-    "forks": 107016,
-    "watchers": 1842,
+    "stars": 194691,
+    "forks": 106993,
+    "watchers": 1841,
     "open_issues": 5,
     "language": "Rust",
     "topics": [],
@@ -31,7 +31,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:36Z",
-    "metadata_refreshed_at": "2026-11-29T15:40:14Z",
+    "metadata_refreshed_at": "2026-11-30T19:25:55Z",
     "signals": [
       "claude-md",
       "docker",

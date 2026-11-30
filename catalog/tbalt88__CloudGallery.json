@@ -15,7 +15,7 @@
     "full_name": "AKS-Labs/CloudGallery",
     "url": "https://github.com/AKS-Labs/CloudGallery",
     "description": "CloudGallery is an Android app that lets you instantly back up all your images to Telegram using Bot API — simple, Secure, and infinite.",
-    "stars": 477,
+    "stars": 478,
     "forks": 57,
     "watchers": 7,
     "open_issues": 18,
@@ -38,7 +38,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:52Z",
-    "metadata_refreshed_at": "2026-11-29T15:40:59Z",
+    "metadata_refreshed_at": "2026-11-30T19:27:08Z",
     "signals": [
       "gh-actions"
     ],
