@@ -15,10 +15,10 @@
     "full_name": "microsoft/power-platform-skills",
     "url": "https://github.com/microsoft/power-platform-skills",
     "description": "A plugin marketplace for GitHub Copilot and other AI agents that provides Power Platform development plugins, including reusable skills, agents, and commands for building and deploying solutions.",
-    "stars": 1201,
-    "forks": 243,
+    "stars": 1205,
+    "forks": 242,
     "watchers": 15,
-    "open_issues": 199,
+    "open_issues": 201,
     "language": "JavaScript",
     "topics": [
       "claude-code-plugin",
@@ -33,13 +33,13 @@
     "homepage": "https://microsoft.github.io/power-platform-skills/",
     "default_branch": "main",
     "created_at": "2026-01-21T18:25:14Z",
-    "pushed_at": "2026-11-30T17:10:06Z",
+    "pushed_at": "2026-12-02T01:39:44Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:07Z",
-    "metadata_refreshed_at": "2026-11-30T19:25:22Z",
+    "metadata_refreshed_at": "2026-12-02T02:50:27Z",
     "signals": [
       "claude-md",
       "gh-actions"

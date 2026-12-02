@@ -15,8 +15,8 @@
     "full_name": "RockxyApp/Rockxy",
     "url": "https://github.com/RockxyApp/Rockxy",
     "description": "Open-source native macOS HTTP debugging proxy — intercept HTTPS, inspect APIs, mock responses, debug WebSocket & GraphQL. Community-driven. For developers, by developers.",
-    "stars": 1529,
-    "forks": 94,
+    "stars": 1530,
+    "forks": 98,
     "watchers": 4,
     "open_issues": 85,
     "language": "Swift",
@@ -52,7 +52,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:11:50Z",
-    "metadata_refreshed_at": "2026-11-30T19:24:59Z",
+    "metadata_refreshed_at": "2026-12-02T02:50:04Z",
     "signals": [
       "gh-actions",
       "make"

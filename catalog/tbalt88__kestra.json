@@ -15,10 +15,10 @@
     "full_name": "kestra-io/kestra",
     "url": "https://github.com/kestra-io/kestra",
     "description": "Orchestrate everything, everywhere. The open-source control plane for workflows across data, infrastructure, business processes and AI agents. Declarative YAML, event-driven, any language, Git-versioned, scalable to millions of executions.",
-    "stars": 30403,
-    "forks": 3564,
+    "stars": 30419,
+    "forks": 3569,
     "watchers": 164,
-    "open_issues": 616,
+    "open_issues": 629,
     "language": "Java",
     "topics": [
       "ai-agents",
@@ -46,13 +46,13 @@
     "homepage": "https://go.kestra.io/home",
     "default_branch": "develop",
     "created_at": "2019-08-24T13:56:15Z",
-    "pushed_at": "2026-11-30T17:33:50Z",
+    "pushed_at": "2026-12-01T19:26:39Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:11:56Z",
-    "metadata_refreshed_at": "2026-11-30T19:25:04Z",
+    "metadata_refreshed_at": "2026-12-02T02:50:10Z",
     "signals": [
       "claude-md",
       "docker",
