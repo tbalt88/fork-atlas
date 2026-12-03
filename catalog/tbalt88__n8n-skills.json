@@ -15,10 +15,10 @@
     "full_name": "czlonkowski/n8n-skills",
     "url": "https://github.com/czlonkowski/n8n-skills",
     "description": "n8n skillset for Claude Code to build flawless n8n workflows",
-    "stars": 6746,
-    "forks": 1099,
+    "stars": 6753,
+    "forks": 1101,
     "watchers": 64,
-    "open_issues": 21,
+    "open_issues": 22,
     "language": "Shell",
     "topics": [
       "ai-agents",
@@ -35,7 +35,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:38Z",
-    "metadata_refreshed_at": "2026-12-02T02:52:00Z",
+    "metadata_refreshed_at": "2026-12-03T07:40:44Z",
     "signals": [
       "claude-md",
       "claude-skill"

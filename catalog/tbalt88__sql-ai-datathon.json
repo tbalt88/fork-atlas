@@ -16,7 +16,7 @@
     "url": "https://github.com/microsoft/sql-ai-datathon",
     "description": null,
     "stars": 28,
-    "forks": 28,
+    "forks": 29,
     "watchers": 0,
     "open_issues": 5,
     "language": "Jupyter Notebook",
@@ -40,7 +40,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:12Z",
-    "metadata_refreshed_at": "2026-10-23T11:47:41Z",
+    "metadata_refreshed_at": "2026-12-03T07:40:10Z",
     "signals": [
       "docker",
       "node",

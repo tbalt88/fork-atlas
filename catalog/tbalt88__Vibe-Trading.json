@@ -15,10 +15,10 @@
     "full_name": "HKUDS/Vibe-Trading",
     "url": "https://github.com/HKUDS/Vibe-Trading",
     "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-    "stars": 39445,
-    "forks": 6408,
-    "watchers": 179,
-    "open_issues": 55,
+    "stars": 39547,
+    "forks": 6428,
+    "watchers": 180,
+    "open_issues": 71,
     "language": "Python",
     "topics": [
       "ai-agent",
@@ -36,13 +36,13 @@
     "homepage": "https://vibetrading.wiki/",
     "default_branch": "main",
     "created_at": "2026-04-01T09:52:20Z",
-    "pushed_at": "2026-12-02T02:24:06Z",
+    "pushed_at": "2026-12-03T07:38:24Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:51Z",
-    "metadata_refreshed_at": "2026-12-02T02:51:16Z",
+    "metadata_refreshed_at": "2026-12-03T07:39:50Z",
     "signals": [
       "claude-skill",
       "docker",

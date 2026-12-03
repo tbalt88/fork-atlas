@@ -15,10 +15,10 @@
     "full_name": "anthropics/skills",
     "url": "https://github.com/anthropics/skills",
     "description": "Public repository for Agent Skills",
-    "stars": 203292,
-    "forks": 23797,
-    "watchers": 1229,
-    "open_issues": 1603,
+    "stars": 203783,
+    "forks": 23857,
+    "watchers": 1233,
+    "open_issues": 1594,
     "language": "Python",
     "topics": [
       "agent-skills"
@@ -27,13 +27,13 @@
     "homepage": null,
     "default_branch": "main",
     "created_at": "2025-09-22T15:53:31Z",
-    "pushed_at": "2026-12-01T23:11:29Z",
+    "pushed_at": "2026-12-03T05:36:07Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:14:02Z",
-    "metadata_refreshed_at": "2026-12-02T02:52:26Z",
+    "metadata_refreshed_at": "2026-12-03T07:41:16Z",
     "signals": [
       "claude-skill"
     ],

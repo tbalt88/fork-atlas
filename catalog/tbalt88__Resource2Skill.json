@@ -15,23 +15,32 @@
     "full_name": "microsoft/Resource2Skill",
     "url": "https://github.com/microsoft/Resource2Skill",
     "description": "A general framework for distilling human-created multimodal resources into reusable, executable skills that AI agents can browse, compose, and run, validated across diverse domains including web, PowerPoint, Excel, Blender, CAD, Unreal Engine 5, and REAPER-based music production.",
-    "stars": 567,
+    "stars": 570,
     "forks": 64,
     "watchers": 5,
     "open_issues": 7,
     "language": "Python",
-    "topics": [],
+    "topics": [
+      "agent-skills",
+      "agentopt",
+      "ai-agents",
+      "computer-use",
+      "llm-agents",
+      "multimodal",
+      "self-evolving-agents",
+      "skill-library"
+    ],
     "license": "MIT",
     "homepage": "https://aka.ms/Resource2Skill",
     "default_branch": "main",
     "created_at": "2026-05-12T18:31:15Z",
-    "pushed_at": "2026-11-05T11:17:23Z",
+    "pushed_at": "2026-12-02T18:59:11Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:11:54Z",
-    "metadata_refreshed_at": "2026-11-25T17:20:12Z",
+    "metadata_refreshed_at": "2026-12-03T07:38:30Z",
     "signals": [
       "python"
     ],

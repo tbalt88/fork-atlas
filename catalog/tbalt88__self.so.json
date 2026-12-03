@@ -17,7 +17,7 @@
     "description": "LinkedIn -> personal site generator",
     "stars": 3122,
     "forks": 327,
-    "watchers": 14,
+    "watchers": 15,
     "open_issues": 13,
     "language": "TypeScript",
     "topics": [],
@@ -31,7 +31,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:40Z",
-    "metadata_refreshed_at": "2026-12-02T02:52:02Z",
+    "metadata_refreshed_at": "2026-12-03T07:40:46Z",
     "signals": [
       "gh-actions"
     ],

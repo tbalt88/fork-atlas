@@ -15,10 +15,10 @@
     "full_name": "obra/superpowers",
     "url": "https://github.com/obra/superpowers",
     "description": "An agentic skills framework & software development methodology that works.",
-    "stars": 330659,
-    "forks": 29603,
-    "watchers": 1195,
-    "open_issues": 381,
+    "stars": 331695,
+    "forks": 29677,
+    "watchers": 1207,
+    "open_issues": 385,
     "language": "Shell",
     "topics": [
       "ai",
@@ -40,7 +40,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:22Z",
-    "metadata_refreshed_at": "2026-12-02T02:50:45Z",
+    "metadata_refreshed_at": "2026-12-03T07:39:13Z",
     "signals": [
       "claude-md",
       "claude-skill",

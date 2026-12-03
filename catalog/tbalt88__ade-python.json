@@ -15,8 +15,8 @@
     "full_name": "landing-ai/ade-python",
     "url": "https://github.com/landing-ai/ade-python",
     "description": "Python library for Agentic Document Extraction (ADE).",
-    "stars": 1046,
-    "forks": 167,
+    "stars": 1047,
+    "forks": 168,
     "watchers": 9,
     "open_issues": 14,
     "language": "Python",
@@ -31,7 +31,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:14:09Z",
-    "metadata_refreshed_at": "2026-12-02T02:52:32Z",
+    "metadata_refreshed_at": "2026-12-03T07:41:23Z",
     "signals": [
       "docker",
       "gh-actions",
