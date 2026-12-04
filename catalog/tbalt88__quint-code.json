@@ -15,8 +15,8 @@
     "full_name": "m0n0x41d/haft",
     "url": "https://github.com/m0n0x41d/haft",
     "description": "Engineering decisions engine that know when they're stale. Frame, compare, decide — with evidence decay and parity enforcement. For Claude Code, Cursor, Gemini CLI, Codex and more.",
-    "stars": 1402,
-    "forks": 103,
+    "stars": 1404,
+    "forks": 104,
     "watchers": 14,
     "open_issues": 15,
     "language": "Go",
@@ -49,7 +49,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:14:06Z",
-    "metadata_refreshed_at": "2026-11-30T19:27:22Z",
+    "metadata_refreshed_at": "2026-12-04T15:00:00Z",
     "signals": [
       "claude-md",
       "gh-actions"

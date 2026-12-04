@@ -15,10 +15,10 @@
     "full_name": "ruvnet/ruflo",
     "url": "https://github.com/ruvnet/ruflo",
     "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
-    "stars": 82802,
-    "forks": 9761,
-    "watchers": 482,
-    "open_issues": 596,
+    "stars": 82845,
+    "forks": 9771,
+    "watchers": 480,
+    "open_issues": 602,
     "language": "TypeScript",
     "topics": [
       "agent-memory",
@@ -46,13 +46,13 @@
     "homepage": "https://cognitum.one/ruPro",
     "default_branch": "main",
     "created_at": "2025-06-02T21:24:20Z",
-    "pushed_at": "2026-12-03T07:31:57Z",
+    "pushed_at": "2026-12-04T07:26:35Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:18Z",
-    "metadata_refreshed_at": "2026-12-03T07:39:06Z",
+    "metadata_refreshed_at": "2026-12-04T14:58:36Z",
     "signals": [
       "claude-skill"
     ],

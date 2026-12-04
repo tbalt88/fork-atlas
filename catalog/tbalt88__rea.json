@@ -12,10 +12,10 @@
     "full_name": "morluto/rea",
     "url": "https://github.com/morluto/rea",
     "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-    "stars": 487691,
-    "forks": 118020,
-    "watchers": 1827,
-    "open_issues": 1191,
+    "stars": 489213,
+    "forks": 118245,
+    "watchers": 1823,
+    "open_issues": 1190,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -43,13 +43,13 @@
     "homepage": "https://rea.tools",
     "default_branch": "main",
     "created_at": "2026-04-14T00:51:32Z",
-    "pushed_at": "2026-12-03T07:37:15Z",
+    "pushed_at": "2026-12-04T14:56:55Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-10-18T11:15:12Z",
-    "metadata_refreshed_at": "2026-12-03T07:37:32Z",
+    "metadata_refreshed_at": "2026-12-04T14:57:36Z",
     "actions_checked_at": null,
     "signals": [
       "claude-skill",

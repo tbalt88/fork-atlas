@@ -15,7 +15,7 @@
     "full_name": "0x0funky/audioghost-ai",
     "url": "https://github.com/0x0funky/audioghost-ai",
     "description": "Extract any sound with text prompts. Memory-optimized SAM-Audio with modern UI.",
-    "stars": 820,
+    "stars": 821,
     "forks": 96,
     "watchers": 5,
     "open_issues": 3,
@@ -49,7 +49,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:19Z",
-    "metadata_refreshed_at": "2026-12-03T07:40:23Z",
+    "metadata_refreshed_at": "2026-12-04T14:59:25Z",
     "signals": [
       "docker",
       "node",
