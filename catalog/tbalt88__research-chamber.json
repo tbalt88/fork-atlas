@@ -14,7 +14,7 @@
     "description": "Code, data and findings behind researchchamber.fun: experiments on open AI models with a pain pattern switched on",
     "stars": 58,
     "forks": 15,
-    "watchers": 1,
+    "watchers": 2,
     "open_issues": 2,
     "language": "Python",
     "topics": [],
@@ -28,7 +28,7 @@
   },
   "meta": {
     "discovered_at": "2026-10-03T11:44:35Z",
-    "metadata_refreshed_at": "2026-12-03T07:37:38Z",
+    "metadata_refreshed_at": "2026-12-05T15:43:23Z",
     "actions_checked_at": null,
     "signals": [
       "docker",

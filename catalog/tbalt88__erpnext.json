@@ -15,10 +15,10 @@
     "full_name": "frappe/erpnext",
     "url": "https://github.com/frappe/erpnext",
     "description": "Free and Open Source Enterprise Resource Planning (ERP)",
-    "stars": 41863,
-    "forks": 13723,
-    "watchers": 674,
-    "open_issues": 1724,
+    "stars": 41897,
+    "forks": 13728,
+    "watchers": 675,
+    "open_issues": 1661,
     "language": "Python",
     "topics": [
       "accounting",
@@ -42,13 +42,13 @@
     "homepage": "https://frappe.io/erpnext",
     "default_branch": "develop",
     "created_at": "2011-06-08T08:20:56Z",
-    "pushed_at": "2026-12-04T14:53:46Z",
+    "pushed_at": "2026-12-05T15:44:20Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:39Z",
-    "metadata_refreshed_at": "2026-12-04T14:58:54Z",
+    "metadata_refreshed_at": "2026-12-05T15:44:23Z",
     "signals": [
       "gh-actions",
       "node"

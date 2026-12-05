@@ -15,8 +15,8 @@
     "full_name": "Free-TV/IPTV",
     "url": "https://github.com/Free-TV/IPTV",
     "description": "M3U Playlist for free TV channels",
-    "stars": 22467,
-    "forks": 3232,
+    "stars": 22489,
+    "forks": 3233,
     "watchers": 896,
     "open_issues": 21,
     "language": "Python",
@@ -28,13 +28,13 @@
     "homepage": null,
     "default_branch": "master",
     "created_at": "2021-04-13T09:13:48Z",
-    "pushed_at": "2026-12-04T12:18:12Z",
+    "pushed_at": "2026-12-05T12:18:10Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:32Z",
-    "metadata_refreshed_at": "2026-12-04T14:59:34Z",
+    "metadata_refreshed_at": "2026-12-05T15:44:54Z",
     "signals": [
       "gh-actions"
     ],

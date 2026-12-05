@@ -15,10 +15,10 @@
     "full_name": "obsidianmd/obsidian-skills",
     "url": "https://github.com/obsidianmd/obsidian-skills",
     "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
-    "stars": 56220,
-    "forks": 3965,
-    "watchers": 245,
-    "open_issues": 9,
+    "stars": 56360,
+    "forks": 3975,
+    "watchers": 246,
+    "open_issues": 10,
     "language": "Shell",
     "topics": [
       "agents",
@@ -52,7 +52,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:15Z",
-    "metadata_refreshed_at": "2026-12-04T14:58:33Z",
+    "metadata_refreshed_at": "2026-12-05T15:44:06Z",
     "signals": [
       "claude-skill"
     ],
