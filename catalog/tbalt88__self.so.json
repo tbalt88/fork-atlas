@@ -15,8 +15,8 @@
     "full_name": "Nutlope/self.so",
     "url": "https://github.com/Nutlope/self.so",
     "description": "LinkedIn -> personal site generator",
-    "stars": 3121,
-    "forks": 327,
+    "stars": 3122,
+    "forks": 328,
     "watchers": 15,
     "open_issues": 13,
     "language": "TypeScript",
@@ -31,7 +31,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:40Z",
-    "metadata_refreshed_at": "2026-12-04T14:59:40Z",
+    "metadata_refreshed_at": "2026-12-06T15:48:11Z",
     "signals": [
       "gh-actions"
     ],

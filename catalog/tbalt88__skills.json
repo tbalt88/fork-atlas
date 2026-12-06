@@ -15,9 +15,9 @@
     "full_name": "mattpocock/skills",
     "url": "https://github.com/mattpocock/skills",
     "description": "Skills for Real Engineers. Straight from my .agents directory.",
-    "stars": 340154,
-    "forks": 28822,
-    "watchers": 1716,
+    "stars": 341003,
+    "forks": 28938,
+    "watchers": 1719,
     "open_issues": 245,
     "language": "Shell",
     "topics": [],
@@ -25,13 +25,13 @@
     "homepage": "https://aihero.dev/skills",
     "default_branch": "main",
     "created_at": "2026-02-03T11:15:53Z",
-    "pushed_at": "2026-12-05T12:05:08Z",
+    "pushed_at": "2026-12-06T13:30:16Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:11:42Z",
-    "metadata_refreshed_at": "2026-12-05T15:43:42Z",
+    "metadata_refreshed_at": "2026-12-06T15:45:50Z",
     "signals": [
       "claude-md",
       "claude-skill",

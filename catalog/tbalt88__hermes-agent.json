@@ -15,10 +15,10 @@
     "full_name": "NousResearch/hermes-agent",
     "url": "https://github.com/NousResearch/hermes-agent",
     "description": "The agent that grows with you",
-    "stars": 268491,
-    "forks": 61186,
-    "watchers": 1021,
-    "open_issues": 54358,
+    "stars": 268707,
+    "forks": 61254,
+    "watchers": 1026,
+    "open_issues": 54461,
     "language": "Python",
     "topics": [
       "ai",
@@ -39,13 +39,13 @@
     "homepage": "https://hermes-agent.nousresearch.com",
     "default_branch": "main",
     "created_at": "2025-07-22T22:22:28Z",
-    "pushed_at": "2026-12-05T15:42:08Z",
+    "pushed_at": "2026-12-06T15:01:15Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:49Z",
-    "metadata_refreshed_at": "2026-12-05T15:44:29Z",
+    "metadata_refreshed_at": "2026-12-06T15:47:17Z",
     "signals": [
       "docker",
       "gh-actions"

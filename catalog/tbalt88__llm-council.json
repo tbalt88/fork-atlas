@@ -15,10 +15,10 @@
     "full_name": "karpathy/llm-council",
     "url": "https://github.com/karpathy/llm-council",
     "description": "LLM Council works together to answer your hardest questions",
-    "stars": 27292,
-    "forks": 4592,
+    "stars": 27339,
+    "forks": 4597,
     "watchers": 295,
-    "open_issues": 149,
+    "open_issues": 150,
     "language": "Python",
     "topics": [],
     "license": null,
@@ -31,7 +31,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:14:19Z",
-    "metadata_refreshed_at": "2026-12-05T15:45:24Z",
+    "metadata_refreshed_at": "2026-12-06T15:48:58Z",
     "signals": [
       "claude-md",
       "node",

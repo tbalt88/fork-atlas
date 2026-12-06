@@ -15,7 +15,7 @@
     "full_name": "ariadng/metatrader-mcp-server",
     "url": "https://github.com/ariadng/metatrader-mcp-server",
     "description": "Model Context Protocol (MCP) to enable AI LLMs to trade using MetaTrader platform",
-    "stars": 865,
+    "stars": 866,
     "forks": 281,
     "watchers": 22,
     "open_issues": 31,
@@ -40,7 +40,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:31Z",
-    "metadata_refreshed_at": "2026-12-05T15:44:18Z",
+    "metadata_refreshed_at": "2026-12-06T15:46:57Z",
     "signals": [
       "claude-md",
       "claude-skill",
