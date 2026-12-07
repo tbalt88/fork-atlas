@@ -15,10 +15,10 @@
     "full_name": "stablyai/orca",
     "url": "https://github.com/stablyai/orca",
     "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-    "stars": 159687,
-    "forks": 10304,
-    "watchers": 192,
-    "open_issues": 11216,
+    "stars": 162946,
+    "forks": 10476,
+    "watchers": 194,
+    "open_issues": 11642,
     "language": "TypeScript",
     "topics": [
       "agent-ide",
@@ -46,13 +46,13 @@
     "homepage": "https://orca.dev",
     "default_branch": "main",
     "created_at": "2026-03-17T03:28:57Z",
-    "pushed_at": "2026-12-06T15:45:04Z",
+    "pushed_at": "2026-12-07T19:48:15Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:11:49Z",
-    "metadata_refreshed_at": "2026-12-06T15:45:59Z",
+    "metadata_refreshed_at": "2026-12-07T19:48:52Z",
     "signals": [
       "claude-md",
       "docker",

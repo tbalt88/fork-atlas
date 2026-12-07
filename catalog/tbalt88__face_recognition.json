@@ -18,7 +18,7 @@
     "stars": 56927,
     "forks": 13638,
     "watchers": 1535,
-    "open_issues": 834,
+    "open_issues": 835,
     "language": "Python",
     "topics": [
       "face-detection",
@@ -36,7 +36,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:28Z",
-    "metadata_refreshed_at": "2026-12-06T15:46:53Z",
+    "metadata_refreshed_at": "2026-12-07T19:49:35Z",
     "signals": [
       "docker",
       "gh-actions",

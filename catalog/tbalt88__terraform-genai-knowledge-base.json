@@ -18,7 +18,7 @@
     "stars": 179,
     "forks": 91,
     "watchers": 34,
-    "open_issues": 31,
+    "open_issues": 30,
     "language": "HCL",
     "topics": [
       "cft-terraform"
@@ -33,7 +33,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:44Z",
-    "metadata_refreshed_at": "2026-12-06T15:48:16Z",
+    "metadata_refreshed_at": "2026-12-07T19:50:43Z",
     "signals": [
       "gh-actions",
       "go",

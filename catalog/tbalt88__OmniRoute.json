@@ -14,11 +14,11 @@
   "upstream": {
     "full_name": "cheaper-inference/OmniRoute",
     "url": "https://github.com/cheaper-inference/OmniRoute",
-    "description": "OmniRoute is a free, open-source (MIT) AI gateway: one OpenAI-compatible endpoint for 412 providers and 1,600+ models, with smart routing, quota-aware fallback, caching and token compression. Works with Claude Code, Codex, Cursor, Cline and Copilot. Created by Diego Souza.",
-    "stars": 92549,
-    "forks": 14583,
-    "watchers": 522,
-    "open_issues": 1142,
+    "description": "~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+    "stars": 92793,
+    "forks": 14649,
+    "watchers": 524,
+    "open_issues": 1169,
     "language": "TypeScript",
     "topics": [
       "a2a",
@@ -46,13 +46,13 @@
     "homepage": "https://omniroute.online",
     "default_branch": "release/v3.8.56",
     "created_at": "2026-02-13T12:38:31Z",
-    "pushed_at": "2026-12-06T15:37:46Z",
+    "pushed_at": "2026-12-07T19:45:23Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:09Z",
-    "metadata_refreshed_at": "2026-12-06T15:46:27Z",
+    "metadata_refreshed_at": "2026-12-07T19:49:15Z",
     "signals": [
       "claude-md",
       "gh-actions",

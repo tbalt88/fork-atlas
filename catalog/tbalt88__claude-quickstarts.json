@@ -15,9 +15,9 @@
     "full_name": "anthropics/claude-quickstarts",
     "url": "https://github.com/anthropics/claude-quickstarts",
     "description": "A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API",
-    "stars": 22128,
-    "forks": 3639,
-    "watchers": 190,
+    "stars": 22180,
+    "forks": 3638,
+    "watchers": 191,
     "open_issues": 261,
     "language": "Python",
     "topics": [],
@@ -31,7 +31,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:08Z",
-    "metadata_refreshed_at": "2026-12-06T15:47:34Z",
+    "metadata_refreshed_at": "2026-12-07T19:50:08Z",
     "signals": [
       "claude-md",
       "claude-skill",

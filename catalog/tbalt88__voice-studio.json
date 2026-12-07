@@ -12,8 +12,8 @@
     "full_name": "msrbuilds/voice-studio",
     "url": "https://github.com/msrbuilds/voice-studio",
     "description": "A multi-model local AI Voice Generator (TTS) studio. An open-source alternative to ElevenLabs and expensive online voice generators.",
-    "stars": 242,
-    "forks": 53,
+    "stars": 245,
+    "forks": 54,
     "watchers": 2,
     "open_issues": 0,
     "language": "Python",
@@ -33,7 +33,7 @@
   },
   "meta": {
     "discovered_at": "2026-09-26T11:30:07Z",
-    "metadata_refreshed_at": "2026-12-04T14:57:42Z",
+    "metadata_refreshed_at": "2026-12-07T19:48:22Z",
     "actions_checked_at": null,
     "signals": [
       "claude-md",

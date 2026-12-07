@@ -18,7 +18,7 @@
     "stars": 4464,
     "forks": 620,
     "watchers": 21,
-    "open_issues": 66,
+    "open_issues": 67,
     "language": "TypeScript",
     "topics": [],
     "license": "MIT",
@@ -31,7 +31,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:30Z",
-    "metadata_refreshed_at": "2026-12-06T15:46:55Z",
+    "metadata_refreshed_at": "2026-12-07T19:49:37Z",
     "signals": [
       "claude-skill",
       "docker",

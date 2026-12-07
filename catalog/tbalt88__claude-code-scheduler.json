@@ -15,8 +15,8 @@
     "full_name": "jshchnz/claude-code-scheduler",
     "url": "https://github.com/jshchnz/claude-code-scheduler",
     "description": "Put Claude on autopilot",
-    "stars": 511,
-    "forks": 38,
+    "stars": 512,
+    "forks": 37,
     "watchers": 6,
     "open_issues": 1,
     "language": "TypeScript",
@@ -31,7 +31,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:21Z",
-    "metadata_refreshed_at": "2026-11-29T15:40:41Z",
+    "metadata_refreshed_at": "2026-12-07T19:50:22Z",
     "signals": [],
     "languages": {
       "TypeScript": 126920,

@@ -15,10 +15,10 @@
     "full_name": "shiaho777/web-to-app",
     "url": "https://github.com/shiaho777/web-to-app",
     "description": "The most full featured web-to-app toolkit on Android, a complete APK workshop that runs entirely on your phone",
-    "stars": 7457,
-    "forks": 1169,
+    "stars": 7463,
+    "forks": 1168,
     "watchers": 31,
-    "open_issues": 8,
+    "open_issues": 6,
     "language": "Kotlin",
     "topics": [
       "android",
@@ -29,13 +29,13 @@
     "homepage": "https://shiaho777.github.io/web-to-app/",
     "default_branch": "main",
     "created_at": "2025-11-26T04:45:16Z",
-    "pushed_at": "2026-12-06T15:42:12Z",
+    "pushed_at": "2026-12-07T12:33:30Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:50Z",
-    "metadata_refreshed_at": "2026-12-06T15:47:18Z",
+    "metadata_refreshed_at": "2026-12-07T19:49:55Z",
     "signals": [
       "gh-actions",
       "go"
