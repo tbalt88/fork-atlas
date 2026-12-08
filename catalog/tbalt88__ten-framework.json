@@ -15,10 +15,10 @@
     "full_name": "TEN-framework/ten-framework",
     "url": "https://github.com/TEN-framework/ten-framework",
     "description": " Open-source framework for conversational voice AI agents",
-    "stars": 11257,
-    "forks": 1384,
+    "stars": 11261,
+    "forks": 1387,
     "watchers": 67,
-    "open_issues": 277,
+    "open_issues": 278,
     "language": "Python",
     "topics": [
       "ai",
@@ -31,13 +31,13 @@
     "homepage": "https://agent.theten.ai/",
     "default_branch": "main",
     "created_at": "2024-06-19T14:26:15Z",
-    "pushed_at": "2026-12-07T10:02:52Z",
+    "pushed_at": "2026-12-08T11:36:27Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:29Z",
-    "metadata_refreshed_at": "2026-12-07T19:50:30Z",
+    "metadata_refreshed_at": "2026-12-08T18:41:39Z",
     "signals": [
       "claude-md",
       "docker",

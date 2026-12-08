@@ -15,10 +15,10 @@
     "full_name": "google/mcp",
     "url": "https://github.com/google/mcp",
     "description": "Google 💚 MCP",
-    "stars": 4760,
+    "stars": 4762,
     "forks": 554,
     "watchers": 65,
-    "open_issues": 39,
+    "open_issues": 40,
     "language": null,
     "topics": [],
     "license": "Apache-2.0",
@@ -31,7 +31,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:14:05Z",
-    "metadata_refreshed_at": "2026-12-07T19:51:03Z",
+    "metadata_refreshed_at": "2026-12-08T18:42:08Z",
     "signals": [
       "docker",
       "node",

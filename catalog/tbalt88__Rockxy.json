@@ -16,7 +16,7 @@
     "url": "https://github.com/willonboy/Rockxy",
     "description": "Open-source native macOS HTTP debugging proxy — intercept HTTPS, inspect APIs, mock responses, debug WebSocket & GraphQL. Community-driven. For developers, by developers.",
     "stars": 0,
-    "forks": 95,
+    "forks": 92,
     "watchers": 0,
     "open_issues": 0,
     "language": null,
@@ -31,7 +31,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:11:50Z",
-    "metadata_refreshed_at": "2026-12-07T19:48:53Z",
+    "metadata_refreshed_at": "2026-12-08T18:40:15Z",
     "signals": [
       "gh-actions",
       "make"

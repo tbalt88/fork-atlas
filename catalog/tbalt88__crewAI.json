@@ -15,10 +15,10 @@
     "full_name": "crewAIInc/crewAI",
     "url": "https://github.com/crewAIInc/crewAI",
     "description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
-    "stars": 61611,
-    "forks": 9421,
+    "stars": 61633,
+    "forks": 9433,
     "watchers": 393,
-    "open_issues": 1489,
+    "open_issues": 1487,
     "language": "Python",
     "topics": [
       "agents",
@@ -31,13 +31,13 @@
     "homepage": "https://crewai.com",
     "default_branch": "main",
     "created_at": "2023-10-27T03:26:59Z",
-    "pushed_at": "2026-12-07T19:05:42Z",
+    "pushed_at": "2026-12-08T15:09:41Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:14:16Z",
-    "metadata_refreshed_at": "2026-12-07T19:51:14Z",
+    "metadata_refreshed_at": "2026-12-08T18:42:17Z",
     "signals": [
       "gh-actions"
     ],

@@ -15,8 +15,8 @@
     "full_name": "AndyMik90/Aperant",
     "url": "https://github.com/AndyMik90/Aperant",
     "description": "Autonomous multi-session AI coding",
-    "stars": 14629,
-    "forks": 1874,
+    "stars": 14627,
+    "forks": 1873,
     "watchers": 107,
     "open_issues": 16,
     "language": "TypeScript",
@@ -31,7 +31,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:12Z",
-    "metadata_refreshed_at": "2026-12-07T19:50:12Z",
+    "metadata_refreshed_at": "2026-12-08T18:41:25Z",
     "signals": [
       "claude-md",
       "gh-actions",

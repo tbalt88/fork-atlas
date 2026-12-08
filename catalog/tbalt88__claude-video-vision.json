@@ -15,8 +15,8 @@
     "full_name": "jordanrendric/claude-video-vision",
     "url": "https://github.com/jordanrendric/claude-video-vision",
     "description": "Give Claude the ability to watch and understand videos — Claude Code plugin with frame extraction and multimodal audio analysis",
-    "stars": 1567,
-    "forks": 187,
+    "stars": 1570,
+    "forks": 189,
     "watchers": 10,
     "open_issues": 15,
     "language": "TypeScript",
@@ -41,7 +41,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:11Z",
-    "metadata_refreshed_at": "2026-12-07T19:49:17Z",
+    "metadata_refreshed_at": "2026-12-08T18:40:36Z",
     "signals": [
       "claude-skill",
       "gh-actions",
