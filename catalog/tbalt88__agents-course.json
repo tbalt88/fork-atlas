@@ -15,8 +15,8 @@
     "full_name": "huggingface/agents-course",
     "url": "https://github.com/huggingface/agents-course",
     "description": "This repository contains the Hugging Face Agents Course. ",
-    "stars": 36084,
-    "forks": 2600,
+    "stars": 36137,
+    "forks": 2603,
     "watchers": 232,
     "open_issues": 210,
     "language": "MDX",
@@ -39,7 +39,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:58Z",
-    "metadata_refreshed_at": "2026-12-08T18:41:14Z",
+    "metadata_refreshed_at": "2026-12-09T21:15:15Z",
     "signals": [
       "gh-actions",
       "python"

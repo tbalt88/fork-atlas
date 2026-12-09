@@ -15,9 +15,9 @@
     "full_name": "kishanrajput23/Jarvis-Desktop-Voice-Assistant",
     "url": "https://github.com/kishanrajput23/Jarvis-Desktop-Voice-Assistant",
     "description": "A python based desktop voice assistant capable of executing system-level commands, integrating speech recognition and text-to-speech, and handling asynchronous user interactions.",
-    "stars": 1114,
-    "forks": 2771,
-    "watchers": 22,
+    "stars": 1115,
+    "forks": 2775,
+    "watchers": 23,
     "open_issues": 0,
     "language": "Python",
     "topics": [
@@ -52,7 +52,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:45Z",
-    "metadata_refreshed_at": "2026-12-08T18:41:51Z",
+    "metadata_refreshed_at": "2026-12-09T21:16:01Z",
     "signals": [
       "python"
     ],

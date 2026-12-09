@@ -16,9 +16,9 @@
     "url": "https://github.com/chattymin/PokeTokenBar",
     "description": "Use your tokens to raise, evolve, and collect Pokémon! 🥚",
     "stars": 587,
-    "forks": 181,
+    "forks": 182,
     "watchers": 0,
-    "open_issues": 74,
+    "open_issues": 77,
     "language": "Swift",
     "topics": [
       "ai-coding",
@@ -43,7 +43,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:11:46Z",
-    "metadata_refreshed_at": "2026-12-08T18:40:12Z",
+    "metadata_refreshed_at": "2026-12-09T21:13:59Z",
     "signals": [
       "claude-md",
       "gh-actions"

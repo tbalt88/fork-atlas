@@ -12,10 +12,10 @@
     "full_name": "remotion-dev/remotion",
     "url": "https://github.com/remotion-dev/remotion",
     "description": "🎥      Make videos programmatically with React",
-    "stars": 78432,
-    "forks": 6826,
-    "watchers": 212,
-    "open_issues": 201,
+    "stars": 78637,
+    "forks": 6851,
+    "watchers": 213,
+    "open_issues": 220,
     "language": "TypeScript",
     "topics": [
       "javascript",
@@ -26,13 +26,13 @@
     "homepage": "https://remotion.dev",
     "default_branch": "main",
     "created_at": "2020-06-23T19:49:10Z",
-    "pushed_at": "2026-12-08T17:17:16Z",
+    "pushed_at": "2026-12-09T17:59:16Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-09-27T12:08:46Z",
-    "metadata_refreshed_at": "2026-12-08T18:39:48Z",
+    "metadata_refreshed_at": "2026-12-09T21:13:30Z",
     "actions_checked_at": null,
     "signals": [
       "claude-skill"

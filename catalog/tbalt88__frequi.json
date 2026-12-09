@@ -18,7 +18,7 @@
     "stars": 1139,
     "forks": 498,
     "watchers": 28,
-    "open_issues": 16,
+    "open_issues": 15,
     "language": "Vue",
     "topics": [
       "freqtrade",
@@ -32,13 +32,13 @@
     "homepage": "https://github.com/freqtrade/freqtrade",
     "default_branch": "main",
     "created_at": "2020-05-14T09:18:16Z",
-    "pushed_at": "2026-12-08T00:54:56Z",
+    "pushed_at": "2026-12-09T05:55:26Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:11:59Z",
-    "metadata_refreshed_at": "2026-12-08T18:40:23Z",
+    "metadata_refreshed_at": "2026-12-09T21:14:13Z",
     "signals": [
       "docker",
       "gh-actions",

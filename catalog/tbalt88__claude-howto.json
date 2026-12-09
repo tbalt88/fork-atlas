@@ -15,10 +15,10 @@
     "full_name": "luongnv89/claude-howto",
     "url": "https://github.com/luongnv89/claude-howto",
     "description": "A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.",
-    "stars": 47942,
-    "forks": 5799,
+    "stars": 47964,
+    "forks": 5802,
     "watchers": 206,
-    "open_issues": 42,
+    "open_issues": 60,
     "language": "Python",
     "topics": [
       "claude-code",
@@ -35,7 +35,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:36Z",
-    "metadata_refreshed_at": "2026-12-08T18:40:59Z",
+    "metadata_refreshed_at": "2026-12-09T21:14:57Z",
     "signals": [
       "claude-skill",
       "gh-actions"

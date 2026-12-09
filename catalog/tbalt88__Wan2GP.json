@@ -15,10 +15,10 @@
     "full_name": "deepbeepmeep/WanGP",
     "url": "https://github.com/deepbeepmeep/WanGP",
     "description": "A fast AI Video Generator for the GPU Poor. Supports Minimax H3, LTX-2.3/2.5, Wan 2.1/2.2,  Qwen Image 1/2, Krea 2, Hunyuan Video, LTX  Video and Flux.",
-    "stars": 12803,
-    "forks": 1995,
+    "stars": 12877,
+    "forks": 2007,
     "watchers": 120,
-    "open_issues": 1458,
+    "open_issues": 1463,
     "language": "Python",
     "topics": [
       "ai",
@@ -45,7 +45,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:11:45Z",
-    "metadata_refreshed_at": "2026-12-08T18:40:11Z",
+    "metadata_refreshed_at": "2026-12-09T21:13:58Z",
     "signals": [
       "docker"
     ],

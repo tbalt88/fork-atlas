@@ -16,10 +16,10 @@
     "full_name": "jamiepine/voicebox",
     "url": "https://github.com/jamiepine/voicebox",
     "description": "The open-source AI voice studio. Clone, dictate, create.",
-    "stars": 62060,
-    "forks": 7869,
-    "watchers": 261,
-    "open_issues": 518,
+    "stars": 62361,
+    "forks": 7927,
+    "watchers": 262,
+    "open_issues": 523,
     "language": "Python",
     "topics": [
       "ai",
@@ -35,13 +35,13 @@
     "homepage": "https://voicebox.sh",
     "default_branch": "main",
     "created_at": "2026-01-25T12:27:03Z",
-    "pushed_at": "2026-12-08T02:25:14Z",
+    "pushed_at": "2026-12-09T01:37:07Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-09-03T17:26:10Z",
-    "metadata_refreshed_at": "2026-12-08T18:39:59Z",
+    "metadata_refreshed_at": "2026-12-09T21:13:44Z",
     "actions_checked_at": "2026-09-03T17:26:10Z",
     "signals": [
       "claude-skill",

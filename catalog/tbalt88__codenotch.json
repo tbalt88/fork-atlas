@@ -18,8 +18,8 @@
     "description": "A macOS app that pins usage limits from Claude Code, Cursor, Codex, and Antigravity to a screen edge.",
     "stars": 3166,
     "forks": 544,
-    "watchers": 13,
-    "open_issues": 94,
+    "watchers": 14,
+    "open_issues": 95,
     "language": "Swift",
     "topics": [],
     "license": "MIT",
@@ -32,7 +32,7 @@
   },
   "meta": {
     "discovered_at": "2026-09-08T20:21:29Z",
-    "metadata_refreshed_at": "2026-12-08T18:39:56Z",
+    "metadata_refreshed_at": "2026-12-09T21:13:40Z",
     "actions_checked_at": "2026-09-08T20:27:21Z",
     "signals": [
       "gh-actions",

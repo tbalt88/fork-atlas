@@ -16,10 +16,10 @@
     "full_name": "langflow-ai/langflow",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
-    "stars": 157162,
-    "forks": 10506,
-    "watchers": 527,
-    "open_issues": 1444,
+    "stars": 157183,
+    "forks": 10512,
+    "watchers": 528,
+    "open_issues": 1461,
     "language": "Python",
     "topics": [
       "agents",
@@ -33,13 +33,13 @@
     "homepage": "http://www.langflow.org",
     "default_branch": "main",
     "created_at": "2023-02-08T22:28:03Z",
-    "pushed_at": "2026-12-08T18:37:08Z",
+    "pushed_at": "2026-12-09T20:47:01Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-09-08T20:21:26Z",
-    "metadata_refreshed_at": "2026-12-08T18:39:53Z",
+    "metadata_refreshed_at": "2026-12-09T21:13:37Z",
     "actions_checked_at": "2026-09-08T20:27:16Z",
     "signals": [
       "claude-skill",
