@@ -15,8 +15,8 @@
     "full_name": "FareedKhan-dev/train-llm-from-scratch",
     "url": "https://github.com/FareedKhan-dev/train-llm-from-scratch",
     "description": "A straightforward method for training your LLM, from downloading data to generating text.",
-    "stars": 13407,
-    "forks": 1857,
+    "stars": 13416,
+    "forks": 1858,
     "watchers": 90,
     "open_issues": 1,
     "language": "Python",
@@ -38,7 +38,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:30Z",
-    "metadata_refreshed_at": "2026-12-09T21:14:51Z",
+    "metadata_refreshed_at": "2026-12-10T22:58:20Z",
     "signals": [
       "gh-actions"
     ],

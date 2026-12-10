@@ -16,8 +16,8 @@
     "url": "https://github.com/freecodexyz/free-code",
     "description": "The free build of Claude Code. All telemetry removed, security-prompt guardrails stripped, all experimental features enabled.",
     "stars": 8855,
-    "forks": 2021,
-    "watchers": 100,
+    "forks": 2020,
+    "watchers": 101,
     "open_issues": 22,
     "language": "TypeScript",
     "topics": [],
@@ -31,7 +31,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:52Z",
-    "metadata_refreshed_at": "2026-12-09T21:15:12Z",
+    "metadata_refreshed_at": "2026-12-10T22:58:38Z",
     "signals": [
       "claude-md",
       "gh-actions",

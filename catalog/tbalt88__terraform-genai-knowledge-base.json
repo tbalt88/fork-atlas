@@ -16,9 +16,9 @@
     "url": "https://github.com/GoogleCloudPlatform/terraform-genai-knowledge-base",
     "description": "Fine tune an LLM model to answer questions from your documents.",
     "stars": 179,
-    "forks": 91,
+    "forks": 92,
     "watchers": 34,
-    "open_issues": 30,
+    "open_issues": 31,
     "language": "HCL",
     "topics": [
       "cft-terraform"
@@ -27,13 +27,13 @@
     "homepage": "https://registry.terraform.io/modules/GoogleCloudPlatform/terraform-genai-knowledge-base/google",
     "default_branch": "main",
     "created_at": "2023-09-19T19:50:00Z",
-    "pushed_at": "2026-09-08T17:33:19Z",
+    "pushed_at": "2026-12-10T21:08:10Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:44Z",
-    "metadata_refreshed_at": "2026-12-09T21:16:00Z",
+    "metadata_refreshed_at": "2026-12-10T22:59:22Z",
     "signals": [
       "gh-actions",
       "go",

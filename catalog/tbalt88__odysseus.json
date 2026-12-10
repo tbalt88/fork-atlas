@@ -16,7 +16,7 @@
     "url": "https://github.com/arcahyadi/odysseus",
     "description": "Self-hosted AI workspace. ",
     "stars": 151,
-    "forks": 10385,
+    "forks": 10381,
     "watchers": 2,
     "open_issues": 9,
     "language": "Python",
@@ -31,7 +31,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:27Z",
-    "metadata_refreshed_at": "2026-12-09T21:14:48Z",
+    "metadata_refreshed_at": "2026-12-10T22:58:18Z",
     "signals": [
       "claude-skill",
       "docker",

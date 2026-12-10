@@ -16,10 +16,10 @@
     "full_name": "snapotter-hq/SnapOtter",
     "url": "https://github.com/snapotter-hq/SnapOtter",
     "description": "Free, open-source file toolkit for PDFs, images, video and audio. Compress, convert, OCR, remove backgrounds and transcribe on your own server with one Docker command. 200+ tools, local AI, REST API. An alternative to iLovePDF, TinyWow CloudConvert and remove.bg.",
-    "stars": 3081,
-    "forks": 197,
+    "stars": 3086,
+    "forks": 198,
     "watchers": 6,
-    "open_issues": 212,
+    "open_issues": 151,
     "language": "TypeScript",
     "topics": [
       "background-removal",
@@ -47,13 +47,13 @@
     "homepage": "https://snapotter.com",
     "default_branch": "main",
     "created_at": "2026-03-29T15:33:21Z",
-    "pushed_at": "2026-12-09T21:13:20Z",
+    "pushed_at": "2026-12-10T21:19:50Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-09-08T20:21:28Z",
-    "metadata_refreshed_at": "2026-12-09T21:13:38Z",
+    "metadata_refreshed_at": "2026-12-10T22:57:15Z",
     "actions_checked_at": "2026-09-08T20:27:19Z",
     "signals": [
       "gh-actions"

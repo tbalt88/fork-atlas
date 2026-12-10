@@ -15,8 +15,8 @@
     "full_name": "amruth-sn/kong",
     "url": "https://github.com/amruth-sn/kong",
     "description": "The world's first agentic reverse engineer.",
-    "stars": 1252,
-    "forks": 136,
+    "stars": 1253,
+    "forks": 135,
     "watchers": 12,
     "open_issues": 6,
     "language": "Python",
@@ -35,7 +35,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:54Z",
-    "metadata_refreshed_at": "2026-12-08T18:41:12Z",
+    "metadata_refreshed_at": "2026-12-10T22:58:40Z",
     "signals": [
       "gh-actions",
       "python",
