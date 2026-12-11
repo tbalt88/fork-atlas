@@ -16,10 +16,10 @@
     "full_name": "FlashML-org/FreeToken",
     "url": "https://github.com/FlashML-org/FreeToken",
     "description": "FreeToken brings datacenter-scale model serving to your desktop. Run massive models locally, fast and efficiently.",
-    "stars": 17962,
-    "forks": 1781,
-    "watchers": 106,
-    "open_issues": 504,
+    "stars": 17965,
+    "forks": 1782,
+    "watchers": 105,
+    "open_issues": 508,
     "language": "Python",
     "topics": [
       "deepseek-v4",
@@ -35,13 +35,13 @@
     "homepage": "flashml.ai",
     "default_branch": "main",
     "created_at": "2026-07-20T20:44:11Z",
-    "pushed_at": "2026-12-10T22:52:49Z",
+    "pushed_at": "2026-12-11T23:23:41Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-09-03T17:26:14Z",
-    "metadata_refreshed_at": "2026-12-10T22:57:22Z",
+    "metadata_refreshed_at": "2026-12-11T23:40:12Z",
     "actions_checked_at": "2026-09-03T17:26:13Z",
     "signals": [
       "gh-actions",

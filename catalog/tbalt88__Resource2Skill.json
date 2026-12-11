@@ -15,8 +15,8 @@
     "full_name": "microsoft/Resource2Skill",
     "url": "https://github.com/microsoft/Resource2Skill",
     "description": "A general framework for distilling human-created multimodal resources into reusable, executable skills that AI agents can browse, compose, and run, validated across diverse domains including web, PowerPoint, Excel, Blender, CAD, Unreal Engine 5, and REAPER-based music production.",
-    "stars": 631,
-    "forks": 70,
+    "stars": 632,
+    "forks": 71,
     "watchers": 5,
     "open_issues": 11,
     "language": "Python",
@@ -40,7 +40,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:11:54Z",
-    "metadata_refreshed_at": "2026-12-10T22:57:40Z",
+    "metadata_refreshed_at": "2026-12-11T23:40:32Z",
     "signals": [
       "python"
     ],

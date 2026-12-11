@@ -16,7 +16,7 @@
     "url": "https://github.com/LeapLabTHU/cooragent",
     "description": "Official Repository of Cooragent.",
     "stars": 1661,
-    "forks": 143,
+    "forks": 142,
     "watchers": 56,
     "open_issues": 14,
     "language": "Python",
@@ -31,7 +31,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:14:18Z",
-    "metadata_refreshed_at": "2026-12-07T19:51:15Z",
+    "metadata_refreshed_at": "2026-12-11T23:42:53Z",
     "signals": [
       "docker",
       "make",

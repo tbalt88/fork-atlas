@@ -16,7 +16,7 @@
     "url": "https://github.com/Azure-Samples/python-agentframework-demos",
     "description": null,
     "stars": 253,
-    "forks": 173,
+    "forks": 174,
     "watchers": 5,
     "open_issues": 29,
     "language": "Bicep",
@@ -31,7 +31,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:05Z",
-    "metadata_refreshed_at": "2026-12-05T15:44:36Z",
+    "metadata_refreshed_at": "2026-12-11T23:41:44Z",
     "signals": [
       "claude-skill",
       "docker",

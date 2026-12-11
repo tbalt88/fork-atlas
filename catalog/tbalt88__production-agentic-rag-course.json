@@ -16,8 +16,8 @@
     "full_name": "jamwithai/production-agentic-rag-course",
     "url": "https://github.com/jamwithai/production-agentic-rag-course",
     "description": null,
-    "stars": 10501,
-    "forks": 2302,
+    "stars": 10503,
+    "forks": 2304,
     "watchers": 92,
     "open_issues": 28,
     "language": "Python",
@@ -32,7 +32,7 @@
   },
   "meta": {
     "discovered_at": "2026-09-08T20:21:27Z",
-    "metadata_refreshed_at": "2026-12-10T22:57:15Z",
+    "metadata_refreshed_at": "2026-12-11T23:40:04Z",
     "actions_checked_at": "2026-09-08T20:27:18Z",
     "signals": [
       "docker",

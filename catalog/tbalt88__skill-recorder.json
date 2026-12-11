@@ -15,7 +15,7 @@
     "full_name": "microsoft/skill-recorder",
     "url": "https://github.com/microsoft/skill-recorder",
     "description": "Desktop app that records your on-screen work session and uses the GitHub Copilot SDK to reconstruct it as an intent + ordered steps, then builds a reusable Skill or Automation for Microsoft Autopilots like Scout, Microsoft Copilot Cowork, or Copilot Studio.",
-    "stars": 6010,
+    "stars": 6013,
     "forks": 677,
     "watchers": 31,
     "open_issues": 53,
@@ -42,7 +42,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:04Z",
-    "metadata_refreshed_at": "2026-12-10T22:57:53Z",
+    "metadata_refreshed_at": "2026-12-11T23:40:45Z",
     "signals": [
       "gh-actions"
     ],

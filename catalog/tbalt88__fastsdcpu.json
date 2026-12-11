@@ -15,10 +15,10 @@
     "full_name": "rupeshs/fastsdcpu",
     "url": "https://github.com/rupeshs/fastsdcpu",
     "description": "Fast stable diffusion on CPU and AI PC",
-    "stars": 2229,
-    "forks": 229,
+    "stars": 2232,
+    "forks": 230,
     "watchers": 29,
-    "open_issues": 69,
+    "open_issues": 67,
     "language": "Python",
     "topics": [
       "aipc",
@@ -52,7 +52,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:41Z",
-    "metadata_refreshed_at": "2026-12-09T21:15:57Z",
+    "metadata_refreshed_at": "2026-12-11T23:42:18Z",
     "signals": [
       "docker",
       "python"

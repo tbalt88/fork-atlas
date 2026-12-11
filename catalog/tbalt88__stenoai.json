@@ -15,7 +15,7 @@
     "full_name": "stenolabs/stenoai",
     "url": "https://github.com/stenolabs/stenoai",
     "description": "StenographAI is the secure privacy-first AI notepad & notetaker for confidential conversations in government & defence sectors. On Windows, Linux & MacOS.",
-    "stars": 1404,
+    "stars": 1405,
     "forks": 188,
     "watchers": 5,
     "open_issues": 55,
@@ -45,7 +45,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:50Z",
-    "metadata_refreshed_at": "2026-12-10T22:59:28Z",
+    "metadata_refreshed_at": "2026-12-11T23:42:27Z",
     "signals": [
       "claude-md",
       "gh-actions",

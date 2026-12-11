@@ -12,10 +12,10 @@
     "full_name": "peteromallet/desloppify",
     "url": "https://github.com/peteromallet/desloppify",
     "description": "Agent harness to make your slop code well-engineered and beautiful.",
-    "stars": 4227,
-    "forks": 325,
+    "stars": 4249,
+    "forks": 328,
     "watchers": 12,
-    "open_issues": 331,
+    "open_issues": 332,
     "language": "Python",
     "topics": [
       "agent-harness"
@@ -30,7 +30,7 @@
   },
   "meta": {
     "discovered_at": "2026-11-02T16:06:11Z",
-    "metadata_refreshed_at": "2026-12-10T22:56:46Z",
+    "metadata_refreshed_at": "2026-12-11T23:39:33Z",
     "actions_checked_at": null,
     "signals": [],
     "languages": {}

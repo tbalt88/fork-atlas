@@ -12,10 +12,10 @@
     "full_name": "alchaincyf/huashu-art-motion",
     "url": "https://github.com/alchaincyf/huashu-art-motion",
     "description": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。",
-    "stars": 8551,
-    "forks": 830,
+    "stars": 8591,
+    "forks": 834,
     "watchers": 17,
-    "open_issues": 3,
+    "open_issues": 2,
     "language": "JavaScript",
     "topics": [
       "agent-skills",
@@ -35,13 +35,13 @@
     "homepage": "https://www.huasheng.ai/skills/huashu-art-motion/",
     "default_branch": "main",
     "created_at": "2026-10-06T04:49:37Z",
-    "pushed_at": "2026-12-10T12:34:16Z",
+    "pushed_at": "2026-12-11T09:10:16Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-10-25T11:39:14Z",
-    "metadata_refreshed_at": "2026-12-10T22:56:54Z",
+    "metadata_refreshed_at": "2026-12-11T23:39:42Z",
     "actions_checked_at": null,
     "signals": [],
     "languages": {}

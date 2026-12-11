@@ -15,7 +15,7 @@
     "full_name": "freqtrade/technical",
     "url": "https://github.com/freqtrade/technical",
     "description": "Various indicators developed or collected for the Freqtrade",
-    "stars": 1049,
+    "stars": 1050,
     "forks": 255,
     "watchers": 42,
     "open_issues": 6,
@@ -36,7 +36,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:11:58Z",
-    "metadata_refreshed_at": "2026-12-10T22:57:44Z",
+    "metadata_refreshed_at": "2026-12-11T23:40:36Z",
     "signals": [
       "gh-actions",
       "python"
