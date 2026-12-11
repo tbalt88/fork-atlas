@@ -8,6 +8,11 @@ on:
   schedule:
     - cron: "17 6 * * *"   # 06:17 UTC daily
   workflow_dispatch:
+  # Dry run on a PR that touches this workflow: builds the matrix and the Pages artifact only.
+  # No discover, no commit, no deploy (see the event_name guards below).
+  pull_request:
+    paths:
+      - ".github/workflows/atlas.yml"
   push:
     branches: [main]
     paths:
@@ -30,26 +35,31 @@ concurrency:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    # Self-hosted on the Mac ($0; GitHub-hosted minutes are blocked by the account spending limit).
+    # Runner slot: io.dexevo.ci-runner-atlas (JIT, one job per fresh container). Single label: a JIT
+    # runner registers with only the label it is given. The repo is public, so a fork PR must never
+    # reach the Mac: same-repo PRs only.
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: atlas-mac
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v7
         with:
           fetch-depth: 0
-      - uses: actions/setup-python@v7
-        with:
-          python-version: "3.12"
-      - run: pip install pyyaml
+      # The runner image ships python 3.12 (as python3) without pip; PyYAML comes from apt.
+      - name: Install PyYAML
+        run: apt-get update -qq && apt-get install -y -qq --no-install-recommends python3-yaml
       - name: Discover forks (metadata only)
-        if: github.event_name != 'push'
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         # --no-probe-actions: GITHUB_TOKEN is scoped to this repo and cannot read other repos'
         # Actions settings (403). The Actions probe runs from local PAT-backed refreshes instead.
-        run: python scripts/discover.py --user ${{ github.repository_owner }} --no-probe-actions
+        run: python3 scripts/discover.py --user ${{ github.repository_owner }} --no-probe-actions
       - name: Build matrix
-        run: python scripts/build.py
+        run: python3 scripts/build.py
       - name: Commit changes (scheduled/manual runs only)
-        if: github.event_name != 'push'
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: |
           git config user.name "fork-atlas[bot]"
           git config user.email "fork-atlas@users.noreply.github.com"
@@ -68,7 +78,9 @@ jobs:
 
   deploy:
     needs: build
-    runs-on: ubuntu-latest
+    if: github.event_name != 'pull_request'
+    runs-on: atlas-mac
+    timeout-minutes: 10
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
