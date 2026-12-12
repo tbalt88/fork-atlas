@@ -15,10 +15,10 @@
     "full_name": "rohitg00/agentmemory",
     "url": "https://github.com/rohitg00/agentmemory",
     "description": "#1 Persistent memory for AI coding agents based on real-world benchmarks",
-    "stars": 30880,
-    "forks": 2760,
+    "stars": 30895,
+    "forks": 2762,
     "watchers": 79,
-    "open_issues": 403,
+    "open_issues": 415,
     "language": "TypeScript",
     "topics": [
       "agentmemory",
@@ -43,13 +43,13 @@
     "homepage": "https://www.agent-memory.dev/docs",
     "default_branch": "main",
     "created_at": "2026-02-25T07:32:52Z",
-    "pushed_at": "2026-12-10T12:41:24Z",
+    "pushed_at": "2026-12-12T20:51:16Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:38Z",
-    "metadata_refreshed_at": "2026-12-11T23:41:22Z",
+    "metadata_refreshed_at": "2026-12-12T22:21:39Z",
     "signals": [
       "gh-actions"
     ],

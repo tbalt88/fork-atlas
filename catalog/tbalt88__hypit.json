@@ -12,8 +12,8 @@
     "full_name": "hypit-ai/hypit",
     "url": "https://github.com/hypit-ai/hypit",
     "description": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
-    "stars": 33207,
-    "forks": 3922,
+    "stars": 33139,
+    "forks": 3928,
     "watchers": 73,
     "open_issues": 141,
     "language": "TypeScript",
@@ -43,13 +43,13 @@
     "homepage": "https://hypit.ai",
     "default_branch": "main",
     "created_at": "2026-07-29T18:49:19Z",
-    "pushed_at": "2026-12-11T19:04:54Z",
+    "pushed_at": "2026-12-12T21:25:17Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-09-18T11:22:23Z",
-    "metadata_refreshed_at": "2026-12-11T23:39:59Z",
+    "metadata_refreshed_at": "2026-12-12T22:20:31Z",
     "actions_checked_at": null,
     "signals": [
       "claude-skill",

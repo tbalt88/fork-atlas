@@ -15,10 +15,10 @@
     "full_name": "rmyndharis/OpenWA",
     "url": "https://github.com/rmyndharis/OpenWA",
     "description": "Free, Open Source, Self-Hosted WhatsApp API Gateway",
-    "stars": 17811,
-    "forks": 4166,
-    "watchers": 92,
-    "open_issues": 1,
+    "stars": 17825,
+    "forks": 4173,
+    "watchers": 93,
+    "open_issues": 3,
     "language": "TypeScript",
     "topics": [
       "api",
@@ -44,7 +44,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:39Z",
-    "metadata_refreshed_at": "2026-12-11T23:41:24Z",
+    "metadata_refreshed_at": "2026-12-12T22:21:40Z",
     "signals": [
       "docker",
       "gh-actions",

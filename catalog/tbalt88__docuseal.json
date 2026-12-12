@@ -15,10 +15,10 @@
     "full_name": "docusealco/docuseal",
     "url": "https://github.com/docusealco/docuseal",
     "description": "Open source DocuSign alternative. Create, fill, and sign digital documents ✍️",
-    "stars": 19323,
-    "forks": 2018,
+    "stars": 19325,
+    "forks": 2016,
     "watchers": 66,
-    "open_issues": 136,
+    "open_issues": 134,
     "language": "Ruby",
     "topics": [
       "document-signing",
@@ -45,7 +45,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:48Z",
-    "metadata_refreshed_at": "2026-12-11T23:41:32Z",
+    "metadata_refreshed_at": "2026-12-12T22:21:47Z",
     "signals": [
       "docker",
       "gh-actions",

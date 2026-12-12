@@ -12,10 +12,10 @@
     "full_name": "phone-harness/phone-harness",
     "url": "https://github.com/phone-harness/phone-harness",
     "description": "let your agent control your phone",
-    "stars": 7209,
-    "forks": 744,
+    "stars": 7244,
+    "forks": 749,
     "watchers": 29,
-    "open_issues": 135,
+    "open_issues": 136,
     "language": "Python",
     "topics": [
       "agent",
@@ -35,7 +35,7 @@
   },
   "meta": {
     "discovered_at": "2026-11-08T13:32:28Z",
-    "metadata_refreshed_at": "2026-12-11T23:39:30Z",
+    "metadata_refreshed_at": "2026-12-12T22:20:06Z",
     "actions_checked_at": null,
     "signals": [],
     "languages": {}

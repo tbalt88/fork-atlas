@@ -12,10 +12,10 @@
     "full_name": "OpenHands/OpenHands",
     "url": "https://github.com/OpenHands/OpenHands",
     "description": "🙌 OpenHands: AI-Driven Development",
-    "stars": 95374,
-    "forks": 12809,
+    "stars": 95433,
+    "forks": 12825,
     "watchers": 504,
-    "open_issues": 1375,
+    "open_issues": 1376,
     "language": "TypeScript",
     "topics": [
       "agent",
@@ -32,13 +32,13 @@
     "homepage": "https://openhands.dev",
     "default_branch": "main",
     "created_at": "2024-03-13T03:33:31Z",
-    "pushed_at": "2026-12-11T23:22:54Z",
+    "pushed_at": "2026-12-12T19:42:56Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-09-29T12:59:38Z",
-    "metadata_refreshed_at": "2026-12-11T23:39:55Z",
+    "metadata_refreshed_at": "2026-12-12T22:20:28Z",
     "actions_checked_at": null,
     "signals": [
       "claude-skill"
