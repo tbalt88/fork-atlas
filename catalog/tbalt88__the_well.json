@@ -15,8 +15,8 @@
     "full_name": "PolymathicAI/the_well",
     "url": "https://github.com/PolymathicAI/the_well",
     "description": "A 15TB Collection of Physics Simulation Datasets",
-    "stars": 4621,
-    "forks": 583,
+    "stars": 4623,
+    "forks": 584,
     "watchers": 51,
     "open_issues": 26,
     "language": "Jupyter Notebook",
@@ -31,7 +31,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:01Z",
-    "metadata_refreshed_at": "2026-12-11T23:40:39Z",
+    "metadata_refreshed_at": "2026-12-13T21:49:59Z",
     "signals": [
       "gh-actions"
     ],

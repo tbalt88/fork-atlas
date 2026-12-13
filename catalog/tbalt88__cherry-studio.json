@@ -16,10 +16,10 @@
     "full_name": "CherryHQ/cherry-studio",
     "url": "https://github.com/CherryHQ/cherry-studio",
     "description": "Your AI workspace for models, agents, and productivity.",
-    "stars": 54369,
-    "forks": 5373,
-    "watchers": 201,
-    "open_issues": 3672,
+    "stars": 54396,
+    "forks": 5379,
+    "watchers": 202,
+    "open_issues": 3712,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -40,13 +40,13 @@
     "homepage": "https://cherryai.com",
     "default_branch": "main",
     "created_at": "2024-05-24T01:56:26Z",
-    "pushed_at": "2026-12-12T22:20:27Z",
+    "pushed_at": "2026-12-13T19:20:46Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-09-03T17:26:27Z",
-    "metadata_refreshed_at": "2026-12-12T22:20:46Z",
+    "metadata_refreshed_at": "2026-12-13T21:49:32Z",
     "actions_checked_at": "2026-09-03T17:26:27Z",
     "signals": [
       "claude-skill"

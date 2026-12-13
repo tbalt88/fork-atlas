@@ -12,8 +12,8 @@
     "full_name": "Edge0-AI/Audio8_TTS",
     "url": "https://github.com/Edge0-AI/Audio8_TTS",
     "description": "SOTA-Class TTS at Compact Scale",
-    "stars": 2811,
-    "forks": 341,
+    "stars": 2816,
+    "forks": 343,
     "watchers": 46,
     "open_issues": 10,
     "language": "Python",
@@ -28,7 +28,7 @@
   },
   "meta": {
     "discovered_at": "2026-10-16T11:30:52Z",
-    "metadata_refreshed_at": "2026-12-12T22:20:24Z",
+    "metadata_refreshed_at": "2026-12-13T21:48:59Z",
     "actions_checked_at": null,
     "signals": [
       "gh-actions"

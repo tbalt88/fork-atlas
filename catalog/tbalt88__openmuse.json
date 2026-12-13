@@ -12,7 +12,7 @@
     "full_name": "CopilotKit/openfuse",
     "url": "https://github.com/CopilotKit/openfuse",
     "description": "A personal agent with a browser, terminal, files, and work that keeps going built with CopilotKit and AG-UI.",
-    "stars": 6684,
+    "stars": 6688,
     "forks": 991,
     "watchers": 22,
     "open_issues": 71,
@@ -22,13 +22,13 @@
     "homepage": "https://open.bot",
     "default_branch": "main",
     "created_at": "2026-09-15T16:05:44Z",
-    "pushed_at": "2026-12-12T13:59:12Z",
+    "pushed_at": "2026-12-13T02:48:32Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-10-17T10:50:53Z",
-    "metadata_refreshed_at": "2026-12-12T22:20:23Z",
+    "metadata_refreshed_at": "2026-12-13T21:48:57Z",
     "actions_checked_at": null,
     "signals": [
       "docker",
