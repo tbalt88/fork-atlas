@@ -15,10 +15,10 @@
     "full_name": "decolua/9router",
     "url": "https://github.com/decolua/9router",
     "description": "Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits.",
-    "stars": 33416,
-    "forks": 6544,
+    "stars": 33448,
+    "forks": 6552,
     "watchers": 134,
-    "open_issues": 2994,
+    "open_issues": 3005,
     "language": "JavaScript",
     "topics": [
       "ai-agents",
@@ -52,7 +52,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:13Z",
-    "metadata_refreshed_at": "2026-12-13T21:50:17Z",
+    "metadata_refreshed_at": "2026-12-15T02:00:03Z",
     "signals": [
       "claude-md",
       "docker",

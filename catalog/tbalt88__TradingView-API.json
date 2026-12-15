@@ -12,7 +12,7 @@
     "full_name": "Mathieu2301/TickWire",
     "url": "https://github.com/Mathieu2301/TickWire",
     "description": "Open-source market data toolkit for TypeScript: official data sources, local indicators and backtests.",
-    "stars": 6164,
+    "stars": 6165,
     "forks": 1071,
     "watchers": 70,
     "open_issues": 76,
@@ -35,7 +35,7 @@
   },
   "meta": {
     "discovered_at": "2026-10-03T11:44:35Z",
-    "metadata_refreshed_at": "2026-12-13T21:49:03Z",
+    "metadata_refreshed_at": "2026-12-15T01:59:03Z",
     "actions_checked_at": null,
     "signals": [
       "gh-actions",

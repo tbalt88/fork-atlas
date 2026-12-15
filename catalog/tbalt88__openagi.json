@@ -16,7 +16,7 @@
     "url": "https://github.com/aiplanethub/openagi",
     "description": "Paving the way for open agents and AGI for all.",
     "stars": 621,
-    "forks": 132,
+    "forks": 131,
     "watchers": 12,
     "open_issues": 11,
     "language": "Jupyter Notebook",
@@ -43,7 +43,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:57Z",
-    "metadata_refreshed_at": "2026-12-09T21:16:14Z",
+    "metadata_refreshed_at": "2026-12-15T02:01:39Z",
     "signals": [
       "gh-actions"
     ],

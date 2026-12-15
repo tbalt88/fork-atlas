@@ -15,7 +15,7 @@
     "full_name": "microsoft/PowerApps-Samples",
     "url": "https://github.com/microsoft/PowerApps-Samples",
     "description": "Sample code for Power Apps, including Dataverse, model-driven apps, canvas apps, Power Apps component framework, portals, and AI Builder.",
-    "stars": 2014,
+    "stars": 2015,
     "forks": 1826,
     "watchers": 121,
     "open_issues": 47,
@@ -44,7 +44,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:14:29Z",
-    "metadata_refreshed_at": "2026-12-13T21:52:54Z",
+    "metadata_refreshed_at": "2026-12-15T02:02:09Z",
     "signals": [
       "claude-md",
       "node",

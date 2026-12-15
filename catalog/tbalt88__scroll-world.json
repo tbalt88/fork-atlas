@@ -15,8 +15,8 @@
     "full_name": "oso95/scroll-world",
     "url": "https://github.com/oso95/scroll-world",
     "description": "A skill that turn any brand into a scrollable 3D world landing page",
-    "stars": 11834,
-    "forks": 1258,
+    "stars": 11852,
+    "forks": 1260,
     "watchers": 52,
     "open_issues": 11,
     "language": "JavaScript",
@@ -31,7 +31,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:12Z",
-    "metadata_refreshed_at": "2026-12-13T21:50:15Z",
+    "metadata_refreshed_at": "2026-12-15T02:00:01Z",
     "signals": [
       "claude-skill"
     ],
