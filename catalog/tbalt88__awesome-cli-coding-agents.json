@@ -15,23 +15,23 @@
     "full_name": "bradAGI/awesome-cli-coding-agents",
     "url": "https://github.com/bradAGI/awesome-cli-coding-agents",
     "description": "Curated directory of terminal-native AI coding agents and the harnesses that orchestrate them. Covers open-source tools (Pi, OpenCode, Aider, Goose), platform agents (Claude Code, Codex, Gemini CLI), parallel runners, autonomous loops, and agent infrastructure. ",
-    "stars": 1539,
-    "forks": 762,
+    "stars": 1544,
+    "forks": 763,
     "watchers": 12,
-    "open_issues": 312,
+    "open_issues": 273,
     "language": "Python",
     "topics": [],
     "license": null,
     "homepage": null,
     "default_branch": "main",
     "created_at": "2026-02-07T00:53:24Z",
-    "pushed_at": "2026-12-07T21:14:14Z",
+    "pushed_at": "2026-12-15T18:11:36Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:35Z",
-    "metadata_refreshed_at": "2026-12-15T02:00:27Z",
+    "metadata_refreshed_at": "2026-12-16T02:27:00Z",
     "signals": [
       "gh-actions"
     ],

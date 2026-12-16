@@ -15,10 +15,10 @@
     "full_name": "opensandbox-group/OpenSandbox",
     "url": "https://github.com/opensandbox-group/OpenSandbox",
     "description": "Secure, Fast, and Extensible Sandbox runtime for AI agents.",
-    "stars": 18430,
-    "forks": 1834,
-    "watchers": 67,
-    "open_issues": 366,
+    "stars": 18462,
+    "forks": 1841,
+    "watchers": 65,
+    "open_issues": 369,
     "language": "Go",
     "topics": [
       "aaif",
@@ -32,13 +32,13 @@
     "homepage": "https://open-sandbox.ai",
     "default_branch": "main",
     "created_at": "2025-12-17T08:41:09Z",
-    "pushed_at": "2026-12-15T01:58:39Z",
+    "pushed_at": "2026-12-15T14:57:40Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:11:48Z",
-    "metadata_refreshed_at": "2026-12-15T01:59:36Z",
+    "metadata_refreshed_at": "2026-12-16T02:26:17Z",
     "signals": [
       "claude-md",
       "docker",

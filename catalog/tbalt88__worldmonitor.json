@@ -15,10 +15,10 @@
     "full_name": "koala73/worldmonitor",
     "url": "https://github.com/koala73/worldmonitor",
     "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-    "stars": 94785,
-    "forks": 14754,
-    "watchers": 529,
-    "open_issues": 381,
+    "stars": 95026,
+    "forks": 14775,
+    "watchers": 531,
+    "open_issues": 372,
     "language": "TypeScript",
     "topics": [
       "agent",
@@ -39,13 +39,13 @@
     "homepage": "https://www.worldmonitor.app",
     "default_branch": "main",
     "created_at": "2026-01-08T17:26:06Z",
-    "pushed_at": "2026-12-14T21:00:00Z",
+    "pushed_at": "2026-12-15T20:33:06Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:15Z",
-    "metadata_refreshed_at": "2026-12-15T02:01:00Z",
+    "metadata_refreshed_at": "2026-12-16T02:27:28Z",
     "signals": [
       "docker",
       "gh-actions",

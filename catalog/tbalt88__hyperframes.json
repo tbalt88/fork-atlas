@@ -15,10 +15,10 @@
     "full_name": "heygen-com/hyperframes",
     "url": "https://github.com/heygen-com/hyperframes",
     "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-    "stars": 104388,
-    "forks": 9936,
+    "stars": 106884,
+    "forks": 10091,
     "watchers": 237,
-    "open_issues": 291,
+    "open_issues": 317,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -46,13 +46,13 @@
     "homepage": "https://hyperframes.studio",
     "default_branch": "main",
     "created_at": "2026-03-10T01:51:06Z",
-    "pushed_at": "2026-12-15T02:00:15Z",
+    "pushed_at": "2026-12-16T02:20:09Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:25Z",
-    "metadata_refreshed_at": "2026-12-15T02:00:17Z",
+    "metadata_refreshed_at": "2026-12-16T02:26:52Z",
     "signals": [
       "claude-skill",
       "gh-actions"
