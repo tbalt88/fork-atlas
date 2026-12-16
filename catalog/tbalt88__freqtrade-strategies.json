@@ -15,7 +15,7 @@
     "full_name": "freqtrade/freqtrade-strategies",
     "url": "https://github.com/freqtrade/freqtrade-strategies",
     "description": "Free trading strategies for Freqtrade bot",
-    "stars": 5721,
+    "stars": 5723,
     "forks": 1470,
     "watchers": 174,
     "open_issues": 13,
@@ -38,7 +38,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:11:59Z",
-    "metadata_refreshed_at": "2026-12-16T02:26:26Z",
+    "metadata_refreshed_at": "2026-12-16T17:21:37Z",
     "signals": [],
     "languages": {
       "Python": 370085

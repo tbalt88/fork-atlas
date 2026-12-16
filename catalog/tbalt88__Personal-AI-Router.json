@@ -19,20 +19,20 @@
     "stars": 1840,
     "forks": 325,
     "watchers": 23,
-    "open_issues": 77,
+    "open_issues": 78,
     "language": "Go",
     "topics": [],
     "license": "Apache-2.0",
     "homepage": null,
     "default_branch": "develop",
     "created_at": "2026-07-02T20:03:57Z",
-    "pushed_at": "2026-12-15T18:21:13Z",
+    "pushed_at": "2026-12-16T12:00:48Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-09-08T20:21:30Z",
-    "metadata_refreshed_at": "2026-12-16T02:26:00Z",
+    "metadata_refreshed_at": "2026-12-16T17:21:06Z",
     "actions_checked_at": "2026-09-08T20:27:23Z",
     "signals": [
       "make",

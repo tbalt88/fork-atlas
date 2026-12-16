@@ -18,7 +18,7 @@
     "stars": 818,
     "forks": 82,
     "watchers": 2,
-    "open_issues": 29,
+    "open_issues": 27,
     "language": "Rust",
     "topics": [
       "api",
@@ -33,13 +33,13 @@
     "homepage": null,
     "default_branch": "main",
     "created_at": "2025-06-17T18:20:15Z",
-    "pushed_at": "2026-12-16T01:09:19Z",
+    "pushed_at": "2026-12-16T09:08:53Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:35Z",
-    "metadata_refreshed_at": "2026-12-16T02:27:44Z",
+    "metadata_refreshed_at": "2026-12-16T17:23:08Z",
     "signals": [
       "docker",
       "gh-actions",

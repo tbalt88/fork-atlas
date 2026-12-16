@@ -15,10 +15,10 @@
     "full_name": "ruvnet/RuView",
     "url": "https://github.com/ruvnet/RuView",
     "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
-    "stars": 107480,
-    "forks": 13995,
-    "watchers": 947,
-    "open_issues": 423,
+    "stars": 107559,
+    "forks": 14010,
+    "watchers": 945,
+    "open_issues": 425,
     "language": "Rust",
     "topics": [
       "claude",
@@ -45,13 +45,13 @@
     "homepage": "https://cognitum.one",
     "default_branch": "main",
     "created_at": "2025-06-07T04:32:30Z",
-    "pushed_at": "2026-12-16T00:25:03Z",
+    "pushed_at": "2026-12-16T12:14:47Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:14:00Z",
-    "metadata_refreshed_at": "2026-12-16T02:28:05Z",
+    "metadata_refreshed_at": "2026-12-16T17:23:33Z",
     "signals": [],
     "languages": {
       "Rust": 11541539,

@@ -12,10 +12,10 @@
     "full_name": "jub0t/Concat",
     "url": "https://github.com/jub0t/Concat",
     "description": "The open-source CapCut alternative (with MCP).",
-    "stars": 27558,
-    "forks": 3395,
+    "stars": 27787,
+    "forks": 3410,
     "watchers": 123,
-    "open_issues": 365,
+    "open_issues": 366,
     "language": "Rust",
     "topics": [
       "ffmpeg",
@@ -44,7 +44,7 @@
   },
   "meta": {
     "discovered_at": "2026-10-29T13:10:31Z",
-    "metadata_refreshed_at": "2026-12-16T02:25:35Z",
+    "metadata_refreshed_at": "2026-12-16T17:20:36Z",
     "actions_checked_at": null,
     "signals": [],
     "languages": {}

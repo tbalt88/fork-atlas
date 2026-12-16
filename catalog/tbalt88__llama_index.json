@@ -15,10 +15,10 @@
     "full_name": "run-llama/llama_index",
     "url": "https://github.com/run-llama/llama_index",
     "description": "LlamaIndex is the document processing platform for AI",
-    "stars": 53270,
-    "forks": 8818,
+    "stars": 53273,
+    "forks": 8826,
     "watchers": 302,
-    "open_issues": 1829,
+    "open_issues": 1746,
     "language": "Python",
     "topics": [
       "agents",
@@ -42,7 +42,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:14:21Z",
-    "metadata_refreshed_at": "2026-12-16T02:28:22Z",
+    "metadata_refreshed_at": "2026-12-16T17:23:52Z",
     "signals": [
       "gh-actions",
       "make"
