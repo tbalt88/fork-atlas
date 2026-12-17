@@ -15,10 +15,10 @@
     "full_name": "CopilotKit/CopilotKit",
     "url": "https://github.com/CopilotKit/CopilotKit",
     "description": "The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI Protocol",
-    "stars": 39303,
-    "forks": 4913,
+    "stars": 39311,
+    "forks": 4916,
     "watchers": 183,
-    "open_issues": 452,
+    "open_issues": 454,
     "language": "TypeScript",
     "topics": [
       "agent",
@@ -52,7 +52,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:11:52Z",
-    "metadata_refreshed_at": "2026-12-16T17:21:30Z",
+    "metadata_refreshed_at": "2026-12-17T13:19:18Z",
     "signals": [
       "claude-md",
       "gh-actions",

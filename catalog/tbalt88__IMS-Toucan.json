@@ -16,9 +16,9 @@
     "url": "https://github.com/DigitalPhonetics/IMS-Toucan",
     "description": "Controllable and fast Text-to-Speech for over 7000 languages!",
     "stars": 2213,
-    "forks": 316,
+    "forks": 317,
     "watchers": 25,
-    "open_issues": 4,
+    "open_issues": 5,
     "language": "Python",
     "topics": [
       "deep-learning",
@@ -40,7 +40,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:14:12Z",
-    "metadata_refreshed_at": "2026-12-12T22:22:48Z",
+    "metadata_refreshed_at": "2026-12-17T13:21:53Z",
     "signals": [],
     "languages": {
       "Python": 1204968

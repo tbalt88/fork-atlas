@@ -15,10 +15,10 @@
     "full_name": "DietrichGebert/ponytail",
     "url": "https://github.com/DietrichGebert/ponytail",
     "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-    "stars": 214514,
-    "forks": 12744,
+    "stars": 215124,
+    "forks": 12603,
     "watchers": 492,
-    "open_issues": 405,
+    "open_issues": 412,
     "language": "JavaScript",
     "topics": [
       "agent-skills",
@@ -42,7 +42,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:17Z",
-    "metadata_refreshed_at": "2026-12-16T17:21:58Z",
+    "metadata_refreshed_at": "2026-12-17T13:19:49Z",
     "signals": [
       "claude-skill",
       "gh-actions"

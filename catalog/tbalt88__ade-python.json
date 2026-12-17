@@ -18,7 +18,7 @@
     "stars": 1047,
     "forks": 167,
     "watchers": 9,
-    "open_issues": 14,
+    "open_issues": 10,
     "language": "Python",
     "topics": [],
     "license": "Apache-2.0",
@@ -31,7 +31,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:14:09Z",
-    "metadata_refreshed_at": "2026-12-16T17:23:40Z",
+    "metadata_refreshed_at": "2026-12-17T13:21:50Z",
     "signals": [
       "docker",
       "gh-actions",

@@ -15,10 +15,10 @@
     "full_name": "BigBodyCobain/Shadowbroker",
     "url": "https://github.com/BigBodyCobain/Shadowbroker",
     "description": "Open-source intelligence for the global theater. Track everything from the corporate/private jets of the wealthy, and spy satellites, to seismic events in one unified interface. Hook an AI agent up to have it parse through data and find previously unseen correlations. The knowledge is available to all but rarely aggregated in the open, until now.",
-    "stars": 11961,
-    "forks": 1918,
+    "stars": 11967,
+    "forks": 1921,
     "watchers": 108,
-    "open_issues": 21,
+    "open_issues": 28,
     "language": "Python",
     "topics": [
       "ads-b",
@@ -46,13 +46,13 @@
     "homepage": "8Uk9f5WfJndkC9VkFRLDwEpHgD2KD8BcFbqh5zuBpump",
     "default_branch": "main",
     "created_at": "2026-03-05T03:59:55Z",
-    "pushed_at": "2026-12-16T06:38:17Z",
+    "pushed_at": "2026-12-17T13:17:18Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:43Z",
-    "metadata_refreshed_at": "2026-12-16T17:22:24Z",
+    "metadata_refreshed_at": "2026-12-17T13:20:20Z",
     "signals": [
       "docker",
       "gh-actions",

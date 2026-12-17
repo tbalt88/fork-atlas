@@ -15,10 +15,10 @@
     "full_name": "blakeblackshear/frigate",
     "url": "https://github.com/blakeblackshear/frigate",
     "description": "NVR with realtime local object detection for IP cameras",
-    "stars": 38667,
-    "forks": 4037,
+    "stars": 38695,
+    "forks": 4039,
     "watchers": 273,
-    "open_issues": 94,
+    "open_issues": 95,
     "language": "Python",
     "topics": [
       "ai",
@@ -44,7 +44,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:33Z",
-    "metadata_refreshed_at": "2026-12-16T17:22:16Z",
+    "metadata_refreshed_at": "2026-12-17T13:20:09Z",
     "signals": [
       "claude-md",
       "docker",

@@ -12,10 +12,10 @@
     "full_name": "gotenberg/gotenberg",
     "url": "https://github.com/gotenberg/gotenberg",
     "description": "A developer-friendly API for converting many document formats into PDF files, and more!",
-    "stars": 13803,
+    "stars": 13806,
     "forks": 924,
     "watchers": 76,
-    "open_issues": 10,
+    "open_issues": 12,
     "language": "Go",
     "topics": [
       "api",
@@ -49,7 +49,7 @@
   },
   "meta": {
     "discovered_at": "2026-10-28T13:03:13Z",
-    "metadata_refreshed_at": "2026-12-16T17:20:37Z",
+    "metadata_refreshed_at": "2026-12-17T13:18:18Z",
     "actions_checked_at": null,
     "signals": [],
     "languages": {}

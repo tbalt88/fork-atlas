@@ -15,10 +15,10 @@
     "full_name": "debpalash/VoiceStudio",
     "url": "https://github.com/debpalash/VoiceStudio",
     "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-    "stars": 128920,
-    "forks": 14511,
-    "watchers": 420,
-    "open_issues": 72,
+    "stars": 129318,
+    "forks": 14557,
+    "watchers": 422,
+    "open_issues": 74,
     "language": "Python",
     "topics": [
       "ai",
@@ -45,13 +45,13 @@
     "homepage": "https://voicestudio.sh",
     "default_branch": "main",
     "created_at": "2026-04-09T21:40:26Z",
-    "pushed_at": "2026-12-16T12:46:49Z",
+    "pushed_at": "2026-12-17T07:49:55Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:37Z",
-    "metadata_refreshed_at": "2026-12-16T17:22:19Z",
+    "metadata_refreshed_at": "2026-12-17T13:20:14Z",
     "signals": [
       "claude-md",
       "claude-skill",

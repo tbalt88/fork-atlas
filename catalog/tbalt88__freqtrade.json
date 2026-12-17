@@ -15,10 +15,10 @@
     "full_name": "freqtrade/freqtrade",
     "url": "https://github.com/freqtrade/freqtrade",
     "description": "Free, open source crypto trading bot",
-    "stars": 57998,
-    "forks": 11945,
-    "watchers": 793,
-    "open_issues": 24,
+    "stars": 58026,
+    "forks": 11950,
+    "watchers": 794,
+    "open_issues": 26,
     "language": "Python",
     "topics": [
       "algorithmic-trading",
@@ -35,13 +35,13 @@
     "homepage": "https://www.freqtrade.io",
     "default_branch": "develop",
     "created_at": "2017-05-17T23:48:53Z",
-    "pushed_at": "2026-12-16T06:21:57Z",
+    "pushed_at": "2026-12-17T05:40:51Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:00Z",
-    "metadata_refreshed_at": "2026-12-16T17:21:38Z",
+    "metadata_refreshed_at": "2026-12-17T13:19:27Z",
     "signals": [
       "docker",
       "gh-actions"
