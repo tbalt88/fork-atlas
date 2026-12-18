@@ -17,8 +17,8 @@
     "description": "An AI-powered data science team of agents to help you perform common data science tasks 10X faster.",
     "stars": 5538,
     "forks": 946,
-    "watchers": 89,
-    "open_issues": 41,
+    "watchers": 87,
+    "open_issues": 44,
     "language": "Python",
     "topics": [
       "agents",
@@ -45,7 +45,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:28Z",
-    "metadata_refreshed_at": "2026-12-17T13:21:06Z",
+    "metadata_refreshed_at": "2026-12-18T12:57:16Z",
     "signals": [
       "python"
     ],

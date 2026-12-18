@@ -15,8 +15,8 @@
     "full_name": "VectifyAI/PageIndex",
     "url": "https://github.com/VectifyAI/PageIndex",
     "description": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
-    "stars": 41361,
-    "forks": 3551,
+    "stars": 41386,
+    "forks": 3552,
     "watchers": 151,
     "open_issues": 201,
     "language": "Python",
@@ -44,7 +44,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:33Z",
-    "metadata_refreshed_at": "2026-12-17T13:21:10Z",
+    "metadata_refreshed_at": "2026-12-18T12:57:20Z",
     "signals": [
       "gh-actions"
     ],

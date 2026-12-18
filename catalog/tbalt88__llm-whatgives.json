@@ -15,10 +15,10 @@
     "full_name": "AlexsJones/llmfit",
     "url": "https://github.com/AlexsJones/llmfit",
     "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
-    "stars": 41428,
-    "forks": 2726,
+    "stars": 41520,
+    "forks": 2731,
     "watchers": 115,
-    "open_issues": 79,
+    "open_issues": 82,
     "language": "Rust",
     "topics": [
       "gguf",
@@ -32,13 +32,13 @@
     "homepage": null,
     "default_branch": "main",
     "created_at": "2026-02-15T16:11:31Z",
-    "pushed_at": "2026-12-17T07:23:26Z",
+    "pushed_at": "2026-12-18T07:35:45Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:02Z",
-    "metadata_refreshed_at": "2026-12-17T13:20:38Z",
+    "metadata_refreshed_at": "2026-12-18T12:56:54Z",
     "signals": [
       "docker",
       "gh-actions",

@@ -15,10 +15,10 @@
     "full_name": "addyosmani/agent-skills",
     "url": "https://github.com/addyosmani/agent-skills",
     "description": "Production-grade engineering skills for AI coding agents.",
-    "stars": 125410,
-    "forks": 13075,
-    "watchers": 597,
-    "open_issues": 136,
+    "stars": 125565,
+    "forks": 13096,
+    "watchers": 598,
+    "open_issues": 142,
     "language": "JavaScript",
     "topics": [
       "agent-skills",
@@ -38,7 +38,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:41Z",
-    "metadata_refreshed_at": "2026-12-17T13:20:18Z",
+    "metadata_refreshed_at": "2026-12-18T12:56:40Z",
     "signals": [
       "claude-md",
       "gh-actions",

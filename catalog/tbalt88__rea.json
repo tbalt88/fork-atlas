@@ -12,10 +12,10 @@
     "full_name": "morluto/rea",
     "url": "https://github.com/morluto/rea",
     "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-    "stars": 502457,
-    "forks": 120339,
-    "watchers": 1877,
-    "open_issues": 1032,
+    "stars": 503541,
+    "forks": 120496,
+    "watchers": 1880,
+    "open_issues": 1059,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -43,13 +43,13 @@
     "homepage": "https://rea.tools",
     "default_branch": "main",
     "created_at": "2026-04-14T00:51:32Z",
-    "pushed_at": "2026-12-17T13:17:33Z",
+    "pushed_at": "2026-12-18T12:51:36Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-10-18T11:15:12Z",
-    "metadata_refreshed_at": "2026-12-17T13:18:29Z",
+    "metadata_refreshed_at": "2026-12-18T12:55:11Z",
     "actions_checked_at": null,
     "signals": [
       "claude-skill",

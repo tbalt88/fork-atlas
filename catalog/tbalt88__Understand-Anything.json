@@ -15,10 +15,10 @@
     "full_name": "KnowifyLab/Understand-Anything",
     "url": "https://github.com/KnowifyLab/Understand-Anything",
     "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
-    "stars": 96757,
-    "forks": 8219,
+    "stars": 96910,
+    "forks": 8231,
     "watchers": 299,
-    "open_issues": 368,
+    "open_issues": 370,
     "language": "TypeScript",
     "topics": [
       "antigravity-skills",
@@ -43,13 +43,13 @@
     "homepage": "https://understand-anything.com/",
     "default_branch": "main",
     "created_at": "2026-03-15T02:30:51Z",
-    "pushed_at": "2026-12-17T12:17:22Z",
+    "pushed_at": "2026-12-18T12:38:26Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:47Z",
-    "metadata_refreshed_at": "2026-12-17T13:20:25Z",
+    "metadata_refreshed_at": "2026-12-18T12:56:45Z",
     "signals": [
       "claude-md",
       "gh-actions",

@@ -16,10 +16,10 @@
     "full_name": "diffusionstudio/editor",
     "url": "https://github.com/diffusionstudio/editor",
     "description": "The VS Code of video editing, built for agents.",
-    "stars": 3689,
-    "forks": 341,
+    "stars": 3691,
+    "forks": 342,
     "watchers": 13,
-    "open_issues": 45,
+    "open_issues": 46,
     "language": "TypeScript",
     "topics": [],
     "license": "MPL-2.0",
@@ -32,7 +32,7 @@
   },
   "meta": {
     "discovered_at": "2026-09-08T20:21:33Z",
-    "metadata_refreshed_at": "2026-12-17T13:18:53Z",
+    "metadata_refreshed_at": "2026-12-18T12:55:30Z",
     "actions_checked_at": "2026-09-08T20:27:26Z",
     "signals": [
       "gh-actions",

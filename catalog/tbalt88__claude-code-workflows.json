@@ -16,7 +16,7 @@
     "url": "https://github.com/shinpr/claude-code-workflows",
     "description": "Development workflows for Claude Code that keep broad exploration focused on the outcome you approved.",
     "stars": 728,
-    "forks": 106,
+    "forks": 105,
     "watchers": 8,
     "open_issues": 0,
     "language": "JavaScript",
@@ -47,7 +47,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:16Z",
-    "metadata_refreshed_at": "2026-12-17T13:19:48Z",
+    "metadata_refreshed_at": "2026-12-18T12:56:16Z",
     "signals": [
       "claude-skill",
       "gh-actions"
