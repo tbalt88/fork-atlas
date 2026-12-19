@@ -12,8 +12,8 @@
     "full_name": "fleetbase/fleetbase",
     "url": "https://github.com/fleetbase/fleetbase",
     "description": "Modular logistics and supply chain operating system (LSOS)",
-    "stars": 5168,
-    "forks": 1329,
+    "stars": 5172,
+    "forks": 1333,
     "watchers": 54,
     "open_issues": 15,
     "language": "JavaScript",
@@ -45,7 +45,7 @@
   },
   "meta": {
     "discovered_at": "2026-09-15T11:50:18Z",
-    "metadata_refreshed_at": "2026-12-18T12:55:22Z",
+    "metadata_refreshed_at": "2026-12-19T12:22:43Z",
     "actions_checked_at": null,
     "signals": [
       "gh-actions",

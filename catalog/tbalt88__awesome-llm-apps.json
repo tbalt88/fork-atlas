@@ -15,10 +15,10 @@
     "full_name": "Shubhamsaboo/awesome-llm-apps",
     "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
     "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-    "stars": 148448,
-    "forks": 21918,
-    "watchers": 1294,
-    "open_issues": 12,
+    "stars": 148553,
+    "forks": 21931,
+    "watchers": 1295,
+    "open_issues": 19,
     "language": "Python",
     "topics": [
       "agents",
@@ -36,7 +36,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:14:27Z",
-    "metadata_refreshed_at": "2026-12-18T12:58:08Z",
+    "metadata_refreshed_at": "2026-12-19T12:25:46Z",
     "signals": [
       "docker",
       "gh-actions",

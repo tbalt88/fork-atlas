@@ -15,8 +15,8 @@
     "full_name": "sickn33/agentic-awesome-skills",
     "url": "https://github.com/sickn33/agentic-awesome-skills",
     "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-    "stars": 51711,
-    "forks": 7550,
+    "stars": 51819,
+    "forks": 7577,
     "watchers": 301,
     "open_issues": 19,
     "language": "Python",
@@ -46,13 +46,13 @@
     "homepage": "https://aaskills.tech/",
     "default_branch": "main",
     "created_at": "2026-01-14T17:48:09Z",
-    "pushed_at": "2026-12-18T10:36:03Z",
+    "pushed_at": "2026-12-19T11:37:44Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:31Z",
-    "metadata_refreshed_at": "2026-12-18T12:57:18Z",
+    "metadata_refreshed_at": "2026-12-19T12:24:51Z",
     "signals": [
       "gh-actions",
       "node"
