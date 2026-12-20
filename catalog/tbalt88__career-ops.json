@@ -15,10 +15,10 @@
     "full_name": "career-ops-hq/career-ops",
     "url": "https://github.com/career-ops-hq/career-ops",
     "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
-    "stars": 89438,
-    "forks": 16238,
+    "stars": 89610,
+    "forks": 16258,
     "watchers": 245,
-    "open_issues": 727,
+    "open_issues": 751,
     "language": "JavaScript",
     "topics": [
       "agent-skills",
@@ -46,13 +46,13 @@
     "homepage": "https://career-ops.org",
     "default_branch": "main",
     "created_at": "2026-04-04T18:21:18Z",
-    "pushed_at": "2026-12-19T12:21:19Z",
+    "pushed_at": "2026-12-20T11:32:28Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:40Z",
-    "metadata_refreshed_at": "2026-12-19T12:24:07Z",
+    "metadata_refreshed_at": "2026-12-20T12:31:00Z",
     "signals": [
       "claude-md",
       "claude-skill",

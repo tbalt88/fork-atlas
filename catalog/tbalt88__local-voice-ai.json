@@ -15,7 +15,7 @@
     "full_name": "ShayneP/local-voice-ai",
     "url": "https://github.com/ShayneP/local-voice-ai",
     "description": "Local voice AI powered by llama-cpp, Kokoro, Nemotron STT, and LiveKit.",
-    "stars": 742,
+    "stars": 743,
     "forks": 229,
     "watchers": 13,
     "open_issues": 5,
@@ -31,7 +31,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:57Z",
-    "metadata_refreshed_at": "2026-12-17T13:21:38Z",
+    "metadata_refreshed_at": "2026-12-20T12:32:19Z",
     "signals": [
       "docker",
       "gh-actions",

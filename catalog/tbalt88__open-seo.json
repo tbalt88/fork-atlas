@@ -15,10 +15,10 @@
     "full_name": "every-app/open-seo",
     "url": "https://github.com/every-app/open-seo",
     "description": "Open source alternative to Semrush and Ahrefs",
-    "stars": 30966,
-    "forks": 4542,
+    "stars": 31030,
+    "forks": 4558,
     "watchers": 99,
-    "open_issues": 96,
+    "open_issues": 101,
     "language": "TypeScript",
     "topics": [
       "backlink-analysis",
@@ -43,7 +43,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:11:43Z",
-    "metadata_refreshed_at": "2026-12-19T12:23:04Z",
+    "metadata_refreshed_at": "2026-12-20T12:29:48Z",
     "signals": [
       "claude-md",
       "claude-skill",

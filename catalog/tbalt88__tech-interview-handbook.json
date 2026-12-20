@@ -15,8 +15,8 @@
     "full_name": "yangshun/tech-interview-handbook",
     "url": "https://github.com/yangshun/tech-interview-handbook",
     "description": "Curated coding interview preparation materials for busy software engineers",
-    "stars": 144014,
-    "forks": 16920,
+    "stars": 144043,
+    "forks": 16916,
     "watchers": 2198,
     "open_issues": 39,
     "language": "TypeScript",
@@ -42,7 +42,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:14:16Z",
-    "metadata_refreshed_at": "2026-12-19T12:25:33Z",
+    "metadata_refreshed_at": "2026-12-20T12:32:34Z",
     "signals": [
       "gh-actions",
       "nextjs",

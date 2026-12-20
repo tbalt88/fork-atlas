@@ -33,13 +33,13 @@
     "homepage": "https://microsoft.github.io/power-platform-skills/",
     "default_branch": "main",
     "created_at": "2026-01-21T18:25:14Z",
-    "pushed_at": "2026-12-19T11:42:51Z",
+    "pushed_at": "2026-12-19T23:03:17Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:07Z",
-    "metadata_refreshed_at": "2026-12-19T12:23:30Z",
+    "metadata_refreshed_at": "2026-12-20T12:30:18Z",
     "signals": [
       "claude-md",
       "gh-actions"

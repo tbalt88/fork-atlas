@@ -15,8 +15,8 @@
   "upstream": {
     "full_name": "Hyacinthe-primus/File-Converter-Pro",
     "url": "https://github.com/Hyacinthe-primus/File-Converter-Pro",
-    "description": "Free offline all-in-one file converter for Windows. Converts documents, images, audio and video locally. No uploads, no internet, no dependencies. Built with Python & PySide6. Features dark/light theme, stats dashboard, achievements, and multi-engine fallback.",
-    "stars": 618,
+    "description": "Offline all-in-one file converter for Windows. Converts documents, images, audio and video locally. No uploads, no internet, no dependencies. Built with Python & PySide6. Features dark/light theme, stats dashboard, achievements, and multi-engine fallback.",
+    "stars": 619,
     "forks": 85,
     "watchers": 7,
     "open_issues": 2,
@@ -41,13 +41,13 @@
     "homepage": "https://file-converter-pro.org/",
     "default_branch": "main",
     "created_at": "2026-04-04T20:32:38Z",
-    "pushed_at": "2026-12-15T00:50:32Z",
+    "pushed_at": "2026-12-20T01:45:48Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-09-08T20:21:29Z",
-    "metadata_refreshed_at": "2026-12-18T12:55:27Z",
+    "metadata_refreshed_at": "2026-12-20T12:29:29Z",
     "actions_checked_at": "2026-09-08T20:27:20Z",
     "signals": [
       "python"

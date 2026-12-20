@@ -15,10 +15,10 @@
     "full_name": "mem0ai/mem0",
     "url": "https://github.com/mem0ai/mem0",
     "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
-    "stars": 70712,
-    "forks": 8474,
+    "stars": 70744,
+    "forks": 8478,
     "watchers": 256,
-    "open_issues": 1229,
+    "open_issues": 1256,
     "language": "Python",
     "topics": [
       "agentic-memory",
@@ -46,7 +46,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:25Z",
-    "metadata_refreshed_at": "2026-12-19T12:24:45Z",
+    "metadata_refreshed_at": "2026-12-20T12:31:44Z",
     "signals": [
       "claude-md",
       "gh-actions",

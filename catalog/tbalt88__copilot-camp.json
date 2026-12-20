@@ -15,8 +15,8 @@
     "full_name": "microsoft/copilot-camp",
     "url": "https://github.com/microsoft/copilot-camp",
     "description": "Hands-on labs for extending Microsoft 365 Copilot and building custom engine agents",
-    "stars": 685,
-    "forks": 182,
+    "stars": 686,
+    "forks": 183,
     "watchers": 22,
     "open_issues": 173,
     "language": "C#",
@@ -31,7 +31,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:30Z",
-    "metadata_refreshed_at": "2026-12-19T12:24:50Z",
+    "metadata_refreshed_at": "2026-12-20T12:31:49Z",
     "signals": [
       "claude-skill",
       "gh-actions"

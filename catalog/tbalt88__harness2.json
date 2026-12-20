@@ -12,10 +12,10 @@
     "full_name": "google-research/harness2",
     "url": "https://github.com/google-research/harness2",
     "description": null,
-    "stars": 30208,
-    "forks": 3016,
-    "watchers": 131,
-    "open_issues": 222,
+    "stars": 30568,
+    "forks": 3051,
+    "watchers": 134,
+    "open_issues": 224,
     "language": "Python",
     "topics": [],
     "license": "Apache-2.0",
@@ -28,7 +28,7 @@
   },
   "meta": {
     "discovered_at": "2026-10-19T13:27:17Z",
-    "metadata_refreshed_at": "2026-12-19T12:22:29Z",
+    "metadata_refreshed_at": "2026-12-20T12:29:07Z",
     "actions_checked_at": null,
     "signals": [],
     "languages": {}

@@ -15,10 +15,10 @@
     "full_name": "OpenBMB/ChatDev",
     "url": "https://github.com/OpenBMB/ChatDev",
     "description": "ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collaboration",
-    "stars": 34989,
-    "forks": 4374,
+    "stars": 34988,
+    "forks": 4375,
     "watchers": 361,
-    "open_issues": 132,
+    "open_issues": 133,
     "language": "Python",
     "topics": [],
     "license": "Apache-2.0",
@@ -31,7 +31,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:27Z",
-    "metadata_refreshed_at": "2026-12-19T12:24:48Z",
+    "metadata_refreshed_at": "2026-12-20T12:31:46Z",
     "signals": [
       "claude-skill",
       "docker",
