@@ -17,8 +17,8 @@
     "description": "Fast stable diffusion on CPU and AI PC",
     "stars": 2243,
     "forks": 229,
-    "watchers": 29,
-    "open_issues": 64,
+    "watchers": 30,
+    "open_issues": 65,
     "language": "Python",
     "topics": [
       "aipc",
@@ -52,7 +52,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:41Z",
-    "metadata_refreshed_at": "2026-12-20T12:32:01Z",
+    "metadata_refreshed_at": "2026-12-21T15:40:08Z",
     "signals": [
       "docker",
       "python"

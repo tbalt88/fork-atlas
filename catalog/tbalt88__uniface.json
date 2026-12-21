@@ -15,10 +15,10 @@
     "full_name": "yakhyo/uniface",
     "url": "https://github.com/yakhyo/uniface",
     "description": "A Unified Face Analysis Library for Python",
-    "stars": 2414,
+    "stars": 2416,
     "forks": 339,
     "watchers": 15,
-    "open_issues": 7,
+    "open_issues": 3,
     "language": "Python",
     "topics": [
       "computer-vision",
@@ -46,13 +46,13 @@
     "homepage": "https://yakhyo.github.io/uniface/",
     "default_branch": "main",
     "created_at": "2024-11-14T06:12:34Z",
-    "pushed_at": "2026-12-19T15:52:32Z",
+    "pushed_at": "2026-12-21T09:28:55Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:11:57Z",
-    "metadata_refreshed_at": "2026-12-20T12:30:04Z",
+    "metadata_refreshed_at": "2026-12-21T15:38:45Z",
     "signals": [
       "claude-md",
       "gh-actions"

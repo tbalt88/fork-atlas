@@ -15,10 +15,10 @@
     "full_name": "jwasham/coding-interview-university",
     "url": "https://github.com/jwasham/coding-interview-university",
     "description": "A complete computer science study plan to become a software engineer.",
-    "stars": 365894,
-    "forks": 85217,
-    "watchers": 8472,
-    "open_issues": 34,
+    "stars": 365920,
+    "forks": 85241,
+    "watchers": 8474,
+    "open_issues": 35,
     "language": null,
     "topics": [
       "algorithm",
@@ -44,7 +44,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:14:15Z",
-    "metadata_refreshed_at": "2026-12-20T12:32:34Z",
+    "metadata_refreshed_at": "2026-12-21T15:40:35Z",
     "signals": [
       "gh-actions"
     ],

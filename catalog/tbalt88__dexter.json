@@ -15,10 +15,10 @@
     "full_name": "virattt/dexter",
     "url": "https://github.com/virattt/dexter",
     "description": "An autonomous agent for deep financial research",
-    "stars": 28097,
-    "forks": 3473,
+    "stars": 28098,
+    "forks": 3475,
     "watchers": 161,
-    "open_issues": 106,
+    "open_issues": 107,
     "language": "TypeScript",
     "topics": [],
     "license": null,
@@ -31,7 +31,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:19Z",
-    "metadata_refreshed_at": "2026-12-20T12:31:36Z",
+    "metadata_refreshed_at": "2026-12-21T15:39:51Z",
     "signals": [
       "gh-actions",
       "node"

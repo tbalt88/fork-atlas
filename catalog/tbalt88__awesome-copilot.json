@@ -15,10 +15,10 @@
     "full_name": "github/awesome-copilot",
     "url": "https://github.com/github/awesome-copilot",
     "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
-    "stars": 42285,
-    "forks": 5609,
-    "watchers": 364,
-    "open_issues": 140,
+    "stars": 42312,
+    "forks": 5621,
+    "watchers": 365,
+    "open_issues": 97,
     "language": "JavaScript",
     "topics": [
       "agent-skills",
@@ -34,13 +34,13 @@
     "homepage": "https://awesome-copilot.github.com/",
     "default_branch": "main",
     "created_at": "2025-06-11T16:57:39Z",
-    "pushed_at": "2026-12-18T22:41:49Z",
+    "pushed_at": "2026-12-21T02:34:51Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:14:01Z",
-    "metadata_refreshed_at": "2026-12-20T12:32:23Z",
+    "metadata_refreshed_at": "2026-12-21T15:40:26Z",
     "signals": [
       "claude-skill",
       "gh-actions"

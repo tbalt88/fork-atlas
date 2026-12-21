@@ -15,10 +15,10 @@
     "full_name": "binwiederhier/ntfy",
     "url": "https://github.com/binwiederhier/ntfy",
     "description": "Send push notifications to your phone or desktop using PUT/POST",
-    "stars": 36217,
-    "forks": 1819,
+    "stars": 36240,
+    "forks": 1824,
     "watchers": 106,
-    "open_issues": 392,
+    "open_issues": 400,
     "language": "Go",
     "topics": [
       "curl",
@@ -33,13 +33,13 @@
     "homepage": "https://ntfy.sh",
     "default_branch": "main",
     "created_at": "2021-10-23T19:25:32Z",
-    "pushed_at": "2026-12-20T12:05:29Z",
+    "pushed_at": "2026-12-21T14:40:28Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:03Z",
-    "metadata_refreshed_at": "2026-12-20T12:30:13Z",
+    "metadata_refreshed_at": "2026-12-21T15:38:51Z",
     "signals": [
       "docker",
       "gh-actions",

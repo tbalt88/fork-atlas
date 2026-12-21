@@ -16,7 +16,7 @@
     "url": "https://github.com/bestruirui/octopus",
     "description": "One Hub All LLMs For You | 为个人打造的 LLM API 聚合网关",
     "stars": 2769,
-    "forks": 456,
+    "forks": 457,
     "watchers": 11,
     "open_issues": 22,
     "language": "TypeScript",
@@ -48,7 +48,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:48Z",
-    "metadata_refreshed_at": "2026-12-20T12:32:09Z",
+    "metadata_refreshed_at": "2026-12-21T15:40:15Z",
     "signals": [
       "docker",
       "gh-actions",
