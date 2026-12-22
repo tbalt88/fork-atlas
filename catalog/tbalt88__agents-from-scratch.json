@@ -15,8 +15,8 @@
     "full_name": "pguso/agents-from-scratch",
     "url": "https://github.com/pguso/agents-from-scratch",
     "description": "Build AI agents from first principles using a local LLM - no frameworks, no cloud APIs, no hidden reasoning.",
-    "stars": 1096,
-    "forks": 273,
+    "stars": 1097,
+    "forks": 274,
     "watchers": 15,
     "open_issues": 5,
     "language": "Python",
@@ -45,7 +45,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:34Z",
-    "metadata_refreshed_at": "2026-12-21T15:39:20Z",
+    "metadata_refreshed_at": "2026-12-22T14:15:47Z",
     "signals": [
       "python"
     ],

@@ -18,7 +18,7 @@
     "stars": 1698,
     "forks": 190,
     "watchers": 3,
-    "open_issues": 3,
+    "open_issues": 4,
     "language": "Shell",
     "topics": [
       "agentic-ai",
@@ -31,13 +31,13 @@
     "homepage": "https://agent-flywheel.com/",
     "default_branch": "main",
     "created_at": "2025-12-20T03:17:03Z",
-    "pushed_at": "2026-12-21T05:47:05Z",
+    "pushed_at": "2026-12-22T05:17:15Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:14:00Z",
-    "metadata_refreshed_at": "2026-12-21T15:40:25Z",
+    "metadata_refreshed_at": "2026-12-22T14:17:37Z",
     "signals": [
       "gh-actions"
     ],

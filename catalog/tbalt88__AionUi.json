@@ -15,10 +15,10 @@
     "full_name": "iOfficeAI/AionUi",
     "url": "https://github.com/iOfficeAI/AionUi",
     "description": "Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI Agent | Customize your assistants | Team them up｜Star if you like it!",
-    "stars": 34967,
-    "forks": 3678,
+    "stars": 34974,
+    "forks": 3677,
     "watchers": 144,
-    "open_issues": 923,
+    "open_issues": 924,
     "language": "TypeScript",
     "topics": [
       "acp",
@@ -52,7 +52,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:02Z",
-    "metadata_refreshed_at": "2026-12-21T15:38:50Z",
+    "metadata_refreshed_at": "2026-12-22T14:14:52Z",
     "signals": [
       "claude-md",
       "claude-skill",

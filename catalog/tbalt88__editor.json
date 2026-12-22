@@ -16,9 +16,9 @@
     "full_name": "diffusionstudio/editor",
     "url": "https://github.com/diffusionstudio/editor",
     "description": "The VS Code of video editing, built for agents.",
-    "stars": 3692,
+    "stars": 3694,
     "forks": 344,
-    "watchers": 13,
+    "watchers": 12,
     "open_issues": 47,
     "language": "TypeScript",
     "topics": [],
@@ -32,7 +32,7 @@
   },
   "meta": {
     "discovered_at": "2026-09-08T20:21:33Z",
-    "metadata_refreshed_at": "2026-12-21T15:38:23Z",
+    "metadata_refreshed_at": "2026-12-22T14:14:13Z",
     "actions_checked_at": "2026-09-08T20:27:26Z",
     "signals": [
       "gh-actions",
