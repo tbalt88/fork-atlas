@@ -17,7 +17,7 @@
     "description": "GLM-OCR: Accurate ×  Fast × Comprehensive",
     "stars": 7641,
     "forks": 686,
-    "watchers": 29,
+    "watchers": 30,
     "open_issues": 92,
     "language": "Python",
     "topics": [
@@ -35,7 +35,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:57Z",
-    "metadata_refreshed_at": "2026-12-22T14:16:16Z",
+    "metadata_refreshed_at": "2026-12-23T13:58:48Z",
     "signals": [
       "docker",
       "gh-actions",

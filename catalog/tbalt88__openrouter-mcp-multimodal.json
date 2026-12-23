@@ -15,7 +15,7 @@
     "full_name": "stabgan/openrouter-mcp-multimodal",
     "url": "https://github.com/stabgan/openrouter-mcp-multimodal",
     "description": "Lean MCP server on Bun for OpenRouter — 19 sandboxed tools for chat, vision, audio, video, speech, embeddings, rerank and decisions. ~17 ms startup, zero runtime dependencies.",
-    "stars": 106,
+    "stars": 105,
     "forks": 30,
     "watchers": 5,
     "open_issues": 2,
@@ -52,7 +52,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:10Z",
-    "metadata_refreshed_at": "2026-12-22T14:15:03Z",
+    "metadata_refreshed_at": "2026-12-23T13:58:06Z",
     "signals": [
       "docker",
       "gh-actions",

@@ -15,10 +15,10 @@
     "full_name": "modelcontextprotocol/servers",
     "url": "https://github.com/modelcontextprotocol/servers",
     "description": "Model Context Protocol Reference Servers",
-    "stars": 93084,
-    "forks": 12097,
+    "stars": 93121,
+    "forks": 12092,
     "watchers": 631,
-    "open_issues": 10,
+    "open_issues": 13,
     "language": "TypeScript",
     "topics": [],
     "license": "NOASSERTION",
@@ -31,7 +31,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:14:23Z",
-    "metadata_refreshed_at": "2026-12-22T14:18:02Z",
+    "metadata_refreshed_at": "2026-12-23T14:00:02Z",
     "signals": [
       "claude-md",
       "docker",

@@ -15,10 +15,10 @@
     "full_name": "msitarzewski/agency-agents",
     "url": "https://github.com/msitarzewski/agency-agents",
     "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
-    "stars": 177291,
-    "forks": 29002,
-    "watchers": 1263,
-    "open_issues": 297,
+    "stars": 177472,
+    "forks": 29034,
+    "watchers": 1260,
+    "open_issues": 298,
     "language": "Shell",
     "topics": [],
     "license": "MIT",
@@ -31,7 +31,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:00Z",
-    "metadata_refreshed_at": "2026-12-22T14:16:20Z",
+    "metadata_refreshed_at": "2026-12-23T13:58:51Z",
     "signals": [
       "gh-actions"
     ],

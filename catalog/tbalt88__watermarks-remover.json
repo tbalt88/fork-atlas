@@ -15,8 +15,8 @@
     "full_name": "guillaumemeyer/watermarks-remover",
     "url": "https://github.com/guillaumemeyer/watermarks-remover",
     "description": "A privacy-first app that strips AI watermarks from content you own.",
-    "stars": 31030,
-    "forks": 3433,
+    "stars": 31079,
+    "forks": 3437,
     "watchers": 139,
     "open_issues": 49,
     "language": "Python",
@@ -47,7 +47,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:11:53Z",
-    "metadata_refreshed_at": "2026-12-22T14:14:41Z",
+    "metadata_refreshed_at": "2026-12-23T13:57:49Z",
     "signals": [
       "claude-skill",
       "docker",
