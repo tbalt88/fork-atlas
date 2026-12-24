@@ -15,8 +15,8 @@
     "full_name": "FareedKhan-dev/kimi-k3-in-c",
     "url": "https://github.com/FareedKhan-dev/kimi-k3-in-c",
     "description": "A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.",
-    "stars": 13461,
-    "forks": 2092,
+    "stars": 13575,
+    "forks": 2107,
     "watchers": 116,
     "open_issues": 8,
     "language": "C",
@@ -52,7 +52,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:11:55Z",
-    "metadata_refreshed_at": "2026-12-23T13:57:51Z",
+    "metadata_refreshed_at": "2026-12-24T14:00:40Z",
     "signals": [
       "gh-actions",
       "make"

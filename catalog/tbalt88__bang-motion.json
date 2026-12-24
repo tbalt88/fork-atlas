@@ -11,9 +11,9 @@
   "upstream": {
     "full_name": "bangtutorial/bang-motion",
     "url": "https://github.com/bangtutorial/bang-motion",
-    "description": "Agent skill for browser motion graphics — openers, promos, bumpers, kinetic typography, and five explainer styles that move like video, not slides. Single index.html output. Works with Claude Code, Codex, Gemini CLI, Cursor.",
-    "stars": 3915,
-    "forks": 473,
+    "description": "Agent skill for browser motion graphics — openers, promos, bumpers, kinetic typography, and seven explainer styles that move like video, not slides. Single index.html output. Works with Claude Code, Codex, Gemini CLI, Cursor.",
+    "stars": 3928,
+    "forks": 477,
     "watchers": 11,
     "open_issues": 6,
     "language": "HTML",
@@ -22,13 +22,13 @@
     "homepage": null,
     "default_branch": "main",
     "created_at": "2026-09-05T21:07:55Z",
-    "pushed_at": "2026-09-15T04:45:32Z",
+    "pushed_at": "2026-12-23T21:34:34Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-11-08T13:32:27Z",
-    "metadata_refreshed_at": "2026-12-23T13:56:52Z",
+    "metadata_refreshed_at": "2026-12-24T13:59:36Z",
     "actions_checked_at": null,
     "signals": [],
     "languages": {}

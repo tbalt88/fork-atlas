@@ -15,8 +15,8 @@
     "full_name": "AgentSwarms-fyi/agentswarms",
     "url": "https://github.com/AgentSwarms-fyi/agentswarms",
     "description": "Unified Agentic AI and Data Platform",
-    "stars": 321,
-    "forks": 71,
+    "stars": 322,
+    "forks": 72,
     "watchers": 4,
     "open_issues": 41,
     "language": "TypeScript",
@@ -52,7 +52,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:03Z",
-    "metadata_refreshed_at": "2026-12-23T13:57:59Z",
+    "metadata_refreshed_at": "2026-12-24T14:00:49Z",
     "signals": [
       "docker",
       "gh-actions",

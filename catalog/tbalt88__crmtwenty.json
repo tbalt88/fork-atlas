@@ -15,10 +15,10 @@
     "full_name": "twentyhq/twenty",
     "url": "https://github.com/twentyhq/twenty",
     "description": "The open alternative to Salesforce, designed for AI.",
-    "stars": 62624,
-    "forks": 10558,
+    "stars": 62667,
+    "forks": 10566,
     "watchers": 271,
-    "open_issues": 191,
+    "open_issues": 189,
     "language": "TypeScript",
     "topics": [
       "crm",
@@ -43,13 +43,13 @@
     "homepage": "https://twenty.com",
     "default_branch": "main",
     "created_at": "2022-12-01T13:04:40Z",
-    "pushed_at": "2026-12-23T13:58:32Z",
+    "pushed_at": "2026-12-24T14:01:15Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:20Z",
-    "metadata_refreshed_at": "2026-12-23T13:59:08Z",
+    "metadata_refreshed_at": "2026-12-24T14:02:03Z",
     "signals": [
       "claude-skill",
       "docker"

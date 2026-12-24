@@ -16,9 +16,9 @@
     "url": "https://github.com/cporter202/stock-market-signal-automation",
     "description": "Build your own data-driven market edge with swing-trade signal webhooks, dashboards, alerts, AI agents, and automation examples.",
     "stars": 426,
-    "forks": 109,
+    "forks": 110,
     "watchers": 4,
-    "open_issues": 1,
+    "open_issues": 2,
     "language": null,
     "topics": [
       "ai-agents",
@@ -46,7 +46,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:07Z",
-    "metadata_refreshed_at": "2026-12-21T15:38:54Z",
+    "metadata_refreshed_at": "2026-12-24T14:00:53Z",
     "signals": [
       "node",
       "python"

@@ -15,8 +15,8 @@
     "full_name": "diwennee/openreply",
     "url": "https://github.com/diwennee/openreply",
     "description": "The open-source Manychat alternative",
-    "stars": 3885,
-    "forks": 2122,
+    "stars": 3906,
+    "forks": 2130,
     "watchers": 19,
     "open_issues": 40,
     "language": "TypeScript",
@@ -36,7 +36,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:11:52Z",
-    "metadata_refreshed_at": "2026-12-23T13:57:48Z",
+    "metadata_refreshed_at": "2026-12-24T14:00:37Z",
     "signals": [
       "claude-md",
       "gh-actions"

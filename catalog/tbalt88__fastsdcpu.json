@@ -46,13 +46,13 @@
     "homepage": null,
     "default_branch": "main",
     "created_at": "2023-10-19T18:03:26Z",
-    "pushed_at": "2026-12-12T13:39:03Z",
+    "pushed_at": "2026-12-24T02:06:38Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:41Z",
-    "metadata_refreshed_at": "2026-12-23T13:59:26Z",
+    "metadata_refreshed_at": "2026-12-24T14:02:21Z",
     "signals": [
       "docker",
       "python"

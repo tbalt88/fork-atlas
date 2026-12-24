@@ -15,7 +15,7 @@
     "full_name": "czlonkowski/n8n-skills",
     "url": "https://github.com/czlonkowski/n8n-skills",
     "description": "n8n skillset for Claude Code to build flawless n8n workflows",
-    "stars": 6836,
+    "stars": 6845,
     "forks": 1120,
     "watchers": 64,
     "open_issues": 24,
@@ -35,7 +35,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:38Z",
-    "metadata_refreshed_at": "2026-12-23T13:59:22Z",
+    "metadata_refreshed_at": "2026-12-24T14:02:18Z",
     "signals": [
       "claude-md",
       "claude-skill"

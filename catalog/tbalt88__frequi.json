@@ -15,7 +15,7 @@
     "full_name": "freqtrade/frequi",
     "url": "https://github.com/freqtrade/frequi",
     "description": "Freqtrade UI - Frontend for Freqtrade",
-    "stars": 1141,
+    "stars": 1142,
     "forks": 503,
     "watchers": 28,
     "open_issues": 14,
@@ -32,13 +32,13 @@
     "homepage": "https://github.com/freqtrade/freqtrade",
     "default_branch": "main",
     "created_at": "2020-05-14T09:18:16Z",
-    "pushed_at": "2026-12-23T05:43:32Z",
+    "pushed_at": "2026-12-24T12:08:36Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:11:59Z",
-    "metadata_refreshed_at": "2026-12-23T13:57:55Z",
+    "metadata_refreshed_at": "2026-12-24T14:00:44Z",
     "signals": [
       "docker",
       "gh-actions",

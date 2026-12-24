@@ -15,8 +15,8 @@
     "full_name": "FlowiseAI/Flowise",
     "url": "https://github.com/FlowiseAI/Flowise",
     "description": "Build AI Agents, Visually",
-    "stars": 55624,
-    "forks": 25068,
+    "stars": 55622,
+    "forks": 25063,
     "watchers": 391,
     "open_issues": 1029,
     "language": "TypeScript",
@@ -49,7 +49,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:26Z",
-    "metadata_refreshed_at": "2026-12-23T13:59:12Z",
+    "metadata_refreshed_at": "2026-12-24T14:02:08Z",
     "signals": [
       "docker",
       "gh-actions",

@@ -12,10 +12,10 @@
     "full_name": "MakazhanAlpamys/Soup",
     "url": "https://github.com/MakazhanAlpamys/Soup",
     "description": "Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU.",
-    "stars": 11349,
-    "forks": 1877,
+    "stars": 11357,
+    "forks": 1881,
     "watchers": 67,
-    "open_issues": 301,
+    "open_issues": 302,
     "language": "Python",
     "topics": [
       "cli",
@@ -49,7 +49,7 @@
   },
   "meta": {
     "discovered_at": "2026-09-17T11:47:53Z",
-    "metadata_refreshed_at": "2026-12-23T13:57:20Z",
+    "metadata_refreshed_at": "2026-12-24T14:00:06Z",
     "actions_checked_at": null,
     "signals": [
       "docker",
