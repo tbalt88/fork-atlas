@@ -15,9 +15,9 @@
     "full_name": "microsoft/autogen",
     "url": "https://github.com/microsoft/autogen",
     "description": "A programming framework for agentic AI",
-    "stars": 62037,
-    "forks": 9480,
-    "watchers": 578,
+    "stars": 62036,
+    "forks": 9477,
+    "watchers": 577,
     "open_issues": 1168,
     "language": "Python",
     "topics": [
@@ -42,7 +42,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:14:26Z",
-    "metadata_refreshed_at": "2026-12-24T14:03:03Z",
+    "metadata_refreshed_at": "2026-12-25T14:00:37Z",
     "signals": [
       "docker",
       "gh-actions"

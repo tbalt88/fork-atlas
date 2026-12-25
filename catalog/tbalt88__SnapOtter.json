@@ -47,13 +47,13 @@
     "homepage": "https://snapotter.com",
     "default_branch": "main",
     "created_at": "2026-03-29T15:33:21Z",
-    "pushed_at": "2026-12-24T12:47:07Z",
+    "pushed_at": "2026-12-25T12:36:17Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-09-08T20:21:28Z",
-    "metadata_refreshed_at": "2026-12-24T14:00:10Z",
+    "metadata_refreshed_at": "2026-12-25T13:57:46Z",
     "actions_checked_at": "2026-09-08T20:27:19Z",
     "signals": [
       "gh-actions"

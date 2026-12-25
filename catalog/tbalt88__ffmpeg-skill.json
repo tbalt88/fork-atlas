@@ -12,8 +12,8 @@
     "full_name": "kajisho5/ffmpeg-skill",
     "url": "https://github.com/kajisho5/ffmpeg-skill",
     "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-    "stars": 18655,
-    "forks": 1415,
+    "stars": 18705,
+    "forks": 1424,
     "watchers": 33,
     "open_issues": 30,
     "language": "Python",
@@ -43,13 +43,13 @@
     "homepage": "https://www.npmjs.com/package/ffmpeg-skill",
     "default_branch": "main",
     "created_at": "2026-09-03T14:33:38Z",
-    "pushed_at": "2026-12-24T12:49:32Z",
+    "pushed_at": "2026-12-24T14:30:37Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-11-18T15:44:46Z",
-    "metadata_refreshed_at": "2026-12-24T13:59:32Z",
+    "metadata_refreshed_at": "2026-12-25T13:57:13Z",
     "actions_checked_at": null,
     "signals": [],
     "languages": {}

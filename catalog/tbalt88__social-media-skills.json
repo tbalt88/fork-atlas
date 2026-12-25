@@ -16,9 +16,9 @@
     "full_name": "charlie947/social-media-skills",
     "url": "https://github.com/charlie947/social-media-skills",
     "description": null,
-    "stars": 5015,
-    "forks": 1064,
-    "watchers": 42,
+    "stars": 5023,
+    "forks": 1066,
+    "watchers": 43,
     "open_issues": 17,
     "language": "Python",
     "topics": [],
@@ -26,13 +26,13 @@
     "homepage": null,
     "default_branch": "main",
     "created_at": "2026-04-22T12:56:33Z",
-    "pushed_at": "2026-10-18T20:20:39Z",
+    "pushed_at": "2026-12-24T20:28:33Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-09-03T17:26:17Z",
-    "metadata_refreshed_at": "2026-12-24T14:00:19Z",
+    "metadata_refreshed_at": "2026-12-25T13:57:55Z",
     "actions_checked_at": "2026-09-03T17:26:17Z",
     "signals": [
       "claude-skill"

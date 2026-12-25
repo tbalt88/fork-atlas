@@ -12,10 +12,10 @@
     "full_name": "excalidraw/excalidraw",
     "url": "https://github.com/excalidraw/excalidraw",
     "description": "Virtual whiteboard for sketching hand-drawn like diagrams",
-    "stars": 138005,
-    "forks": 16746,
+    "stars": 138051,
+    "forks": 16753,
     "watchers": 568,
-    "open_issues": 3936,
+    "open_issues": 3941,
     "language": "TypeScript",
     "topics": [
       "canvas",
@@ -36,7 +36,7 @@
   },
   "meta": {
     "discovered_at": "2026-11-17T16:08:22Z",
-    "metadata_refreshed_at": "2026-12-24T13:59:33Z",
+    "metadata_refreshed_at": "2026-12-25T13:57:14Z",
     "actions_checked_at": null,
     "signals": [],
     "languages": {}

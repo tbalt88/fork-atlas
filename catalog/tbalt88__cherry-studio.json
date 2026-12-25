@@ -16,10 +16,10 @@
     "full_name": "CherryHQ/cherry-studio",
     "url": "https://github.com/CherryHQ/cherry-studio",
     "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
-    "stars": 54773,
-    "forks": 5443,
+    "stars": 54804,
+    "forks": 5450,
     "watchers": 207,
-    "open_issues": 4220,
+    "open_issues": 4223,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -40,13 +40,13 @@
     "homepage": "https://cherryai.com",
     "default_branch": "main",
     "created_at": "2024-05-24T01:56:26Z",
-    "pushed_at": "2026-12-24T13:58:51Z",
+    "pushed_at": "2026-12-25T13:57:57Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-09-03T17:26:27Z",
-    "metadata_refreshed_at": "2026-12-24T14:00:24Z",
+    "metadata_refreshed_at": "2026-12-25T13:58:00Z",
     "actions_checked_at": "2026-09-03T17:26:27Z",
     "signals": [
       "claude-skill"

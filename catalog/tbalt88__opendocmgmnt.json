@@ -15,8 +15,8 @@
     "full_name": "sismics/docs",
     "url": "https://github.com/sismics/docs",
     "description": "Lightweight document management system packed with all the features you can expect from big expensive solutions",
-    "stars": 2576,
-    "forks": 726,
+    "stars": 2575,
+    "forks": 727,
     "watchers": 48,
     "open_issues": 110,
     "language": "JavaScript",
@@ -45,7 +45,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:17Z",
-    "metadata_refreshed_at": "2026-12-24T14:01:59Z",
+    "metadata_refreshed_at": "2026-12-25T13:59:38Z",
     "signals": [
       "docker",
       "gh-actions",

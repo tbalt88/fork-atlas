@@ -16,7 +16,7 @@
     "full_name": "NVIDIA/Personal-AI-Router",
     "url": "https://github.com/NVIDIA/Personal-AI-Router",
     "description": "Router that virtually distributes inference across connected devices in the home.",
-    "stars": 1858,
+    "stars": 1860,
     "forks": 330,
     "watchers": 23,
     "open_issues": 91,
@@ -32,7 +32,7 @@
   },
   "meta": {
     "discovered_at": "2026-09-08T20:21:30Z",
-    "metadata_refreshed_at": "2026-12-24T14:00:13Z",
+    "metadata_refreshed_at": "2026-12-25T13:57:49Z",
     "actions_checked_at": "2026-09-08T20:27:23Z",
     "signals": [
       "make",

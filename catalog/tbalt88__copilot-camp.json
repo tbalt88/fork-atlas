@@ -17,21 +17,21 @@
     "description": "Hands-on labs for extending Microsoft 365 Copilot and building custom engine agents",
     "stars": 685,
     "forks": 183,
-    "watchers": 22,
-    "open_issues": 179,
+    "watchers": 21,
+    "open_issues": 181,
     "language": "C#",
     "topics": [],
     "license": "MIT",
     "homepage": null,
     "default_branch": "main",
     "created_at": "2024-01-31T16:31:33Z",
-    "pushed_at": "2026-12-24T03:05:00Z",
+    "pushed_at": "2026-12-25T05:18:45Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:30Z",
-    "metadata_refreshed_at": "2026-12-24T14:02:11Z",
+    "metadata_refreshed_at": "2026-12-25T13:59:50Z",
     "signals": [
       "claude-skill",
       "gh-actions"

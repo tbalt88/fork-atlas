@@ -15,10 +15,10 @@
     "full_name": "ArcReel/ArcReel",
     "url": "https://github.com/ArcReel/ArcReel",
     "description": "Agent 驱动的开源 AI 视频创作工作台：将小说、剧本、商品素材或一句灵感转化为角色一致、过程可控、可继续编辑的视频与剪映草稿 | Agent-driven, open-source AI video creation workspace",
-    "stars": 7795,
-    "forks": 1514,
+    "stars": 7814,
+    "forks": 1519,
     "watchers": 29,
-    "open_issues": 52,
+    "open_issues": 51,
     "language": "Python",
     "topics": [
       "agentic-workflow",
@@ -46,13 +46,13 @@
     "homepage": "https://arc-reel.com",
     "default_branch": "main",
     "created_at": "2026-02-07T08:17:10Z",
-    "pushed_at": "2026-12-24T08:47:50Z",
+    "pushed_at": "2026-12-25T13:54:16Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:18Z",
-    "metadata_refreshed_at": "2026-12-24T14:01:07Z",
+    "metadata_refreshed_at": "2026-12-25T13:58:44Z",
     "signals": [
       "claude-skill"
     ],
