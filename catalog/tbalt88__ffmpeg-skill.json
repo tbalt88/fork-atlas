@@ -11,12 +11,12 @@
   "upstream": {
     "full_name": "kajisho5/ffmpeg-skill",
     "url": "https://github.com/kajisho5/ffmpeg-skill",
-    "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-    "stars": 18705,
-    "forks": 1424,
-    "watchers": 33,
-    "open_issues": 30,
-    "language": "Python",
+    "description": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.",
+    "stars": 18787,
+    "forks": 1438,
+    "watchers": 34,
+    "open_issues": 0,
+    "language": "Rust",
     "topics": [
       "agent-skills",
       "ai-agents",
@@ -40,16 +40,16 @@
       "whisper"
     ],
     "license": "MIT",
-    "homepage": "https://www.npmjs.com/package/ffmpeg-skill",
+    "homepage": "https://kajisho5.github.io/ffmpeg-skill/",
     "default_branch": "main",
     "created_at": "2026-09-03T14:33:38Z",
-    "pushed_at": "2026-12-24T14:30:37Z",
+    "pushed_at": "2026-12-26T11:36:09Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-11-18T15:44:46Z",
-    "metadata_refreshed_at": "2026-12-25T13:57:13Z",
+    "metadata_refreshed_at": "2026-12-26T13:17:53Z",
     "actions_checked_at": null,
     "signals": [],
     "languages": {}

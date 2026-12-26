@@ -12,7 +12,7 @@
     "full_name": "everywall/ladder",
     "url": "https://github.com/everywall/ladder",
     "description": "Selfhosted alternative to 12ft.io. and 1ft.io. Proxy to remove CORS headers and modify HTML",
-    "stars": 9495,
+    "stars": 9497,
     "forks": 543,
     "watchers": 37,
     "open_issues": 44,
@@ -35,7 +35,7 @@
   },
   "meta": {
     "discovered_at": "2026-11-03T14:24:19Z",
-    "metadata_refreshed_at": "2026-12-24T13:59:37Z",
+    "metadata_refreshed_at": "2026-12-26T13:17:57Z",
     "actions_checked_at": null,
     "signals": [],
     "languages": {}

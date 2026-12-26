@@ -12,10 +12,10 @@
     "full_name": "experientiallabs/experiential",
     "url": "https://github.com/experientiallabs/experiential",
     "description": "Experiential is the open source, zero markup gateway for BYOK, self-hosted and 1000+ marketplace models. It learns from your traffic to cut costs, recommend better models, and train a specialized model you own.",
-    "stars": 26000,
-    "forks": 404,
+    "stars": 26162,
+    "forks": 408,
     "watchers": 31,
-    "open_issues": 248,
+    "open_issues": 249,
     "language": "Python",
     "topics": [],
     "license": "Apache-2.0",
@@ -28,7 +28,7 @@
   },
   "meta": {
     "discovered_at": "2026-09-11T11:28:06Z",
-    "metadata_refreshed_at": "2026-12-25T13:57:44Z",
+    "metadata_refreshed_at": "2026-12-26T13:18:23Z",
     "actions_checked_at": null,
     "signals": [
       "claude-md",

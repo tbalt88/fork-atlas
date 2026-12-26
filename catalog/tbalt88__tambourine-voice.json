@@ -16,10 +16,10 @@
     "full_name": "kstonekuan/tambourine-voice",
     "url": "https://github.com/kstonekuan/tambourine-voice",
     "description": "Your personal voice interface for any app. Speak naturally and your words appear wherever your cursor is, with fully customizable AI voice dictation.  Open source alternative to Wispr Flow.",
-    "stars": 399,
-    "forks": 73,
+    "stars": 400,
+    "forks": 74,
     "watchers": 8,
-    "open_issues": 21,
+    "open_issues": 22,
     "language": "Rust",
     "topics": [
       "accessibility",
@@ -46,7 +46,7 @@
   },
   "meta": {
     "discovered_at": "2026-09-08T20:21:31Z",
-    "metadata_refreshed_at": "2026-12-19T12:22:50Z",
+    "metadata_refreshed_at": "2026-12-26T13:18:27Z",
     "actions_checked_at": "2026-09-08T20:27:24Z",
     "signals": [
       "claude-md",

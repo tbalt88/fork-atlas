@@ -12,7 +12,7 @@
     "full_name": "lyogavin/airllm",
     "url": "https://github.com/lyogavin/airllm",
     "description": "AirLLM 2.8T LLM inference with single 4GB GPU",
-    "stars": 44620,
+    "stars": 44634,
     "forks": 4623,
     "watchers": 350,
     "open_issues": 172,
@@ -36,13 +36,13 @@
     "homepage": null,
     "default_branch": "main",
     "created_at": "2023-06-12T16:28:41Z",
-    "pushed_at": "2026-12-25T06:13:21Z",
+    "pushed_at": "2026-12-26T06:11:18Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-10-27T12:19:47Z",
-    "metadata_refreshed_at": "2026-12-25T13:57:25Z",
+    "metadata_refreshed_at": "2026-12-26T13:18:04Z",
     "actions_checked_at": null,
     "signals": [],
     "languages": {}

@@ -15,10 +15,10 @@
     "full_name": "open-webui/open-webui",
     "url": "https://github.com/open-webui/open-webui",
     "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-    "stars": 162042,
-    "forks": 23469,
-    "watchers": 686,
-    "open_issues": 283,
+    "stars": 162136,
+    "forks": 23480,
+    "watchers": 687,
+    "open_issues": 291,
     "language": "Svelte",
     "topics": [
       "ai",
@@ -47,7 +47,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:45Z",
-    "metadata_refreshed_at": "2026-12-25T13:59:11Z",
+    "metadata_refreshed_at": "2026-12-26T13:19:31Z",
     "signals": [
       "docker",
       "gh-actions",

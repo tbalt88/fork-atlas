@@ -15,10 +15,10 @@
     "full_name": "google-gemini/gemini-cli",
     "url": "https://github.com/google-gemini/gemini-cli",
     "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
-    "stars": 110256,
-    "forks": 15212,
-    "watchers": 581,
-    "open_issues": 918,
+    "stars": 110284,
+    "forks": 15224,
+    "watchers": 582,
+    "open_issues": 921,
     "language": "TypeScript",
     "topics": [
       "ai",
@@ -39,7 +39,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:14:22Z",
-    "metadata_refreshed_at": "2026-12-25T14:00:33Z",
+    "metadata_refreshed_at": "2026-12-26T13:20:42Z",
     "signals": [
       "claude-skill"
     ],

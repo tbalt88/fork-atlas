@@ -15,10 +15,10 @@
     "full_name": "github/github-mcp-server",
     "url": "https://github.com/github/github-mcp-server",
     "description": "GitHub's official MCP Server",
-    "stars": 35539,
-    "forks": 5635,
-    "watchers": 428,
-    "open_issues": 554,
+    "stars": 35559,
+    "forks": 5643,
+    "watchers": 430,
+    "open_issues": 556,
     "language": "Go",
     "topics": [
       "github",
@@ -35,7 +35,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:14:07Z",
-    "metadata_refreshed_at": "2026-12-25T14:00:21Z",
+    "metadata_refreshed_at": "2026-12-26T13:20:30Z",
     "signals": [
       "docker",
       "gh-actions",

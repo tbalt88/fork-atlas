@@ -15,10 +15,10 @@
     "full_name": "mattpocock/skills",
     "url": "https://github.com/mattpocock/skills",
     "description": "Skills for Real Engineers. Straight from my .agents directory.",
-    "stars": 357296,
-    "forks": 30252,
-    "watchers": 1796,
-    "open_issues": 237,
+    "stars": 357806,
+    "forks": 30282,
+    "watchers": 1800,
+    "open_issues": 238,
     "language": "Shell",
     "topics": [],
     "license": "MIT",
@@ -31,7 +31,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:11:42Z",
-    "metadata_refreshed_at": "2026-12-25T13:58:04Z",
+    "metadata_refreshed_at": "2026-12-26T13:18:38Z",
     "signals": [
       "claude-md",
       "claude-skill",

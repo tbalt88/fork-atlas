@@ -17,7 +17,7 @@
     "description": "The world's simplest facial recognition api for Python and the command line",
     "stars": 56934,
     "forks": 13620,
-    "watchers": 1511,
+    "watchers": 1508,
     "open_issues": 0,
     "language": "Python",
     "topics": [
@@ -30,13 +30,13 @@
     "homepage": null,
     "default_branch": "master",
     "created_at": "2017-03-03T21:52:39Z",
-    "pushed_at": "2026-12-25T11:39:01Z",
+    "pushed_at": "2026-12-25T16:14:40Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:28Z",
-    "metadata_refreshed_at": "2026-12-25T13:58:55Z",
+    "metadata_refreshed_at": "2026-12-26T13:19:17Z",
     "signals": [
       "docker",
       "gh-actions",
