@@ -15,10 +15,10 @@
     "full_name": "usememos/memos",
     "url": "https://github.com/usememos/memos",
     "description": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.",
-    "stars": 65302,
-    "forks": 5115,
+    "stars": 65318,
+    "forks": 5123,
     "watchers": 187,
-    "open_issues": 74,
+    "open_issues": 86,
     "language": "Go",
     "topics": [
       "docker",
@@ -46,7 +46,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:33Z",
-    "metadata_refreshed_at": "2026-12-26T13:19:21Z",
+    "metadata_refreshed_at": "2026-12-27T13:30:43Z",
     "signals": [
       "gh-actions",
       "go"

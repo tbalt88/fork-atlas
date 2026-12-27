@@ -15,10 +15,10 @@
     "full_name": "andrewyng/context-hub",
     "url": "https://github.com/andrewyng/context-hub",
     "description": null,
-    "stars": 14006,
-    "forks": 1202,
+    "stars": 14005,
+    "forks": 1204,
     "watchers": 84,
-    "open_issues": 140,
+    "open_issues": 141,
     "language": "JavaScript",
     "topics": [],
     "license": "MIT",
@@ -31,7 +31,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:59Z",
-    "metadata_refreshed_at": "2026-12-26T13:19:39Z",
+    "metadata_refreshed_at": "2026-12-27T13:31:08Z",
     "signals": [
       "claude-skill",
       "gh-actions",

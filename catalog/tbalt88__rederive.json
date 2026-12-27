@@ -12,8 +12,8 @@
     "full_name": "EricJujianZou/rederive",
     "url": "https://github.com/EricJujianZou/rederive",
     "description": "Explain code that AI wrote for you, in an interview or at work. An open source Claude Code skill that asks how you would build each part of your repo, so you re-derive its design decisions yourself. It also works on open source repos you want to learn.",
-    "stars": 2750,
-    "forks": 152,
+    "stars": 2761,
+    "forks": 153,
     "watchers": 11,
     "open_issues": 9,
     "language": "Python",
@@ -42,7 +42,7 @@
   },
   "meta": {
     "discovered_at": "2026-11-15T14:00:43Z",
-    "metadata_refreshed_at": "2026-12-26T13:17:54Z",
+    "metadata_refreshed_at": "2026-12-27T13:28:50Z",
     "actions_checked_at": null,
     "signals": [],
     "languages": {}

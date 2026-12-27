@@ -15,10 +15,10 @@
     "full_name": "shareAI-lab/learn-claude-code",
     "url": "https://github.com/shareAI-lab/learn-claude-code",
     "description": "Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1",
-    "stars": 82062,
-    "forks": 13010,
+    "stars": 82079,
+    "forks": 13016,
     "watchers": 305,
-    "open_issues": 135,
+    "open_issues": 137,
     "language": "Python",
     "topics": [
       "agent",
@@ -42,7 +42,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:03Z",
-    "metadata_refreshed_at": "2026-12-26T13:19:41Z",
+    "metadata_refreshed_at": "2026-12-27T13:31:11Z",
     "signals": [
       "gh-actions",
       "python"

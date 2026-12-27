@@ -15,10 +15,10 @@
     "full_name": "ai-job-search-dev/ai-job-search",
     "url": "https://github.com/ai-job-search-dev/ai-job-search",
     "description": "The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.",
-    "stars": 77146,
-    "forks": 24203,
-    "watchers": 238,
-    "open_issues": 17,
+    "stars": 77202,
+    "forks": 24219,
+    "watchers": 240,
+    "open_issues": 18,
     "language": "Python",
     "topics": [
       "ai",
@@ -38,13 +38,13 @@
     "homepage": null,
     "default_branch": "master",
     "created_at": "2026-03-18T14:33:04Z",
-    "pushed_at": "2026-12-25T19:26:17Z",
+    "pushed_at": "2026-12-27T09:52:22Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:26Z",
-    "metadata_refreshed_at": "2026-12-26T13:19:16Z",
+    "metadata_refreshed_at": "2026-12-27T13:30:37Z",
     "signals": [
       "claude-skill",
       "node",

@@ -15,10 +15,10 @@
     "full_name": "HKUDS/Vibe-Trading",
     "url": "https://github.com/HKUDS/Vibe-Trading",
     "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-    "stars": 43837,
-    "forks": 6884,
-    "watchers": 190,
-    "open_issues": 110,
+    "stars": 44150,
+    "forks": 6929,
+    "watchers": 191,
+    "open_issues": 127,
     "language": "Python",
     "topics": [
       "ai-agent",
@@ -42,7 +42,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:51Z",
-    "metadata_refreshed_at": "2026-12-26T13:19:35Z",
+    "metadata_refreshed_at": "2026-12-27T13:31:02Z",
     "signals": [
       "claude-skill",
       "docker",
