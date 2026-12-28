@@ -15,10 +15,10 @@
     "full_name": "Fission-AI/OpenSpec",
     "url": "https://github.com/Fission-AI/OpenSpec",
     "description": "Spec-driven development (SDD) for AI coding assistants.",
-    "stars": 77908,
-    "forks": 5318,
-    "watchers": 283,
-    "open_issues": 282,
+    "stars": 77983,
+    "forks": 5320,
+    "watchers": 282,
+    "open_issues": 281,
     "language": "TypeScript",
     "topics": [
       "ai",
@@ -36,13 +36,13 @@
     "homepage": "https://openspec.dev/",
     "default_branch": "main",
     "created_at": "2025-08-05T10:37:45Z",
-    "pushed_at": "2026-12-26T16:59:15Z",
+    "pushed_at": "2026-12-28T06:11:28Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:39Z",
-    "metadata_refreshed_at": "2026-12-27T13:31:45Z",
+    "metadata_refreshed_at": "2026-12-28T16:54:35Z",
     "signals": [
       "claude-skill",
       "gh-actions",

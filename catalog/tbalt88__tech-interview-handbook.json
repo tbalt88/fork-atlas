@@ -15,10 +15,10 @@
     "full_name": "yangshun/tech-interview-handbook",
     "url": "https://github.com/yangshun/tech-interview-handbook",
     "description": "Curated coding interview preparation materials for busy software engineers",
-    "stars": 144154,
-    "forks": 16915,
-    "watchers": 2239,
-    "open_issues": 40,
+    "stars": 144173,
+    "forks": 16917,
+    "watchers": 2236,
+    "open_issues": 42,
     "language": "TypeScript",
     "topics": [
       "algorithm",
@@ -36,13 +36,13 @@
     "homepage": "https://www.techinterviewhandbook.org",
     "default_branch": "main",
     "created_at": "2016-07-05T05:00:48Z",
-    "pushed_at": "2026-12-21T13:44:54Z",
+    "pushed_at": "2026-12-28T13:18:43Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:14:16Z",
-    "metadata_refreshed_at": "2026-12-27T13:32:18Z",
+    "metadata_refreshed_at": "2026-12-28T16:55:18Z",
     "signals": [
       "gh-actions",
       "nextjs",

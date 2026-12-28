@@ -15,10 +15,10 @@
     "full_name": "headroomlabs-ai/headroom",
     "url": "https://github.com/headroomlabs-ai/headroom",
     "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
-    "stars": 82655,
-    "forks": 6577,
+    "stars": 82697,
+    "forks": 6583,
     "watchers": 217,
-    "open_issues": 436,
+    "open_issues": 440,
     "language": "Python",
     "topics": [
       "agent",
@@ -52,7 +52,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:19Z",
-    "metadata_refreshed_at": "2026-12-27T13:30:28Z",
+    "metadata_refreshed_at": "2026-12-28T16:53:04Z",
     "signals": [
       "docker",
       "gh-actions",

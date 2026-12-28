@@ -15,8 +15,8 @@
     "full_name": "ageitgey/face_recognition",
     "url": "https://github.com/ageitgey/face_recognition",
     "description": "The world's simplest facial recognition api for Python and the command line",
-    "stars": 56935,
-    "forks": 13623,
+    "stars": 56942,
+    "forks": 13622,
     "watchers": 1507,
     "open_issues": 0,
     "language": "Python",
@@ -36,7 +36,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:28Z",
-    "metadata_refreshed_at": "2026-12-27T13:30:39Z",
+    "metadata_refreshed_at": "2026-12-28T16:53:16Z",
     "signals": [
       "docker",
       "gh-actions",

@@ -16,7 +16,7 @@
     "url": "https://github.com/neuml/paperai",
     "description": "📄 🤖 AI for medical and scientific papers",
     "stars": 1794,
-    "forks": 153,
+    "forks": 152,
     "watchers": 29,
     "open_issues": 4,
     "language": "Python",
@@ -42,7 +42,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:14:04Z",
-    "metadata_refreshed_at": "2026-12-27T13:32:09Z",
+    "metadata_refreshed_at": "2026-12-28T16:55:05Z",
     "signals": [
       "docker",
       "gh-actions",

@@ -15,10 +15,10 @@
     "full_name": "thedotmack/claude-mem",
     "url": "https://github.com/thedotmack/claude-mem",
     "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
-    "stars": 124293,
-    "forks": 10998,
-    "watchers": 375,
-    "open_issues": 133,
+    "stars": 124416,
+    "forks": 11025,
+    "watchers": 377,
+    "open_issues": 139,
     "language": "TypeScript",
     "topics": [
       "ai",
@@ -46,13 +46,13 @@
     "homepage": "https://claude-mem.ai",
     "default_branch": "main",
     "created_at": "2025-08-31T20:50:03Z",
-    "pushed_at": "2026-12-27T13:24:16Z",
+    "pushed_at": "2026-12-28T15:44:37Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:26Z",
-    "metadata_refreshed_at": "2026-12-27T13:31:34Z",
+    "metadata_refreshed_at": "2026-12-28T16:54:21Z",
     "signals": [
       "claude-md",
       "docker",

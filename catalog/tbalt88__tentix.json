@@ -16,9 +16,9 @@
     "url": "https://github.com/labring/tentix",
     "description": "TenTix (10x Efficiency) - An AI native customer service platform with 10x accelerated resolution. Support MCP extension, and AI knowlage base system.",
     "stars": 416,
-    "forks": 62,
+    "forks": 63,
     "watchers": 2,
-    "open_issues": 12,
+    "open_issues": 13,
     "language": "TypeScript",
     "topics": [],
     "license": "NOASSERTION",
@@ -31,7 +31,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:51Z",
-    "metadata_refreshed_at": "2026-12-27T13:31:58Z",
+    "metadata_refreshed_at": "2026-12-28T16:54:49Z",
     "signals": [
       "claude-md",
       "docker",

@@ -16,7 +16,7 @@
     "url": "https://github.com/kevinwatt/yt-dlp-mcp",
     "description": "A Model Context Protocol (MCP) server that bridges Video & Audio content with Large Language Models using yt-dlp.",
     "stars": 334,
-    "forks": 65,
+    "forks": 66,
     "watchers": 3,
     "open_issues": 5,
     "language": "TypeScript",
@@ -31,7 +31,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:14:17Z",
-    "metadata_refreshed_at": "2026-12-27T13:32:19Z",
+    "metadata_refreshed_at": "2026-12-28T16:55:20Z",
     "signals": [
       "claude-md",
       "claude-skill",

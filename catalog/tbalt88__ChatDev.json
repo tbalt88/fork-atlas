@@ -15,7 +15,7 @@
     "full_name": "OpenBMB/ChatDev",
     "url": "https://github.com/OpenBMB/ChatDev",
     "description": "ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collaboration",
-    "stars": 35012,
+    "stars": 35015,
     "forks": 4379,
     "watchers": 360,
     "open_issues": 140,
@@ -31,7 +31,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:27Z",
-    "metadata_refreshed_at": "2026-12-27T13:31:35Z",
+    "metadata_refreshed_at": "2026-12-28T16:54:22Z",
     "signals": [
       "claude-skill",
       "docker",

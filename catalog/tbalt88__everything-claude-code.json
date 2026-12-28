@@ -15,10 +15,10 @@
     "full_name": "affaan-m/ECC",
     "url": "https://github.com/affaan-m/ECC",
     "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-    "stars": 330105,
-    "forks": 48096,
-    "watchers": 1604,
-    "open_issues": 293,
+    "stars": 330862,
+    "forks": 48171,
+    "watchers": 1603,
+    "open_issues": 313,
     "language": "JavaScript",
     "topics": [
       "ai-agents",
@@ -34,13 +34,13 @@
     "homepage": "https://ecc.tools",
     "default_branch": "main",
     "created_at": "2026-01-18T00:51:51Z",
-    "pushed_at": "2026-12-23T12:51:01Z",
+    "pushed_at": "2026-12-28T15:14:12Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:43Z",
-    "metadata_refreshed_at": "2026-12-27T13:31:50Z",
+    "metadata_refreshed_at": "2026-12-28T16:54:39Z",
     "signals": [
       "claude-skill"
     ],
