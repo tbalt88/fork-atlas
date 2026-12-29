@@ -15,10 +15,10 @@
     "full_name": "bytedance/deer-flow",
     "url": "https://github.com/bytedance/deer-flow",
     "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-    "stars": 87017,
-    "forks": 12454,
-    "watchers": 335,
-    "open_issues": 1228,
+    "stars": 87378,
+    "forks": 12510,
+    "watchers": 337,
+    "open_issues": 1258,
     "language": "Python",
     "topics": [
       "agent",
@@ -44,13 +44,13 @@
     "homepage": "https://deerflow.tech",
     "default_branch": "main",
     "created_at": "2025-05-07T02:50:19Z",
-    "pushed_at": "2026-12-28T13:53:22Z",
+    "pushed_at": "2026-12-29T14:52:30Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:47Z",
-    "metadata_refreshed_at": "2026-12-28T16:53:38Z",
+    "metadata_refreshed_at": "2026-12-29T15:11:03Z",
     "signals": [
       "claude-md",
       "claude-skill",

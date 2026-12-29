@@ -15,7 +15,7 @@
     "full_name": "0xNyk/council-of-high-intelligence",
     "url": "https://github.com/0xNyk/council-of-high-intelligence",
     "description": "Structured multi-perspective deliberation for hard decisions. Run full councils, focused triads, or duo debates across Claude Code, Codex, Gemini CLI, and OpenCode.",
-    "stars": 5121,
+    "stars": 5127,
     "forks": 477,
     "watchers": 21,
     "open_issues": 12,
@@ -46,7 +46,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T14:00:23Z",
-    "metadata_refreshed_at": "2026-12-28T16:52:10Z",
+    "metadata_refreshed_at": "2026-12-29T15:09:21Z",
     "signals": [
       "claude-md",
       "claude-skill",

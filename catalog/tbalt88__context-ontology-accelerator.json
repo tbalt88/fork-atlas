@@ -15,7 +15,7 @@
     "full_name": "aws/context-ontology-accelerator",
     "url": "https://github.com/aws/context-ontology-accelerator",
     "description": "An open-source, ontology-based semantic context accelerator that enables AI agents to make more accurate, consistent, and explainable decisions.",
-    "stars": 1543,
+    "stars": 1549,
     "forks": 189,
     "watchers": 22,
     "open_issues": 77,
@@ -31,7 +31,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:05Z",
-    "metadata_refreshed_at": "2026-12-28T16:52:43Z",
+    "metadata_refreshed_at": "2026-12-29T15:09:58Z",
     "signals": [
       "gh-actions",
       "make",

@@ -12,10 +12,10 @@
     "full_name": "cjpais/Handy",
     "url": "https://github.com/cjpais/Handy",
     "description": "A free, open source, and extensible speech-to-text application that works completely offline.",
-    "stars": 44168,
-    "forks": 4310,
-    "watchers": 113,
-    "open_issues": 219,
+    "stars": 44266,
+    "forks": 4319,
+    "watchers": 114,
+    "open_issues": 223,
     "language": "Rust",
     "topics": [
       "accessibility",
@@ -33,7 +33,7 @@
   },
   "meta": {
     "discovered_at": "2026-11-25T17:19:17Z",
-    "metadata_refreshed_at": "2026-12-28T16:51:00Z",
+    "metadata_refreshed_at": "2026-12-29T15:08:09Z",
     "actions_checked_at": null,
     "signals": [],
     "languages": {}

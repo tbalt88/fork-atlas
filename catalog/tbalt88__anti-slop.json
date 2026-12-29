@@ -12,10 +12,10 @@
     "full_name": "miqdadbadjuber/anti-slop",
     "url": "https://github.com/miqdadbadjuber/anti-slop",
     "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
-    "stars": 11994,
-    "forks": 799,
+    "stars": 12041,
+    "forks": 800,
     "watchers": 29,
-    "open_issues": 1,
+    "open_issues": 2,
     "language": "Python",
     "topics": [
       "accessibility",
@@ -39,7 +39,7 @@
   },
   "meta": {
     "discovered_at": "2026-09-30T12:42:01Z",
-    "metadata_refreshed_at": "2026-12-28T16:51:38Z",
+    "metadata_refreshed_at": "2026-12-29T15:08:47Z",
     "actions_checked_at": null,
     "signals": [
       "claude-skill",

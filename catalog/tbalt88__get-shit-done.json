@@ -16,8 +16,8 @@
     "url": "https://github.com/gsd-build/get-shit-done",
     "description": "A light-weight and powerful meta-prompting, context engineering and spec-driven development system for Claude Code by TÂCHES.",
     "stars": 63988,
-    "forks": 5443,
-    "watchers": 277,
+    "forks": 5442,
+    "watchers": 1,
     "open_issues": 0,
     "language": "JavaScript",
     "topics": [
@@ -36,7 +36,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:16Z",
-    "metadata_refreshed_at": "2026-12-28T16:54:07Z",
+    "metadata_refreshed_at": "2026-12-29T15:11:35Z",
     "signals": [],
     "languages": {
       "JavaScript": 7254398,
