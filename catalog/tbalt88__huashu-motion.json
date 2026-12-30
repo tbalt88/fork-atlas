@@ -12,10 +12,10 @@
     "full_name": "alchaincyf/huashu-motion",
     "url": "https://github.com/alchaincyf/huashu-motion",
     "description": "让你的agent一键直出商业级产品宣传片：会作曲，能指着画面改。Commercial-grade launch films by your coding agent — point at the frame to change it.",
-    "stars": 3941,
-    "forks": 415,
+    "stars": 3955,
+    "forks": 418,
     "watchers": 11,
-    "open_issues": 1,
+    "open_issues": 2,
     "language": "JavaScript",
     "topics": [
       "agent-skills",
@@ -42,7 +42,7 @@
   },
   "meta": {
     "discovered_at": "2026-10-25T11:39:15Z",
-    "metadata_refreshed_at": "2026-12-29T15:08:32Z",
+    "metadata_refreshed_at": "2026-12-30T14:27:59Z",
     "actions_checked_at": null,
     "signals": [],
     "languages": {}

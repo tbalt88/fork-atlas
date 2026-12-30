@@ -15,10 +15,10 @@
     "full_name": "unslothai/unsloth",
     "url": "https://github.com/unslothai/unsloth",
     "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-    "stars": 85703,
-    "forks": 8045,
-    "watchers": 404,
-    "open_issues": 1130,
+    "stars": 85841,
+    "forks": 8064,
+    "watchers": 405,
+    "open_issues": 1118,
     "language": "Python",
     "topics": [
       "agent",
@@ -46,13 +46,13 @@
     "homepage": "https://unsloth.ai",
     "default_branch": "main",
     "created_at": "2023-11-29T16:50:09Z",
-    "pushed_at": "2026-12-29T15:09:04Z",
+    "pushed_at": "2026-12-30T14:27:37Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:11:44Z",
-    "metadata_refreshed_at": "2026-12-29T15:09:26Z",
+    "metadata_refreshed_at": "2026-12-30T14:28:32Z",
     "signals": [
       "gh-actions"
     ],

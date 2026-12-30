@@ -15,10 +15,10 @@
     "full_name": "FareedKhan-dev/all-agentic-architectures",
     "url": "https://github.com/FareedKhan-dev/all-agentic-architectures",
     "description": "35 production-grade agentic AI architectures (Reflexion, LATS, GraphRAG, MemGPT, Voyager, BrowserAgent, ...) — a Python library and runnable textbook with multi-provider LLM support and a 17-task benchmark leaderboard.",
-    "stars": 4818,
-    "forks": 808,
+    "stars": 4820,
+    "forks": 809,
     "watchers": 36,
-    "open_issues": 0,
+    "open_issues": 1,
     "language": "Jupyter Notebook",
     "topics": [
       "agentic-ai",
@@ -38,7 +38,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:14:10Z",
-    "metadata_refreshed_at": "2026-12-29T15:12:26Z",
+    "metadata_refreshed_at": "2026-12-30T14:30:29Z",
     "signals": [
       "docker",
       "gh-actions"

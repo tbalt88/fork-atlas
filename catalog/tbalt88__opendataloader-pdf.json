@@ -15,7 +15,7 @@
     "full_name": "opendataloader-project/opendataloader-pdf",
     "url": "https://github.com/opendataloader-project/opendataloader-pdf",
     "description": "PDF Parser for AI-ready data. Open-source.",
-    "stars": 30818,
+    "stars": 30820,
     "forks": 2949,
     "watchers": 103,
     "open_issues": 33,
@@ -49,7 +49,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:14Z",
-    "metadata_refreshed_at": "2026-12-29T15:10:15Z",
+    "metadata_refreshed_at": "2026-12-30T14:28:59Z",
     "signals": [
       "claude-md",
       "gh-actions",

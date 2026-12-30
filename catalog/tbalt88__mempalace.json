@@ -12,10 +12,10 @@
     "full_name": "MemPalace/mempalace",
     "url": "https://github.com/MemPalace/mempalace",
     "description": "The best-benchmarked open-source AI memory system. And it's free.",
-    "stars": 61186,
-    "forks": 7725,
+    "stars": 61200,
+    "forks": 7727,
     "watchers": 309,
-    "open_issues": 594,
+    "open_issues": 602,
     "language": "Python",
     "topics": [
       "ai",
@@ -35,7 +35,7 @@
   },
   "meta": {
     "discovered_at": "2026-09-12T10:52:48Z",
-    "metadata_refreshed_at": "2026-12-29T15:08:57Z",
+    "metadata_refreshed_at": "2026-12-30T14:28:15Z",
     "actions_checked_at": null,
     "signals": [
       "claude-md",
