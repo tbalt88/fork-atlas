@@ -15,10 +15,10 @@
     "full_name": "OpenMontageInc/OpenMontage",
     "url": "https://github.com/OpenMontageInc/OpenMontage",
     "description": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.",
-    "stars": 92017,
-    "forks": 12599,
+    "stars": 92214,
+    "forks": 12632,
     "watchers": 414,
-    "open_issues": 472,
+    "open_issues": 476,
     "language": "Python",
     "topics": [
       "agent",
@@ -51,7 +51,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:20Z",
-    "metadata_refreshed_at": "2026-12-30T14:29:05Z",
+    "metadata_refreshed_at": "2026-12-31T14:41:14Z",
     "signals": [
       "claude-skill"
     ],

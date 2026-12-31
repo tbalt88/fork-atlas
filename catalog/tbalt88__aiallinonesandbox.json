@@ -15,10 +15,10 @@
     "full_name": "agent-infra/sandbox",
     "url": "https://github.com/agent-infra/sandbox",
     "description": "All-in-One Sandbox for AI Agents that combines Browser, Shell, File, MCP and VSCode Server in a single Docker container.",
-    "stars": 6524,
+    "stars": 6527,
     "forks": 588,
     "watchers": 38,
-    "open_issues": 105,
+    "open_issues": 106,
     "language": "Python",
     "topics": [
       "agent",
@@ -39,7 +39,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:23Z",
-    "metadata_refreshed_at": "2026-12-30T14:29:08Z",
+    "metadata_refreshed_at": "2026-12-31T14:41:17Z",
     "signals": [
       "docker",
       "gh-actions",

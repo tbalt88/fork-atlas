@@ -15,10 +15,10 @@
     "full_name": "Panniantong/Agent-Reach",
     "url": "https://github.com/Panniantong/Agent-Reach",
     "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-    "stars": 131052,
-    "forks": 11752,
-    "watchers": 383,
-    "open_issues": 326,
+    "stars": 131644,
+    "forks": 11807,
+    "watchers": 390,
+    "open_issues": 334,
     "language": "Python",
     "topics": [
       "agent-infrastructure",
@@ -49,7 +49,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:08Z",
-    "metadata_refreshed_at": "2026-12-30T14:28:54Z",
+    "metadata_refreshed_at": "2026-12-31T14:41:02Z",
     "signals": [
       "claude-md",
       "claude-skill",

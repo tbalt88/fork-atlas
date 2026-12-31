@@ -15,9 +15,9 @@
     "full_name": "karpathy/autoresearch",
     "url": "https://github.com/karpathy/autoresearch",
     "description": "AI agents running research on single-GPU nanochat training automatically",
-    "stars": 103486,
-    "forks": 14081,
-    "watchers": 742,
+    "stars": 103639,
+    "forks": 14091,
+    "watchers": 741,
     "open_issues": 199,
     "language": "Python",
     "topics": [],
@@ -31,7 +31,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:01Z",
-    "metadata_refreshed_at": "2026-12-30T14:29:35Z",
+    "metadata_refreshed_at": "2026-12-31T14:41:45Z",
     "signals": [
       "python"
     ],

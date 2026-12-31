@@ -15,10 +15,10 @@
     "full_name": "readur/readur",
     "url": "https://github.com/readur/readur",
     "description": "Quick, painless, intuitive OCR platform written in Rust and TypeScript. Modern UI with modern API, with an emphasis on intuitive user experience.",
-    "stars": 824,
+    "stars": 825,
     "forks": 85,
     "watchers": 2,
-    "open_issues": 28,
+    "open_issues": 31,
     "language": "Rust",
     "topics": [
       "api",
@@ -33,13 +33,13 @@
     "homepage": null,
     "default_branch": "main",
     "created_at": "2025-06-17T18:20:15Z",
-    "pushed_at": "2026-12-30T08:10:05Z",
+    "pushed_at": "2026-12-31T13:11:19Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:35Z",
-    "metadata_refreshed_at": "2026-12-30T14:29:59Z",
+    "metadata_refreshed_at": "2026-12-31T14:42:12Z",
     "signals": [
       "docker",
       "gh-actions",

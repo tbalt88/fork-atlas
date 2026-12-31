@@ -16,9 +16,9 @@
     "url": "https://github.com/zai-org/GLM-OCR",
     "description": "GLM-OCR: Accurate ×  Fast × Comprehensive",
     "stars": 7648,
-    "forks": 688,
+    "forks": 687,
     "watchers": 29,
-    "open_issues": 96,
+    "open_issues": 98,
     "language": "Python",
     "topics": [
       "glm",
@@ -35,7 +35,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:57Z",
-    "metadata_refreshed_at": "2026-12-30T14:29:32Z",
+    "metadata_refreshed_at": "2026-12-31T14:41:42Z",
     "signals": [
       "docker",
       "gh-actions",

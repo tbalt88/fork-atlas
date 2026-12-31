@@ -16,8 +16,8 @@
     "full_name": "Appllama/appllama-skills",
     "url": "https://github.com/Appllama/appllama-skills",
     "description": "A builder, not just a researcher. Agent skills that turn top-grossing app patterns into native-quality mobile screens.",
-    "stars": 6490,
-    "forks": 328,
+    "stars": 6499,
+    "forks": 329,
     "watchers": 3,
     "open_issues": 2,
     "language": null,
@@ -46,13 +46,13 @@
     "homepage": "https://appllama.io/mcp",
     "default_branch": "main",
     "created_at": "2026-08-13T07:19:54Z",
-    "pushed_at": "2026-11-21T04:50:38Z",
+    "pushed_at": "2026-12-30T18:19:11Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-09-03T17:26:19Z",
-    "metadata_refreshed_at": "2026-12-30T14:28:25Z",
+    "metadata_refreshed_at": "2026-12-31T14:40:31Z",
     "actions_checked_at": "2026-09-03T17:26:18Z",
     "signals": [
       "claude-skill",
