@@ -15,10 +15,10 @@
     "full_name": "cheaper-inference/OmniRoute",
     "url": "https://github.com/cheaper-inference/OmniRoute",
     "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
-    "stars": 98295,
-    "forks": 15791,
-    "watchers": 535,
-    "open_issues": 323,
+    "stars": 98660,
+    "forks": 15850,
+    "watchers": 534,
+    "open_issues": 453,
     "language": "TypeScript",
     "topics": [
       "a2a",
@@ -44,15 +44,15 @@
     ],
     "license": "MIT",
     "homepage": "https://omniroute.online",
-    "default_branch": "release/v3.8.57",
+    "default_branch": "release/v3.8.58",
     "created_at": "2026-02-13T12:38:31Z",
-    "pushed_at": "2026-12-31T14:35:06Z",
+    "pushed_at": "2027-01-01T14:42:58Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:09Z",
-    "metadata_refreshed_at": "2026-12-31T14:41:02Z",
+    "metadata_refreshed_at": "2027-01-01T15:04:58Z",
     "signals": [
       "claude-md",
       "gh-actions",

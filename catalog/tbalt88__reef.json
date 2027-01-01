@@ -12,10 +12,10 @@
     "full_name": "Human-Agent-Society/reef",
     "url": "https://github.com/Human-Agent-Society/reef",
     "description": "Infrastructure for continually self‑improving agents",
-    "stars": 7622,
-    "forks": 775,
+    "stars": 7627,
+    "forks": 776,
     "watchers": 496,
-    "open_issues": 334,
+    "open_issues": 167,
     "language": "Python",
     "topics": [
       "agent-infrastructure",
@@ -31,13 +31,13 @@
     "homepage": "https://reefinfra.ai",
     "default_branch": "main",
     "created_at": "2026-08-31T01:39:18Z",
-    "pushed_at": "2026-12-31T11:56:34Z",
+    "pushed_at": "2027-01-01T11:49:45Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-10-19T13:27:18Z",
-    "metadata_refreshed_at": "2026-12-31T14:40:08Z",
+    "metadata_refreshed_at": "2027-01-01T15:03:40Z",
     "actions_checked_at": null,
     "signals": [],
     "languages": {}

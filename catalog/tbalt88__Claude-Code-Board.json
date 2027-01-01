@@ -15,7 +15,7 @@
     "full_name": "cablate/Claude-Code-Board",
     "url": "https://github.com/cablate/Claude-Code-Board",
     "description": "Use Claude Code on Kanban WebUI",
-    "stars": 157,
+    "stars": 158,
     "forks": 26,
     "watchers": 3,
     "open_issues": 0,
@@ -42,7 +42,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:49Z",
-    "metadata_refreshed_at": "2026-11-30T19:27:05Z",
+    "metadata_refreshed_at": "2027-01-01T15:06:56Z",
     "signals": [
       "docker",
       "node",
