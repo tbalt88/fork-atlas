@@ -18,7 +18,7 @@
     "stars": 1279,
     "forks": 260,
     "watchers": 15,
-    "open_issues": 238,
+    "open_issues": 279,
     "language": "JavaScript",
     "topics": [
       "claude-code-plugin",
@@ -33,13 +33,13 @@
     "homepage": "https://microsoft.github.io/power-platform-skills/",
     "default_branch": "main",
     "created_at": "2026-01-21T18:25:14Z",
-    "pushed_at": "2027-01-01T14:49:45Z",
+    "pushed_at": "2027-01-02T13:25:31Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:07Z",
-    "metadata_refreshed_at": "2027-01-01T15:04:56Z",
+    "metadata_refreshed_at": "2027-01-02T13:52:13Z",
     "signals": [
       "claude-md",
       "gh-actions"

@@ -15,10 +15,10 @@
     "full_name": "Fergana-Labs/stash",
     "url": "https://github.com/Fergana-Labs/stash",
     "description": "Open-source infrastructure for agents that learn from experience. Capture production traces and turn lessons into reusable knowledge and skills.",
-    "stars": 351,
-    "forks": 48,
+    "stars": 352,
+    "forks": 49,
     "watchers": 3,
-    "open_issues": 38,
+    "open_issues": 39,
     "language": "Python",
     "topics": [
       "agent-collaboration",
@@ -51,7 +51,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:15Z",
-    "metadata_refreshed_at": "2026-12-31T14:41:09Z",
+    "metadata_refreshed_at": "2027-01-02T13:52:25Z",
     "signals": [
       "claude-md",
       "docker",

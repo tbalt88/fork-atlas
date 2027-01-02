@@ -12,10 +12,10 @@
     "full_name": "garrytan/gstack",
     "url": "https://github.com/garrytan/gstack",
     "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-    "stars": 146763,
-    "forks": 21599,
-    "watchers": 756,
-    "open_issues": 80,
+    "stars": 146994,
+    "forks": 21614,
+    "watchers": 758,
+    "open_issues": 81,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -28,13 +28,13 @@
     "homepage": null,
     "default_branch": "main",
     "created_at": "2026-03-11T21:22:45Z",
-    "pushed_at": "2027-01-01T11:57:44Z",
+    "pushed_at": "2027-01-02T13:30:29Z",
     "archived": false,
     "deleted": false
   },
   "meta": {
     "discovered_at": "2026-10-04T12:27:37Z",
-    "metadata_refreshed_at": "2027-01-01T15:03:44Z",
+    "metadata_refreshed_at": "2027-01-02T13:51:03Z",
     "actions_checked_at": null,
     "signals": [
       "claude-md",

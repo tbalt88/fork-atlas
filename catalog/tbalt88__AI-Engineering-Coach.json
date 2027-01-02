@@ -15,8 +15,8 @@
     "full_name": "microsoft/AI-Engineering-Coach",
     "url": "https://github.com/microsoft/AI-Engineering-Coach",
     "description": "better agentic engineering",
-    "stars": 4486,
-    "forks": 628,
+    "stars": 4487,
+    "forks": 627,
     "watchers": 21,
     "open_issues": 78,
     "language": "TypeScript",
@@ -31,7 +31,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:12:30Z",
-    "metadata_refreshed_at": "2027-01-01T15:05:27Z",
+    "metadata_refreshed_at": "2027-01-02T13:52:44Z",
     "signals": [
       "claude-skill",
       "docker",

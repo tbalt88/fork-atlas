@@ -12,10 +12,10 @@
     "full_name": "andrewyng/openworker",
     "url": "https://github.com/andrewyng/openworker",
     "description": null,
-    "stars": 24329,
-    "forks": 3432,
-    "watchers": 148,
-    "open_issues": 527,
+    "stars": 24345,
+    "forks": 3440,
+    "watchers": 149,
+    "open_issues": 529,
     "language": "Rust",
     "topics": [],
     "license": "MIT",
@@ -28,7 +28,7 @@
   },
   "meta": {
     "discovered_at": "2026-11-02T16:06:10Z",
-    "metadata_refreshed_at": "2027-01-01T15:03:20Z",
+    "metadata_refreshed_at": "2027-01-02T13:50:39Z",
     "actions_checked_at": null,
     "signals": [],
     "languages": {}

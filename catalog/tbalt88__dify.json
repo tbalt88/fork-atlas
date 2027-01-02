@@ -15,10 +15,10 @@
     "full_name": "langgenius/dify",
     "url": "https://github.com/langgenius/dify",
     "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-    "stars": 164071,
-    "forks": 26091,
+    "stars": 164117,
+    "forks": 26104,
     "watchers": 885,
-    "open_issues": 1855,
+    "open_issues": 1885,
     "language": "Python",
     "topics": [
       "agent",
@@ -50,7 +50,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:07Z",
-    "metadata_refreshed_at": "2027-01-01T15:06:07Z",
+    "metadata_refreshed_at": "2027-01-02T13:53:24Z",
     "signals": [
       "claude-skill",
       "docker",

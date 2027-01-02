@@ -15,10 +15,10 @@
     "full_name": "EbookFoundation/free-programming-books",
     "url": "https://github.com/EbookFoundation/free-programming-books",
     "description": ":books: Freely available programming books",
-    "stars": 404669,
-    "forks": 67475,
-    "watchers": 9790,
-    "open_issues": 297,
+    "stars": 404705,
+    "forks": 67485,
+    "watchers": 9789,
+    "open_issues": 313,
     "language": "Python",
     "topics": [
       "books",
@@ -37,7 +37,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:14:13Z",
-    "metadata_refreshed_at": "2027-01-01T15:07:24Z",
+    "metadata_refreshed_at": "2027-01-02T13:54:42Z",
     "signals": [
       "gh-actions"
     ],

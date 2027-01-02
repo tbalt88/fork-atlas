@@ -15,7 +15,7 @@
     "full_name": "TEN-framework/ten-framework",
     "url": "https://github.com/TEN-framework/ten-framework",
     "description": " Open-source framework for conversational voice AI agents",
-    "stars": 11303,
+    "stars": 11305,
     "forks": 1397,
     "watchers": 66,
     "open_issues": 290,
@@ -37,7 +37,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:29Z",
-    "metadata_refreshed_at": "2027-01-01T15:06:33Z",
+    "metadata_refreshed_at": "2027-01-02T13:53:50Z",
     "signals": [
       "claude-md",
       "docker",

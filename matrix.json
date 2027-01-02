@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T15:07:47Z",
+ "generated_at": "2027-01-02T13:55:05Z",
  "taxonomy": {
   "domains": [
    {
@@ -4418,7 +4418,7 @@
    "upstream_url": "https://github.com/doorlessai/explainer-video",
    "upstream_deleted": false,
    "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
-   "stars": 8463,
+   "stars": 8798,
    "language": "HTML",
    "topics": [
     "agent-skills",
@@ -4481,7 +4481,7 @@
    "upstream_url": "https://github.com/cjpais/Handy",
    "upstream_deleted": false,
    "description": "A free, open source, and extensible speech-to-text application that works completely offline.",
-   "stars": 44523,
+   "stars": 44618,
    "language": "Rust",
    "topics": [
     "accessibility",
@@ -4489,7 +4489,7 @@
     "speech-to-text",
     "tauri-v2"
    ],
-   "pushed_at": "2026-12-22T05:47:39Z",
+   "pushed_at": "2027-01-02T09:25:17Z",
    "archived": false,
    "license": "MIT",
    "homepage": "https://handy.computer",
@@ -4528,7 +4528,7 @@
    "upstream_url": "https://github.com/OpenWhispr/openwhispr",
    "upstream_deleted": false,
    "description": "Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud models (BYOK). Privacy-first and available cross-platform.",
-   "stars": 14543,
+   "stars": 14585,
    "language": "JavaScript",
    "topics": [
     "ai",
@@ -4586,7 +4586,7 @@
    "upstream_url": "https://github.com/kajisho5/ffmpeg-skill",
    "upstream_deleted": false,
    "description": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.",
-   "stars": 19996,
+   "stars": 20271,
    "language": "Rust",
    "topics": [
     "agent-skills",
@@ -4610,7 +4610,7 @@
     "video-editing",
     "whisper"
    ],
-   "pushed_at": "2027-01-01T14:09:19Z",
+   "pushed_at": "2027-01-02T10:10:57Z",
    "archived": false,
    "license": "NOASSERTION",
    "homepage": "https://kajisho5.github.io/ffmpeg-skill/",
@@ -4649,7 +4649,7 @@
    "upstream_url": "https://github.com/excalidraw/excalidraw",
    "upstream_deleted": false,
    "description": "Virtual whiteboard for sketching hand-drawn like diagrams",
-   "stars": 138432,
+   "stars": 138470,
    "language": "TypeScript",
    "topics": [
     "canvas",
@@ -4660,7 +4660,7 @@
     "productivity",
     "whiteboard"
    ],
-   "pushed_at": "2026-12-28T10:51:00Z",
+   "pushed_at": "2027-01-02T11:07:26Z",
    "archived": false,
    "license": "MIT",
    "homepage": "https://excalidraw.com",
@@ -4699,7 +4699,7 @@
    "upstream_url": "https://github.com/EricJujianZou/rederive",
    "upstream_deleted": false,
    "description": "Explain code that AI wrote for you, in an interview or at work. An open source Claude Code skill that asks how you would build each part of your repo, so you re-derive its design decisions yourself. It also works on open source repos you want to learn.",
-   "stars": 2826,
+   "stars": 2835,
    "language": "Python",
    "topics": [
     "agent-skills",
@@ -4797,7 +4797,7 @@
    "upstream_url": "https://github.com/multica-ai/andrej-karpathy-skills",
    "upstream_deleted": false,
    "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
-   "stars": 244414,
+   "stars": 244683,
    "language": null,
    "topics": [],
    "pushed_at": "2026-04-20T10:05:04Z",
@@ -4839,7 +4839,7 @@
    "upstream_url": "https://github.com/bangtutorial/bang-motion",
    "upstream_deleted": false,
    "description": "Agent skill for browser motion graphics — openers, promos, bumpers, kinetic typography, and seven explainer styles that move like video, not slides. Single index.html output. Works with Claude Code, Codex, Gemini CLI, Cursor.",
-   "stars": 4122,
+   "stars": 4139,
    "language": "HTML",
    "topics": [],
    "pushed_at": "2026-12-23T21:34:34Z",
@@ -4881,7 +4881,7 @@
    "upstream_url": "https://github.com/phone-harness/phone-harness",
    "upstream_deleted": false,
    "description": "let your agent control your phone",
-   "stars": 8007,
+   "stars": 8020,
    "language": "Python",
    "topics": [
     "agent",
@@ -4930,7 +4930,7 @@
    "upstream_url": "https://github.com/everywall/ladder",
    "upstream_deleted": false,
    "description": "Selfhosted alternative to 12ft.io. and 1ft.io. Proxy to remove CORS headers and modify HTML",
-   "stars": 9504,
+   "stars": 9507,
    "language": "Go",
    "topics": [
     "bypass",
@@ -4979,7 +4979,7 @@
    "upstream_url": "https://github.com/soumatheusgomes/editonny",
    "upstream_deleted": false,
    "description": "Local video editing through conversation. Created by Matheus Gomes.",
-   "stars": 872,
+   "stars": 873,
    "language": "Python",
    "topics": [],
    "pushed_at": "2026-10-21T03:51:22Z",
@@ -5021,7 +5021,7 @@
    "upstream_url": "https://github.com/andrewyng/openworker",
    "upstream_deleted": false,
    "description": "",
-   "stars": 24329,
+   "stars": 24345,
    "language": "Rust",
    "topics": [],
    "pushed_at": "2026-12-28T15:52:18Z",
@@ -5063,7 +5063,7 @@
    "upstream_url": "https://github.com/peteromallet/desloppify",
    "upstream_deleted": false,
    "description": "Agent harness to make your slop code well-engineered and beautiful.",
-   "stars": 4339,
+   "stars": 4343,
    "language": "Python",
    "topics": [
     "agent-harness"
@@ -5107,7 +5107,7 @@
    "upstream_url": "https://github.com/Billionmail/BillionMail",
    "upstream_deleted": false,
    "description": "BillionMail gives you open-source MailServer, NewsLetter,  Email Marketing — fully self-hosted, dev-friendly, and free from monthly fees. Join the discord: https://discord.gg/asfXzBUhZr",
-   "stars": 16588,
+   "stars": 16593,
    "language": "Go",
    "topics": [
     "dovecot",
@@ -5161,7 +5161,7 @@
    "upstream_url": "https://github.com/togg53192-cmd/jailbreaks",
    "upstream_deleted": false,
    "description": "LIST OF ALL MY JAILBREAKS",
-   "stars": 33757,
+   "stars": 33988,
    "language": null,
    "topics": [],
    "pushed_at": "2026-12-26T10:21:38Z",
@@ -5203,7 +5203,7 @@
    "upstream_url": "https://github.com/kaankiziltug/logo-design-skill",
    "upstream_deleted": false,
    "description": "A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.",
-   "stars": 10569,
+   "stars": 10656,
    "language": "HTML",
    "topics": [
     "agent-skills",
@@ -5254,10 +5254,10 @@
    "upstream_url": "https://github.com/zubair-trabzada/geo-seo-claude",
    "upstream_deleted": false,
    "description": "GEO-first SEO skill for Claude Code. Comprehensive AI search optimization for any website — citability scoring, AI crawler analysis, brand authority, schema markup, platform-specific optimization, and PDF reports.  If you want learn how to sell this to real businesses, check out the skool community",
-   "stars": 12633,
+   "stars": 12655,
    "language": "Python",
    "topics": [],
-   "pushed_at": "2027-01-01T06:28:27Z",
+   "pushed_at": "2027-01-02T06:25:05Z",
    "archived": false,
    "license": "MIT",
    "homepage": "https://www.skool.com/aiworkshop",
@@ -5296,7 +5296,7 @@
    "upstream_url": "https://github.com/blendi-remade/dioramas",
    "upstream_deleted": false,
    "description": "A free, open-source framework for cinematic, interactive 3D websites with AI-generated assets (Nano Banana 2 + Meshy 7.1 on fal). 20 example sites.",
-   "stars": 1027,
+   "stars": 1028,
    "language": "JavaScript",
    "topics": [
     "3d",
@@ -5347,7 +5347,7 @@
    "upstream_url": "https://github.com/jub0t/Concat",
    "upstream_deleted": false,
    "description": "The open-source CapCut alternative (with MCP).",
-   "stars": 31310,
+   "stars": 31559,
    "language": "Rust",
    "topics": [
     "ffmpeg",
@@ -5405,7 +5405,7 @@
    "upstream_url": "https://github.com/gotenberg/gotenberg",
    "upstream_deleted": false,
    "description": "A Docker-based API for PDF: convert documents, HTML and web pages, then merge, sign and archive.",
-   "stars": 13885,
+   "stars": 13889,
    "language": "Go",
    "topics": [
     "api",
@@ -5429,7 +5429,7 @@
     "word",
     "xlsx-to-pdf"
    ],
-   "pushed_at": "2027-01-01T02:52:21Z",
+   "pushed_at": "2027-01-02T09:53:13Z",
    "archived": false,
    "license": "MIT",
    "homepage": "https://gotenberg.dev",
@@ -5468,7 +5468,7 @@
    "upstream_url": "https://github.com/lyogavin/airllm",
    "upstream_deleted": false,
    "description": "AirLLM 2.8T LLM inference with single 4GB GPU",
-   "stars": 44758,
+   "stars": 44777,
    "language": "Jupyter Notebook",
    "topics": [
     "chinese-llm",
@@ -5485,7 +5485,7 @@
     "open-source-models",
     "qlora"
    ],
-   "pushed_at": "2027-01-01T06:14:09Z",
+   "pushed_at": "2027-01-02T06:11:09Z",
    "archived": false,
    "license": "Apache-2.0",
    "homepage": null,
@@ -5577,7 +5577,7 @@
    "upstream_url": "https://github.com/DreambigOu/ELI5",
    "upstream_deleted": false,
    "description": "ELI5 — A Claude Code skill that explains anything to anyone: kids, managers, engineers, parents. Adapts tone, vocabulary, and analogies to match the audience.",
-   "stars": 2406,
+   "stars": 2410,
    "language": "Python",
    "topics": [
     "ai-skill",
@@ -5630,7 +5630,7 @@
    "upstream_url": "https://github.com/alchaincyf/huashu-art-motion",
    "upstream_deleted": false,
    "description": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。",
-   "stars": 9377,
+   "stars": 9409,
    "language": "JavaScript",
    "topics": [
     "agent-skills",
@@ -5685,7 +5685,7 @@
    "upstream_url": "https://github.com/alchaincyf/huashu-motion",
    "upstream_deleted": false,
    "description": "让你的agent一键直出商业级产品宣传片：会作曲，能指着画面改。Commercial-grade launch films by your coding agent — point at the frame to change it.",
-   "stars": 3994,
+   "stars": 4034,
    "language": "JavaScript",
    "topics": [
     "agent-skills",
@@ -5741,7 +5741,7 @@
    "upstream_url": "https://github.com/FujiwaraChoki/MoneyPrinter",
    "upstream_deleted": false,
    "description": "Automate Creation of YouTube Shorts using MoviePy.",
-   "stars": 14378,
+   "stars": 14385,
    "language": "Python",
    "topics": [
     "automation",
@@ -5788,7 +5788,7 @@
    "upstream_url": "https://github.com/FujiwaraChoki/MoneyPrinterV2",
    "upstream_deleted": false,
    "description": "Automate the process of making money online.",
-   "stars": 32808,
+   "stars": 32820,
    "language": "Python",
    "topics": [
     "automation",
@@ -5839,7 +5839,7 @@
    "upstream_url": "https://github.com/cloudflare/security-audit-skill",
    "upstream_deleted": false,
    "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-   "stars": 91606,
+   "stars": 91790,
    "language": "JavaScript",
    "topics": [],
    "pushed_at": "2026-12-17T12:50:39Z",
@@ -5881,7 +5881,7 @@
    "upstream_url": "https://github.com/666ghj/MiroFish",
    "upstream_deleted": false,
    "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
-   "stars": 89109,
+   "stars": 89159,
    "language": "Python",
    "topics": [
     "agent-memory",
@@ -5934,7 +5934,7 @@
    "upstream_url": "https://github.com/browser-use/jev-ultrafast",
    "upstream_deleted": false,
    "description": "Fastest and cheapest web agent",
-   "stars": 25170,
+   "stars": 25174,
    "language": "Python",
    "topics": [],
    "pushed_at": "2026-11-30T08:38:53Z",
@@ -5976,7 +5976,7 @@
    "upstream_url": "https://github.com/google-research/harness2",
    "upstream_deleted": false,
    "description": "",
-   "stars": 34478,
+   "stars": 34595,
    "language": "Python",
    "topics": [],
    "pushed_at": "2026-11-02T02:17:27Z",
@@ -6018,11 +6018,12 @@
    "upstream_url": "https://github.com/Human-Agent-Society/reef",
    "upstream_deleted": false,
    "description": "Infrastructure for continually self‑improving agents",
-   "stars": 7627,
+   "stars": 7629,
    "language": "Python",
    "topics": [
     "agent-infrastructure",
     "ai-agents",
+    "blood",
     "continual-learning",
     "inference",
     "llm",
@@ -6030,7 +6031,7 @@
     "reinforcement-learning",
     "self-improving-agents"
    ],
-   "pushed_at": "2027-01-01T11:49:45Z",
+   "pushed_at": "2027-01-02T13:50:53Z",
    "archived": false,
    "license": "Apache-2.0",
    "homepage": "https://reefinfra.ai",
@@ -6069,7 +6070,7 @@
    "upstream_url": "https://github.com/morluto/rea",
    "upstream_deleted": false,
    "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-   "stars": 518998,
+   "stars": 520238,
    "language": "TypeScript",
    "topics": [
     "agent-skills",
@@ -6281,7 +6282,7 @@
    "upstream_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
    "upstream_deleted": false,
    "description": "A list of Free Software network services and web applications which can be hosted on your own servers",
-   "stars": 352146,
+   "stars": 352431,
    "language": null,
    "topics": [
     "awesome",
@@ -6293,7 +6294,7 @@
     "self-hosted",
     "selfhosted"
    ],
-   "pushed_at": "2027-01-01T12:47:13Z",
+   "pushed_at": "2027-01-02T13:03:03Z",
    "archived": false,
    "license": "NOASSERTION",
    "homepage": "https://awesome-selfhosted.net/",
@@ -6454,7 +6455,7 @@
    "upstream_url": "https://github.com/garrytan/gstack",
    "upstream_deleted": false,
    "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-   "stars": 146763,
+   "stars": 146994,
    "language": "TypeScript",
    "topics": [
     "agent-skills",
@@ -6463,7 +6464,7 @@
     "code-review",
     "codex"
    ],
-   "pushed_at": "2027-01-01T11:57:44Z",
+   "pushed_at": "2027-01-02T13:30:29Z",
    "archived": false,
    "license": "MIT",
    "homepage": null,
@@ -6730,7 +6731,7 @@
    "upstream_url": "https://github.com/Mathieu2301/TickWire",
    "upstream_deleted": false,
    "description": "Open-source market data toolkit for TypeScript: official data sources, local indicators and backtests.",
-   "stars": 6200,
+   "stars": 6201,
    "language": "TypeScript",
    "topics": [
     "backtesting",
@@ -6829,7 +6830,7 @@
    "upstream_url": "https://github.com/miqdadbadjuber/anti-slop",
    "upstream_deleted": false,
    "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
-   "stars": 12180,
+   "stars": 12240,
    "language": "Python",
    "topics": [
     "accessibility",
@@ -6926,7 +6927,7 @@
    "upstream_url": "https://github.com/OpenHands/OpenHands",
    "upstream_deleted": false,
    "description": "🙌 OpenHands: AI-Driven Development",
-   "stars": 96822,
+   "stars": 96858,
    "language": "TypeScript",
    "topics": [
     "agent",
@@ -6939,7 +6940,7 @@
     "llm",
     "openai"
    ],
-   "pushed_at": "2027-01-01T09:36:41Z",
+   "pushed_at": "2027-01-02T10:56:35Z",
    "archived": false,
    "license": "MIT",
    "homepage": "https://openhands.dev",
@@ -7032,14 +7033,14 @@
    "upstream_url": "https://github.com/remotion-dev/remotion",
    "upstream_deleted": false,
    "description": "🎥      Make videos programmatically with React",
-   "stars": 82877,
+   "stars": 83039,
    "language": "TypeScript",
    "topics": [
     "javascript",
     "react",
     "video"
    ],
-   "pushed_at": "2027-01-01T12:38:17Z",
+   "pushed_at": "2027-01-02T10:58:58Z",
    "archived": false,
    "license": "NOASSERTION",
    "homepage": "https://remotion.dev",
@@ -7225,7 +7226,7 @@
    "upstream_url": "https://github.com/langchain-ai/deepagents",
    "upstream_deleted": false,
    "description": "The batteries-included agent harness.",
-   "stars": 32342,
+   "stars": 32354,
    "language": "Python",
    "topics": [
     "ai",
@@ -7237,7 +7238,7 @@
     "python",
     "typescript"
    ],
-   "pushed_at": "2027-01-01T09:09:00Z",
+   "pushed_at": "2027-01-02T09:07:19Z",
    "archived": false,
    "license": "MIT",
    "homepage": "https://docs.langchain.com/deepagents",
@@ -7440,7 +7441,7 @@
    "upstream_url": "https://github.com/hypit-ai/hypit",
    "upstream_deleted": false,
    "description": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
-   "stars": 33985,
+   "stars": 34024,
    "language": "TypeScript",
    "topics": [
     "agentic-ai",
@@ -7557,7 +7558,7 @@
    "upstream_url": "https://github.com/MakazhanAlpamys/Soup",
    "upstream_deleted": false,
    "description": "Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU.",
-   "stars": 11510,
+   "stars": 11557,
    "language": "Python",
    "topics": [
     "cli",
@@ -7670,7 +7671,7 @@
    "upstream_url": "https://github.com/fleetbase/fleetbase",
    "upstream_deleted": false,
    "description": "Modular logistics and supply chain operating system (LSOS)",
-   "stars": 5214,
+   "stars": 5218,
    "language": "JavaScript",
    "topics": [
     "driver-app",
@@ -7779,7 +7780,7 @@
    "upstream_url": "https://github.com/MemPalace/mempalace",
    "upstream_deleted": false,
    "description": "The best-benchmarked open-source AI memory system. And it's free.",
-   "stars": 61242,
+   "stars": 61261,
    "language": "Python",
    "topics": [
     "ai",
@@ -7789,7 +7790,7 @@
     "memory",
     "python"
    ],
-   "pushed_at": "2027-01-01T08:22:35Z",
+   "pushed_at": "2027-01-01T18:46:53Z",
    "archived": false,
    "license": "MIT",
    "homepage": "http://mempalaceofficial.com/",
@@ -7888,10 +7889,10 @@
    "upstream_url": "https://github.com/experientiallabs/experiential",
    "upstream_deleted": false,
    "description": "Experiential is the open source, zero markup gateway for BYOK, self-hosted and 1000+ marketplace models. It learns from your traffic to cut costs, recommend better models, and train a specialized model you own.",
-   "stars": 27353,
+   "stars": 27524,
    "language": "Python",
    "topics": [],
-   "pushed_at": "2027-01-01T00:52:34Z",
+   "pushed_at": "2027-01-02T06:18:39Z",
    "archived": false,
    "license": "Apache-2.0",
    "homepage": "https://experientiallabs.ai",
@@ -7982,7 +7983,7 @@
    "upstream_url": "https://github.com/langflow-ai/langflow",
    "upstream_deleted": false,
    "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
-   "stars": 157623,
+   "stars": 157633,
    "language": "Python",
    "topics": [
     "agents",
@@ -7992,7 +7993,7 @@
     "multiagent",
     "react-flow"
    ],
-   "pushed_at": "2027-01-01T00:25:03Z",
+   "pushed_at": "2027-01-02T01:05:12Z",
    "archived": false,
    "license": "MIT",
    "homepage": "http://www.langflow.org",
@@ -8078,7 +8079,7 @@
    "upstream_url": "https://github.com/jamwithai/production-agentic-rag-course",
    "upstream_deleted": false,
    "description": "",
-   "stars": 11455,
+   "stars": 11461,
    "language": "Python",
    "topics": [],
    "pushed_at": "2026-06-05T07:23:49Z",
@@ -8167,7 +8168,7 @@
    "upstream_url": "https://github.com/snapotter-hq/SnapOtter",
    "upstream_deleted": false,
    "description": "Free, open-source file toolkit for PDFs, images, video and audio. Compress, convert, OCR, remove backgrounds and transcribe on your own server with one Docker command. 200+ tools, local AI, REST API. An alternative to iLovePDF, TinyWow, CloudConvert and remove.bg.",
-   "stars": 3134,
+   "stars": 3137,
    "language": "TypeScript",
    "topics": [
     "background-removal",
@@ -8191,7 +8192,7 @@
     "transcription",
     "video-converter"
    ],
-   "pushed_at": "2027-01-01T13:57:03Z",
+   "pushed_at": "2027-01-02T12:37:48Z",
    "archived": false,
    "license": "AGPL-3.0",
    "homepage": "https://snapotter.com",
@@ -8370,7 +8371,7 @@
    "upstream_url": "https://github.com/vinzdg/codenotch",
    "upstream_deleted": false,
    "description": "A macOS app that pins usage limits from Claude Code, Cursor, Codex, and Antigravity to a screen edge.",
-   "stars": 3294,
+   "stars": 3296,
    "language": "Swift",
    "topics": [],
    "pushed_at": "2026-12-31T02:06:20Z",
@@ -8459,7 +8460,7 @@
    "upstream_url": "https://github.com/NVIDIA/Personal-AI-Router",
    "upstream_deleted": false,
    "description": "Router that virtually distributes inference across connected devices in the home.",
-   "stars": 1876,
+   "stars": 1879,
    "language": "Go",
    "topics": [],
    "pushed_at": "2026-12-31T09:49:53Z",
@@ -8652,7 +8653,7 @@
    "upstream_url": "https://github.com/D4Vinci/Scrapling",
    "upstream_deleted": false,
    "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
-   "stars": 111271,
+   "stars": 111358,
    "language": "Python",
    "topics": [
     "ai",
@@ -8676,7 +8677,7 @@
     "webscraping",
     "xpath"
    ],
-   "pushed_at": "2027-01-01T13:11:29Z",
+   "pushed_at": "2027-01-02T12:43:36Z",
    "archived": false,
    "license": "BSD-3-Clause",
    "homepage": "https://scrapling.readthedocs.io/en/latest/",
@@ -8762,7 +8763,7 @@
    "upstream_url": "https://github.com/diffusionstudio/editor",
    "upstream_deleted": false,
    "description": "The VS Code of video editing, built for agents.",
-   "stars": 3743,
+   "stars": 3747,
    "language": "TypeScript",
    "topics": [],
    "pushed_at": "2026-12-31T18:47:57Z",
@@ -8851,7 +8852,7 @@
    "upstream_url": "https://github.com/jamiepine/voicebox",
    "upstream_deleted": false,
    "description": "The open-source AI voice studio. Clone, dictate, create.",
-   "stars": 64260,
+   "stars": 64365,
    "language": "Python",
    "topics": [
     "ai",
@@ -8953,7 +8954,7 @@
    "upstream_url": "https://github.com/deepseek-ai/deepseek-harness",
    "upstream_deleted": false,
    "description": "DeepSeek Harness: Everything is a Plugin.",
-   "stars": 303625,
+   "stars": 304030,
    "language": "TypeScript",
    "topics": [
     "ai-agents",
@@ -9163,7 +9164,7 @@
    "upstream_url": "https://github.com/asgeirtj/system_prompts_leaks",
    "upstream_deleted": false,
    "description": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.",
-   "stars": 75792,
+   "stars": 75838,
    "language": "JavaScript",
    "topics": [
     "ai",
@@ -9282,7 +9283,7 @@
    "upstream_url": "https://github.com/charlie947/social-media-skills",
    "upstream_deleted": false,
    "description": "",
-   "stars": 5064,
+   "stars": 5074,
    "language": "Python",
    "topics": [],
    "pushed_at": "2027-01-01T07:57:10Z",
@@ -9382,7 +9383,7 @@
    "upstream_url": "https://github.com/Appllama/appllama-skills",
    "upstream_deleted": false,
    "description": "A builder, not just a researcher. Agent skills that turn top-grossing app patterns into native-quality mobile screens.",
-   "stars": 6547,
+   "stars": 6578,
    "language": null,
    "topics": [
     "agent-skills",
@@ -9602,7 +9603,7 @@
    "stars": 1417,
    "language": "Python",
    "topics": [],
-   "pushed_at": "2026-12-20T12:54:43Z",
+   "pushed_at": "2027-01-01T15:30:33Z",
    "archived": false,
    "license": "GPL-3.0",
    "homepage": null,
@@ -9697,7 +9698,7 @@
    "upstream_url": "https://github.com/emilkowalski/skills",
    "upstream_deleted": false,
    "description": "Skills for Designers and Engineers.",
-   "stars": 69850,
+   "stars": 70068,
    "language": "Markdown",
    "topics": [
     "agent-skills",
@@ -9707,7 +9708,7 @@
     "cursor",
     "design-engineering"
    ],
-   "pushed_at": "2027-01-01T11:55:44Z",
+   "pushed_at": "2027-01-01T19:28:50Z",
    "archived": false,
    "license": "MIT",
    "homepage": "https://aiforui.dev/skills",
@@ -9913,7 +9914,7 @@
    "upstream_url": "https://github.com/CherryHQ/cherry-studio",
    "upstream_deleted": false,
    "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
-   "stars": 55048,
+   "stars": 55075,
    "language": "TypeScript",
    "topics": [
     "agent-skills",
@@ -9930,7 +9931,7 @@
     "mcp-client",
     "workflow-automation"
    ],
-   "pushed_at": "2027-01-01T14:38:38Z",
+   "pushed_at": "2027-01-02T13:43:59Z",
    "archived": false,
    "license": "AGPL-3.0",
    "homepage": "https://cherryai.com",
@@ -10124,7 +10125,7 @@
    "upstream_url": "https://github.com/0xNyk/council-of-high-intelligence",
    "upstream_deleted": false,
    "description": "Structured multi-perspective deliberation for hard decisions. Run full councils, focused triads, or duo debates across Claude Code, Codex, Gemini CLI, and OpenCode.",
-   "stars": 5136,
+   "stars": 5142,
    "language": "Shell",
    "topics": [
     "agent-skill",
@@ -10255,7 +10256,7 @@
     "rag",
     "static-site"
    ],
-   "pushed_at": "2026-12-31T14:43:01Z",
+   "pushed_at": "2027-01-01T15:07:50Z",
    "archived": false,
    "license": "MIT",
    "homepage": null,
@@ -10418,10 +10419,10 @@
    "upstream_url": "https://github.com/mattpocock/skills",
    "upstream_deleted": false,
    "description": "Skills for Real Engineers. Straight from my .agents directory.",
-   "stars": 364264,
+   "stars": 365663,
    "language": "Shell",
    "topics": [],
-   "pushed_at": "2026-12-28T16:13:44Z",
+   "pushed_at": "2027-01-02T11:00:57Z",
    "archived": false,
    "license": "MIT",
    "homepage": "https://aihero.dev/skills",
@@ -10504,7 +10505,7 @@
    "upstream_url": "https://github.com/every-app/open-seo",
    "upstream_deleted": false,
    "description": "Open source alternative to Semrush and Ahrefs",
-   "stars": 31900,
+   "stars": 31977,
    "language": "TypeScript",
    "topics": [
     "backlink-analysis",
@@ -10519,7 +10520,7 @@
     "seo-tools",
     "site-audit"
    ],
-   "pushed_at": "2027-01-01T07:00:17Z",
+   "pushed_at": "2027-01-02T07:00:17Z",
    "archived": false,
    "license": "MIT",
    "homepage": "https://openseo.so",
@@ -10606,7 +10607,7 @@
    "upstream_url": "https://github.com/unslothai/unsloth",
    "upstream_deleted": false,
    "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-   "stars": 86413,
+   "stars": 86822,
    "language": "Python",
    "topics": [
     "agent",
@@ -10630,7 +10631,7 @@
     "ui",
     "unsloth"
    ],
-   "pushed_at": "2027-01-01T15:03:27Z",
+   "pushed_at": "2027-01-02T13:50:14Z",
    "archived": false,
    "license": "Apache-2.0",
    "homepage": "https://unsloth.ai",
@@ -10820,7 +10821,7 @@
    "upstream_url": "https://github.com/deepbeepmeep/WanGP",
    "upstream_deleted": false,
    "description": "A fast AI Video Generator for the GPU Poor. Supports Minimax H3, LTX-2.3/2.5, Wan 2.1/2.2,  Qwen Image 1/2, Krea 2, Hunyuan Video, LTX  Video and Flux.",
-   "stars": 13873,
+   "stars": 13918,
    "language": "Python",
    "topics": [
     "ai",
@@ -10837,7 +10838,7 @@
     "video",
     "wan"
    ],
-   "pushed_at": "2027-01-01T01:24:40Z",
+   "pushed_at": "2027-01-02T10:53:55Z",
    "archived": false,
    "license": "NOASSERTION",
    "homepage": null,
@@ -11014,10 +11015,10 @@
    "upstream_url": "https://github.com/cloudflare/cloudflare-os",
    "upstream_deleted": false,
    "description": "Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company’s context and systems.",
-   "stars": 12258,
+   "stars": 12263,
    "language": "TypeScript",
    "topics": [],
-   "pushed_at": "2027-01-01T14:41:55Z",
+   "pushed_at": "2027-01-02T13:14:15Z",
    "archived": false,
    "license": "Apache-2.0",
    "homepage": "https://os.cloudflare.app",
@@ -11096,10 +11097,10 @@
    "upstream_url": "https://github.com/multica-ai/multica",
    "upstream_deleted": false,
    "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
-   "stars": 62643,
+   "stars": 62706,
    "language": "Go",
    "topics": [],
-   "pushed_at": "2027-01-01T08:32:19Z",
+   "pushed_at": "2027-01-02T13:46:07Z",
    "archived": false,
    "license": "NOASSERTION",
    "homepage": "https://multica.ai",
@@ -11187,7 +11188,7 @@
    "upstream_url": "https://github.com/opensandbox-group/OpenSandbox",
    "upstream_deleted": false,
    "description": "Secure, Fast, and Extensible Sandbox runtime for AI agents.",
-   "stars": 18733,
+   "stars": 18754,
    "language": "Go",
    "topics": [
     "aaif",
@@ -11197,7 +11198,7 @@
     "kubernetes",
     "sandbox"
    ],
-   "pushed_at": "2027-01-01T14:33:39Z",
+   "pushed_at": "2027-01-02T06:34:42Z",
    "archived": false,
    "license": "Apache-2.0",
    "homepage": "https://open-sandbox.ai",
@@ -11277,7 +11278,7 @@
    "upstream_url": "https://github.com/stablyai/orca",
    "upstream_deleted": false,
    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-   "stars": 229333,
+   "stars": 230985,
    "language": "TypeScript",
    "topics": [
     "ade",
@@ -11301,7 +11302,7 @@
     "worktrees",
     "yc-backed"
    ],
-   "pushed_at": "2027-01-01T15:03:59Z",
+   "pushed_at": "2027-01-02T13:51:37Z",
    "archived": false,
    "license": "MIT",
    "homepage": "https://orca.dev",
@@ -11384,7 +11385,7 @@
    "upstream_url": "https://github.com/willonboy/Rockxy",
    "upstream_deleted": false,
    "description": "Open-source native macOS HTTP debugging proxy — intercept HTTPS, inspect APIs, mock responses, debug WebSocket & GraphQL. Community-driven. For developers, by developers.",
-   "stars": 2,
+   "stars": 3,
    "language": null,
    "topics": [],
    "pushed_at": "2026-04-10T01:25:53Z",
@@ -11579,7 +11580,7 @@
    "upstream_url": "https://github.com/diwennee/openreply",
    "upstream_deleted": false,
    "description": "The open-source Manychat alternative",
-   "stars": 4067,
+   "stars": 4071,
    "language": "TypeScript",
    "topics": [
     "automation",
@@ -11663,7 +11664,7 @@
    "upstream_url": "https://github.com/CopilotKit/CopilotKit",
    "upstream_deleted": false,
    "description": "The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI Protocol",
-   "stars": 39482,
+   "stars": 39494,
    "language": "TypeScript",
    "topics": [
     "agent",
@@ -11687,7 +11688,7 @@
     "ts",
     "typescript"
    ],
-   "pushed_at": "2027-01-01T15:02:26Z",
+   "pushed_at": "2027-01-02T01:17:19Z",
    "archived": false,
    "license": "MIT",
    "homepage": "https://docs.copilotkit.ai",
@@ -11770,7 +11771,7 @@
    "upstream_url": "https://github.com/guillaumemeyer/watermarks-remover",
    "upstream_deleted": false,
    "description": "A privacy-first app that strips AI watermarks from content you own.",
-   "stars": 31602,
+   "stars": 31654,
    "language": "Python",
    "topics": [
     "agent-skill",
@@ -11868,7 +11869,7 @@
    "upstream_url": "https://github.com/microsoft/Resource2Skill",
    "upstream_deleted": false,
    "description": "A general framework for distilling human-created multimodal resources into reusable, executable skills that AI agents can browse, compose, and run, validated across diverse domains including web, PowerPoint, Excel, Blender, CAD, Unreal Engine 5, and REAPER-based music production.",
-   "stars": 677,
+   "stars": 680,
    "language": "Python",
    "topics": [
     "agent-skills",
@@ -11880,7 +11881,7 @@
     "self-evolving-agents",
     "skill-library"
    ],
-   "pushed_at": "2026-12-02T18:59:11Z",
+   "pushed_at": "2027-01-02T08:21:50Z",
    "archived": false,
    "license": "MIT",
    "homepage": "https://aka.ms/Resource2Skill",
@@ -11965,7 +11966,7 @@
    "upstream_url": "https://github.com/FareedKhan-dev/kimi-k3-in-c",
    "upstream_deleted": false,
    "description": "A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.",
-   "stars": 13822,
+   "stars": 13863,
    "language": "C",
    "topics": [
     "avx2",
@@ -12067,7 +12068,7 @@
    "upstream_url": "https://github.com/kestra-io/kestra",
    "upstream_deleted": false,
    "description": "Orchestrate everything, everywhere. The open-source control plane for workflows across data, infrastructure, business processes and AI agents. Declarative YAML, event-driven, any language, Git-versioned, scalable to millions of executions.",
-   "stars": 30637,
+   "stars": 30640,
    "language": "Java",
    "topics": [
     "ai-agents",
@@ -12091,7 +12092,7 @@
     "scheduler",
     "workflow"
    ],
-   "pushed_at": "2027-01-01T10:10:58Z",
+   "pushed_at": "2027-01-02T05:28:05Z",
    "archived": false,
    "license": "Apache-2.0",
    "homepage": "https://go.kestra.io/home",
@@ -12171,7 +12172,7 @@
    "upstream_url": "https://github.com/beenuar/AiSOC",
    "upstream_deleted": false,
    "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.",
-   "stars": 10131,
+   "stars": 10232,
    "language": "Python",
    "topics": [
     "agentic-ai",
@@ -12195,7 +12196,7 @@
     "threat-detection",
     "threat-intelligence"
    ],
-   "pushed_at": "2027-01-01T14:28:14Z",
+   "pushed_at": "2027-01-02T06:47:45Z",
    "archived": false,
    "license": "AGPL-3.0",
    "homepage": "https://beenuar.github.io/AiSOC/",
@@ -12281,7 +12282,7 @@
    "upstream_url": "https://github.com/yakhyo/uniface",
    "upstream_deleted": false,
    "description": "A Unified Face Analysis Library for Python",
-   "stars": 2436,
+   "stars": 2438,
    "language": "Python",
    "topics": [
     "computer-vision",
@@ -12388,7 +12389,7 @@
    "upstream_url": "https://github.com/freqtrade/technical",
    "upstream_deleted": false,
    "description": "Various indicators developed or collected for the Freqtrade",
-   "stars": 1051,
+   "stars": 1052,
    "language": "Python",
    "topics": [
     "dataframe",
@@ -12396,7 +12397,7 @@
     "technical-analysis",
     "trading"
    ],
-   "pushed_at": "2026-12-31T16:37:22Z",
+   "pushed_at": "2027-01-02T08:05:35Z",
    "archived": false,
    "license": "GPL-3.0",
    "homepage": null,
@@ -12472,7 +12473,7 @@
    "upstream_url": "https://github.com/freqtrade/freqtrade-strategies",
    "upstream_deleted": false,
    "description": "Free trading strategies for Freqtrade bot",
-   "stars": 5763,
+   "stars": 5765,
    "language": "Python",
    "topics": [
     "bitcoin",
@@ -12557,7 +12558,7 @@
     "vue",
     "vuejs"
    ],
-   "pushed_at": "2027-01-01T11:21:33Z",
+   "pushed_at": "2027-01-02T08:09:38Z",
    "archived": false,
    "license": "GPL-3.0",
    "homepage": "https://github.com/freqtrade/freqtrade",
@@ -12636,7 +12637,7 @@
    "upstream_url": "https://github.com/freqtrade/freqtrade",
    "upstream_deleted": false,
    "description": "Free, open source crypto trading bot",
-   "stars": 58615,
+   "stars": 58654,
    "language": "Python",
    "topics": [
     "algorithmic-trading",
@@ -12649,7 +12650,7 @@
     "trade",
     "trading-bot"
    ],
-   "pushed_at": "2026-12-31T11:13:54Z",
+   "pushed_at": "2027-01-02T10:59:58Z",
    "archived": false,
    "license": "GPL-3.0",
    "homepage": "https://www.freqtrade.io",
@@ -12812,7 +12813,7 @@
    "upstream_url": "https://github.com/iOfficeAI/AionUi",
    "upstream_deleted": false,
    "description": "Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI Agent | Customize your assistants | Team them up｜Star if you like it!",
-   "stars": 35107,
+   "stars": 35108,
    "language": "TypeScript",
    "topics": [
     "acp",
@@ -13033,7 +13034,7 @@
    "upstream_url": "https://github.com/binwiederhier/ntfy",
    "upstream_deleted": false,
    "description": "Send push notifications to your phone or desktop using PUT/POST",
-   "stars": 36698,
+   "stars": 36873,
    "language": "Go",
    "topics": [
     "curl",
@@ -13044,7 +13045,7 @@
     "push-notifications",
     "rest-api"
    ],
-   "pushed_at": "2027-01-01T14:40:35Z",
+   "pushed_at": "2027-01-02T02:45:45Z",
    "archived": false,
    "license": "Apache-2.0",
    "homepage": "https://ntfy.sh",
@@ -13122,7 +13123,7 @@
    "upstream_url": "https://github.com/microsoft/skill-recorder",
    "upstream_deleted": false,
    "description": "Desktop app that records your on-screen work session and uses the GitHub Copilot SDK to reconstruct it as an intent + ordered steps, then builds a reusable Skill or Automation for Microsoft Autopilots like Scout, Microsoft Copilot Cowork, or Copilot Studio.",
-   "stars": 6073,
+   "stars": 6075,
    "language": "TypeScript",
    "topics": [
     "agent-skills",
@@ -13211,7 +13212,7 @@
    "upstream_url": "https://github.com/aws/context-ontology-accelerator",
    "upstream_deleted": false,
    "description": "An open-source, ontology-based semantic context accelerator that enables AI agents to make more accurate, consistent, and explainable decisions.",
-   "stars": 1557,
+   "stars": 1558,
    "language": "Python",
    "topics": [],
    "pushed_at": "2026-12-23T19:23:07Z",
@@ -13295,7 +13296,7 @@
    "upstream_url": "https://github.com/cporter202/automate-faceless-content",
    "upstream_deleted": false,
    "description": "Learn how to automate faceless short-form + long-form video content and dominate YouTube, TikTok, Facebook & Instagram on autopilot — from idea → script → video → scheduled posts.",
-   "stars": 3453,
+   "stars": 3455,
    "language": null,
    "topics": [],
    "pushed_at": "2026-11-22T14:51:48Z",
@@ -13372,7 +13373,7 @@
    "upstream_url": "https://github.com/cporter202/stock-market-signal-automation",
    "upstream_deleted": false,
    "description": "Build your own data-driven market edge with swing-trade signal webhooks, dashboards, alerts, AI agents, and automation examples.",
-   "stars": 439,
+   "stars": 440,
    "language": null,
    "topics": [
     "ai-agents",
@@ -13580,7 +13581,7 @@
     "power-pages",
     "power-platform"
    ],
-   "pushed_at": "2027-01-01T14:49:45Z",
+   "pushed_at": "2027-01-02T13:25:31Z",
    "archived": false,
    "license": "MIT",
    "homepage": "https://microsoft.github.io/power-platform-skills/",
@@ -13832,7 +13833,7 @@
    "upstream_url": "https://github.com/Panniantong/Agent-Reach",
    "upstream_deleted": false,
    "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-   "stars": 132039,
+   "stars": 132491,
    "language": "Python",
    "topics": [
     "agent-infrastructure",
@@ -13942,7 +13943,7 @@
    "upstream_url": "https://github.com/cheaper-inference/OmniRoute",
    "upstream_deleted": false,
    "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
-   "stars": 98660,
+   "stars": 99074,
    "language": "TypeScript",
    "topics": [
     "a2a",
@@ -13966,7 +13967,7 @@
     "qwen",
     "token-saver"
    ],
-   "pushed_at": "2027-01-01T14:42:58Z",
+   "pushed_at": "2027-01-02T13:47:21Z",
    "archived": false,
    "license": "MIT",
    "homepage": "https://omniroute.online",
@@ -14050,7 +14051,7 @@
    "upstream_url": "https://github.com/stabgan/openrouter-mcp-multimodal",
    "upstream_deleted": false,
    "description": "Lean MCP server on Bun for OpenRouter — 19 sandboxed tools for chat, vision, audio, video, speech, embeddings, rerank and decisions. ~17 ms startup, zero runtime dependencies.",
-   "stars": 107,
+   "stars": 108,
    "language": "TypeScript",
    "topics": [
     "ai-agent",
@@ -14074,7 +14075,7 @@
     "video-generation",
     "vision"
    ],
-   "pushed_at": "2027-01-01T11:22:59Z",
+   "pushed_at": "2027-01-02T10:34:44Z",
    "archived": false,
    "license": "Apache-2.0",
    "homepage": "https://www.npmjs.com/package/@stabgan/openrouter-mcp-multimodal",
@@ -14154,7 +14155,7 @@
    "upstream_url": "https://github.com/szczyglis-dev/py-gpt",
    "upstream_deleted": false,
    "description": "Desktop AI Assistant powered by GPT, Gemini, Claude, Grok, Ollama, DeepSeek, Perplexity, and more - chat, agents, tools, MCP, plugins, RAG, vision, voice, image and video generation, speech synthesis and speech recognition, web search, memory, presets, canvas, assistants, themes, computer use. Windows, Linux, and Mac.",
-   "stars": 2085,
+   "stars": 2086,
    "language": "Python",
    "topics": [
     "agents",
@@ -14263,7 +14264,7 @@
    "upstream_url": "https://github.com/jordanrendric/claude-video-vision",
    "upstream_deleted": false,
    "description": "Give Claude the ability to watch and understand videos — Claude Code plugin with frame extraction and multimodal audio analysis",
-   "stars": 1746,
+   "stars": 1752,
    "language": "TypeScript",
    "topics": [
     "claude-code",
@@ -14365,7 +14366,7 @@
    "upstream_url": "https://github.com/oso95/scroll-world",
    "upstream_deleted": false,
    "description": "A skill that turn any brand into a scrollable 3D world landing page",
-   "stars": 12106,
+   "stars": 12133,
    "language": "JavaScript",
    "topics": [],
    "pushed_at": "2026-07-29T04:44:56Z",
@@ -14529,7 +14530,7 @@
    "upstream_url": "https://github.com/zhaoxuya520/reverse-skill",
    "upstream_deleted": false,
    "description": "Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Self-evolving knowledge base  Supports Claude Code, Kiro, Cursor, Cline, and other AI coding clients 逆向/渗透/安全技能路由包 - AI 自动路由 + 按需自举工具链 + 自动进化经验库 | 支持 Claude Code / Kiro / Cursor / Cline 等代码 AI 客户端",
-   "stars": 47108,
+   "stars": 47137,
    "language": "PowerShell",
    "topics": [],
    "pushed_at": "2026-12-31T20:43:08Z",
@@ -14617,7 +14618,7 @@
    "upstream_url": "https://github.com/decolua/9router",
    "upstream_deleted": false,
    "description": "Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits.",
-   "stars": 33848,
+   "stars": 33877,
    "language": "JavaScript",
    "topics": [
     "ai-agents",
@@ -14641,7 +14642,7 @@
     "qwen",
     "token-saver"
    ],
-   "pushed_at": "2026-12-31T08:46:11Z",
+   "pushed_at": "2027-01-02T02:03:21Z",
    "archived": false,
    "license": "MIT",
    "homepage": "https://9router.com",
@@ -14727,7 +14728,7 @@
    "upstream_url": "https://github.com/opendataloader-project/opendataloader-pdf",
    "upstream_deleted": false,
    "description": "PDF Parser for AI-ready data. Open-source.",
-   "stars": 30823,
+   "stars": 30825,
    "language": "Java",
    "topics": [
     "ai",
@@ -14835,7 +14836,7 @@
    "upstream_url": "https://github.com/obsidianmd/obsidian-skills",
    "upstream_deleted": false,
    "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
-   "stars": 60404,
+   "stars": 60456,
    "language": "Shell",
    "topics": [
     "agents",
@@ -15024,7 +15025,7 @@
    "upstream_url": "https://github.com/Fergana-Labs/stash",
    "upstream_deleted": false,
    "description": "Open-source infrastructure for agents that learn from experience. Capture production traces and turn lessons into reusable knowledge and skills.",
-   "stars": 351,
+   "stars": 352,
    "language": "Python",
    "topics": [
     "agent-collaboration",
@@ -15132,7 +15133,7 @@
    "upstream_url": "https://github.com/shinpr/claude-code-workflows",
    "upstream_deleted": false,
    "description": "Development workflows for Claude Code that keep broad exploration focused on the outcome you approved.",
-   "stars": 729,
+   "stars": 730,
    "language": "JavaScript",
    "topics": [
     "agent-skills",
@@ -15234,7 +15235,7 @@
    "upstream_url": "https://github.com/DietrichGebert/ponytail",
    "upstream_deleted": false,
    "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-   "stars": 223575,
+   "stars": 224257,
    "language": "JavaScript",
    "topics": [
     "agent-skills",
@@ -15323,7 +15324,7 @@
    "upstream_url": "https://github.com/ruvnet/ruflo",
    "upstream_deleted": false,
    "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
-   "stars": 85915,
+   "stars": 85999,
    "language": "TypeScript",
    "topics": [
     "agent-memory",
@@ -15347,7 +15348,7 @@
     "typescript",
     "vector-search"
    ],
-   "pushed_at": "2027-01-01T14:55:21Z",
+   "pushed_at": "2027-01-02T12:49:03Z",
    "archived": false,
    "license": "MIT",
    "homepage": "https://cognitum.one/ruPro",
@@ -15521,7 +15522,7 @@
    "upstream_url": "https://github.com/ArcReel/ArcReel",
    "upstream_deleted": false,
    "description": "Agent 驱动的开源 AI 视频创作工作台：将小说、剧本、商品素材或一句灵感转化为角色一致、过程可控、可继续编辑的视频与剪映草稿 | Agent-driven, open-source AI video creation workspace",
-   "stars": 7908,
+   "stars": 7924,
    "language": "Python",
    "topics": [
     "agentic-workflow",
@@ -15545,7 +15546,7 @@
     "text-to-video",
     "video-generation"
    ],
-   "pushed_at": "2027-01-01T15:03:27Z",
+   "pushed_at": "2027-01-02T13:50:53Z",
    "archived": false,
    "license": "AGPL-3.0",
    "homepage": "https://arc-reel.com",
@@ -15622,7 +15623,7 @@
    "upstream_url": "https://github.com/headroomlabs-ai/headroom",
    "upstream_deleted": false,
    "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
-   "stars": 82897,
+   "stars": 82966,
    "language": "Python",
    "topics": [
     "agent",
@@ -15646,7 +15647,7 @@
     "tokens",
     "typescript"
    ],
-   "pushed_at": "2027-01-01T14:57:38Z",
+   "pushed_at": "2027-01-02T05:25:19Z",
    "archived": false,
    "license": "Apache-2.0",
    "homepage": "https://docs.headroomlabs.ai/docs",
@@ -15732,7 +15733,7 @@
    "upstream_url": "https://github.com/OpenMontageInc/OpenMontage",
    "upstream_deleted": false,
    "description": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.",
-   "stars": 92431,
+   "stars": 92655,
    "language": "Python",
    "topics": [
     "agent",
@@ -16006,7 +16007,7 @@
    "upstream_url": "https://github.com/obra/superpowers",
    "upstream_deleted": false,
    "description": "An agentic skills framework & software development methodology that works.",
-   "stars": 346813,
+   "stars": 347231,
    "language": "Shell",
    "topics": [
     "ai",
@@ -16097,7 +16098,7 @@
    "upstream_url": "https://github.com/Kilo-Org/kilocode",
    "upstream_deleted": false,
    "description": "Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open source coding agent.",
-   "stars": 28458,
+   "stars": 28457,
    "language": "TypeScript",
    "topics": [
     "ai",
@@ -16113,7 +16114,7 @@
     "vscode",
     "vscode-extension"
    ],
-   "pushed_at": "2027-01-01T11:34:18Z",
+   "pushed_at": "2027-01-02T08:34:39Z",
    "archived": false,
    "license": "MIT",
    "homepage": "https://kilo.ai/",
@@ -16265,7 +16266,7 @@
    "upstream_url": "https://github.com/agent-infra/sandbox",
    "upstream_deleted": false,
    "description": "All-in-One Sandbox for AI Agents that combines Browser, Shell, File, MCP and VSCode Server in a single Docker container.",
-   "stars": 6529,
+   "stars": 6530,
    "language": "Python",
    "topics": [
     "agent",
@@ -16431,7 +16432,7 @@
    "upstream_url": "https://github.com/heygen-com/hyperframes",
    "upstream_deleted": false,
    "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
-   "stars": 117986,
+   "stars": 118627,
    "language": "TypeScript",
    "topics": [
     "agent-skills",
@@ -16455,7 +16456,7 @@
     "video-editor",
     "video-generation"
    ],
-   "pushed_at": "2027-01-01T14:58:13Z",
+   "pushed_at": "2027-01-02T13:18:57Z",
    "archived": false,
    "license": "Apache-2.0",
    "homepage": "https://hyperframes.studio",
@@ -16543,7 +16544,7 @@
    "stars": 829,
    "language": null,
    "topics": [],
-   "pushed_at": "2026-12-31T04:18:34Z",
+   "pushed_at": "2027-01-01T21:50:17Z",
    "archived": false,
    "license": null,
    "homepage": null,
@@ -16615,7 +16616,7 @@
    "upstream_url": "https://github.com/ai-job-search-dev/ai-job-search",
    "upstream_deleted": false,
    "description": "The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.",
-   "stars": 77550,
+   "stars": 77627,
    "language": "Python",
    "topics": [
     "ai",
@@ -16631,7 +16632,7 @@
     "latex",
     "resume"
    ],
-   "pushed_at": "2027-01-01T14:46:52Z",
+   "pushed_at": "2027-01-02T06:44:59Z",
    "archived": false,
    "license": "MIT",
    "homepage": null,
@@ -16716,7 +16717,7 @@
    "upstream_url": "https://github.com/arcahyadi/odysseus",
    "upstream_deleted": false,
    "description": "Self-hosted AI workspace. ",
-   "stars": 158,
+   "stars": 159,
    "language": "Python",
    "topics": [],
    "pushed_at": "2026-06-23T01:15:19Z",
@@ -16804,7 +16805,7 @@
    "upstream_url": "https://github.com/ageitgey/face_recognition",
    "upstream_deleted": false,
    "description": "The world's simplest facial recognition api for Python and the command line",
-   "stars": 56942,
+   "stars": 56944,
    "language": "Python",
    "topics": [
     "face-detection",
@@ -16895,7 +16896,7 @@
    "upstream_url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
    "upstream_deleted": false,
    "description": "Open-source AI penetration testing tool — a swarm of autonomous AI hackers that exploit your app's vulnerabilities and prove each one with a working PoC. Free, runs locally (Claude, Gemini, OpenAI-compatible, or Ollama). Web apps + REST/GraphQL APIs.",
-   "stars": 3910,
+   "stars": 3920,
    "language": "Go",
    "topics": [
     "ai-agents",
@@ -16919,7 +16920,7 @@
     "security-automation",
     "vulnerability-scanner"
    ],
-   "pushed_at": "2027-01-01T04:14:22Z",
+   "pushed_at": "2027-01-02T06:26:40Z",
    "archived": false,
    "license": "AGPL-3.0",
    "homepage": "https://armur.ai/open-source",
@@ -17009,7 +17010,7 @@
    "upstream_url": "https://github.com/microsoft/AI-Engineering-Coach",
    "upstream_deleted": false,
    "description": "better agentic engineering",
-   "stars": 4486,
+   "stars": 4487,
    "language": "TypeScript",
    "topics": [],
    "pushed_at": "2026-12-23T01:14:48Z",
@@ -17090,7 +17091,7 @@
    "upstream_url": "https://github.com/FareedKhan-dev/train-llm-from-scratch",
    "upstream_deleted": false,
    "description": "A straightforward method for training your LLM, from downloading data to generating text.",
-   "stars": 13968,
+   "stars": 13977,
    "language": "Python",
    "topics": [
     "gemini",
@@ -17185,7 +17186,7 @@
    "upstream_url": "https://github.com/ariadng/metatrader-mcp-server",
    "upstream_deleted": false,
    "description": "Model Context Protocol (MCP) to enable AI LLMs to trade using MetaTrader platform",
-   "stars": 903,
+   "stars": 904,
    "language": "Python",
    "topics": [
     "ai",
@@ -17380,7 +17381,7 @@
    "upstream_url": "https://github.com/usememos/memos",
    "upstream_deleted": false,
    "description": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.",
-   "stars": 65410,
+   "stars": 65429,
    "language": "Go",
    "topics": [
     "docker",
@@ -17398,7 +17399,7 @@
     "sqlite",
     "timeline"
    ],
-   "pushed_at": "2027-01-01T14:26:36Z",
+   "pushed_at": "2027-01-02T01:00:44Z",
    "archived": false,
    "license": "MIT",
    "homepage": "https://usememos.com",
@@ -17473,7 +17474,7 @@
    "upstream_url": "https://github.com/blakeblackshear/frigate",
    "upstream_deleted": false,
    "description": "Network video recorder (NVR) with realtime local object detection for IP cameras",
-   "stars": 39158,
+   "stars": 39177,
    "language": "Python",
    "topics": [
     "ai",
@@ -17489,7 +17490,7 @@
     "rtsp",
     "tensorflow"
    ],
-   "pushed_at": "2027-01-01T14:40:15Z",
+   "pushed_at": "2027-01-02T01:40:18Z",
    "archived": false,
    "license": "MIT",
    "homepage": "https://frigate.video",
@@ -17671,7 +17672,7 @@
    "upstream_url": "https://github.com/bradAGI/awesome-cli-coding-agents",
    "upstream_deleted": false,
    "description": "Curated directory of terminal-native AI coding agents and the harnesses that orchestrate them. Covers open-source tools (Pi, OpenCode, Aider, Goose), platform agents (Claude Code, Codex, Gemini CLI), parallel runners, autonomous loops, and agent infrastructure. ",
-   "stars": 1569,
+   "stars": 1571,
    "language": "Python",
    "topics": [],
    "pushed_at": "2026-12-28T18:22:39Z",
@@ -17748,10 +17749,10 @@
    "upstream_url": "https://github.com/ultraworkers/claw-code",
    "upstream_deleted": false,
    "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
-   "stars": 194017,
+   "stars": 194007,
    "language": "Rust",
    "topics": [],
-   "pushed_at": "2027-01-01T15:03:45Z",
+   "pushed_at": "2027-01-02T13:04:07Z",
    "archived": false,
    "license": "MIT",
    "homepage": null,
@@ -17826,7 +17827,7 @@
    "upstream_url": "https://github.com/luongnv89/claude-howto",
    "upstream_deleted": false,
    "description": "A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.",
-   "stars": 48207,
+   "stars": 48220,
    "language": "Python",
    "topics": [
     "claude-code",
@@ -17909,7 +17910,7 @@
    "upstream_url": "https://github.com/debpalash/VoiceStudio",
    "upstream_deleted": false,
    "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-   "stars": 139179,
+   "stars": 139616,
    "language": "Python",
    "topics": [
     "ai",
@@ -17932,7 +17933,7 @@
     "voicestudio",
     "workflow"
    ],
-   "pushed_at": "2027-01-01T14:52:19Z",
+   "pushed_at": "2027-01-02T06:47:31Z",
    "archived": false,
    "license": "AGPL-3.0",
    "homepage": "https://voicestudio.sh",
@@ -18016,7 +18017,7 @@
    "upstream_url": "https://github.com/rohitg00/agentmemory",
    "upstream_deleted": false,
    "description": "#1 Persistent memory for AI coding agents based on real-world benchmarks",
-   "stars": 31231,
+   "stars": 31246,
    "language": "TypeScript",
    "topics": [
     "agentmemory",
@@ -18039,7 +18040,7 @@
     "pi",
     "rex-plugin"
    ],
-   "pushed_at": "2027-01-01T12:11:23Z",
+   "pushed_at": "2027-01-02T13:37:13Z",
    "archived": false,
    "license": "Apache-2.0",
    "homepage": "https://www.agent-memory.dev",
@@ -18122,7 +18123,7 @@
    "upstream_url": "https://github.com/frappe/erpnext",
    "upstream_deleted": false,
    "description": "Free and Open Source Enterprise Resource Planning (ERP)",
-   "stars": 42706,
+   "stars": 42726,
    "language": "Python",
    "topics": [
     "accounting",
@@ -18142,7 +18143,7 @@
     "retail",
     "support"
    ],
-   "pushed_at": "2027-01-01T08:55:25Z",
+   "pushed_at": "2027-01-02T13:30:40Z",
    "archived": false,
    "license": "GPL-3.0",
    "homepage": "https://frappe.io/erpnext",
@@ -18219,7 +18220,7 @@
    "upstream_url": "https://github.com/rmyndharis/OpenWA",
    "upstream_deleted": false,
    "description": "Free, Open Source, Self-Hosted WhatsApp API Gateway",
-   "stars": 18234,
+   "stars": 18255,
    "language": "TypeScript",
    "topics": [
     "api",
@@ -18235,7 +18236,7 @@
     "whatsapp-web",
     "whatsapp-web-api"
    ],
-   "pushed_at": "2027-01-01T09:26:54Z",
+   "pushed_at": "2027-01-02T06:44:03Z",
    "archived": false,
    "license": "MIT",
    "homepage": "https://www.open-wa.org",
@@ -18314,7 +18315,7 @@
    "upstream_url": "https://github.com/career-ops-hq/career-ops",
    "upstream_deleted": false,
    "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
-   "stars": 92158,
+   "stars": 92403,
    "language": "JavaScript",
    "topics": [
     "agent-skills",
@@ -18338,7 +18339,7 @@
     "open-source",
     "resume"
    ],
-   "pushed_at": "2027-01-01T14:11:45Z",
+   "pushed_at": "2027-01-02T13:50:37Z",
    "archived": false,
    "license": "MIT",
    "homepage": "https://career-ops.org",
@@ -18424,7 +18425,7 @@
    "upstream_url": "https://github.com/addyosmani/agent-skills",
    "upstream_deleted": false,
    "description": "Production-grade engineering skills for AI coding agents.",
-   "stars": 127791,
+   "stars": 128020,
    "language": "JavaScript",
    "topics": [
     "agent-skills",
@@ -18434,7 +18435,7 @@
     "cursor",
     "skills"
    ],
-   "pushed_at": "2026-12-30T03:30:23Z",
+   "pushed_at": "2027-01-02T11:51:43Z",
    "archived": false,
    "license": "MIT",
    "homepage": "https://skills.addy.ie",
@@ -18518,7 +18519,7 @@
    "upstream_url": "https://github.com/mohitagw15856/pm-claude-skills",
    "upstream_deleted": false,
    "description": "1,868 professional Agent Skills for Claude, Claude Duet, ChatGPT, Gemini, Cursor & Codex: PRDs, postmortems, leases, medical bills, payroll checks, morning briefs. 21 skills built for always-on agents like Claude Duet. Plain markdown, MIT, in Anthropic's plugin directory. Free in-browser or npx pm-claude-skills add.",
-   "stars": 1773,
+   "stars": 1779,
    "language": "HTML",
    "topics": [
     "agent-skills",
@@ -18542,7 +18543,7 @@
     "prompt-engineering",
     "skills"
    ],
-   "pushed_at": "2027-01-01T14:29:15Z",
+   "pushed_at": "2027-01-02T12:13:08Z",
    "archived": false,
    "license": "MIT",
    "homepage": "https://mohitagw15856.github.io/pm-claude-skills/",
@@ -18626,7 +18627,7 @@
    "upstream_url": "https://github.com/BigBodyCobain/Shadowbroker",
    "upstream_deleted": false,
    "description": "Open-source intelligence for the global theater. Track everything from the corporate/private jets of the wealthy, and spy satellites, to seismic events in one unified interface. Hook an AI agent up to have it parse through data and find previously unseen correlations. The knowledge is available to all but rarely aggregated in the open, until now.",
-   "stars": 12043,
+   "stars": 12048,
    "language": "Python",
    "topics": [
     "ads-b",
@@ -18650,7 +18651,7 @@
     "surveillance",
     "tracking"
    ],
-   "pushed_at": "2026-12-31T07:25:11Z",
+   "pushed_at": "2027-01-02T06:01:20Z",
    "archived": false,
    "license": "AGPL-3.0",
    "homepage": "8Uk9f5WfJndkC9VkFRLDwEpHgD2KD8BcFbqh5zuBpump",
@@ -18831,7 +18832,7 @@
    "upstream_url": "https://github.com/open-webui/open-webui",
    "upstream_deleted": false,
    "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-   "stars": 162649,
+   "stars": 162734,
    "language": "Svelte",
    "topics": [
     "ai",
@@ -18850,7 +18851,7 @@
     "ui",
     "webui"
    ],
-   "pushed_at": "2027-01-01T02:53:16Z",
+   "pushed_at": "2027-01-02T05:18:59Z",
    "archived": false,
    "license": "NOASSERTION",
    "homepage": "https://openwebui.com",
@@ -18937,7 +18938,7 @@
    "upstream_url": "https://github.com/cporter202/agentic-ai-starters",
    "upstream_deleted": false,
    "description": "A practical collection of plug-and-play starter blueprints for building autonomous AI apps with real APIs. Discover ready-to-build agent workflows, API stacks, architecture patterns, prompts, and monetization ideas for research agents, lead gen systems, SEO automations, MCP toolchains, and more.",
-   "stars": 384,
+   "stars": 387,
    "language": null,
    "topics": [
     "agentic-ai",
@@ -19034,7 +19035,7 @@
    "upstream_url": "https://github.com/bytedance/deer-flow",
    "upstream_deleted": false,
    "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-   "stars": 88525,
+   "stars": 88736,
    "language": "Python",
    "topics": [
     "agent",
@@ -19056,7 +19057,7 @@
     "superagent",
     "typescript"
    ],
-   "pushed_at": "2027-01-01T14:21:25Z",
+   "pushed_at": "2027-01-02T10:29:11Z",
    "archived": false,
    "license": "MIT",
    "homepage": "https://deerflow.tech",
@@ -19143,7 +19144,7 @@
    "upstream_url": "https://github.com/KnowifyLab/Understand-Anything",
    "upstream_deleted": false,
    "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
-   "stars": 98621,
+   "stars": 98756,
    "language": "TypeScript",
    "topics": [
     "antigravity-skills",
@@ -19248,7 +19249,7 @@
    "upstream_url": "https://github.com/docusealco/docuseal",
    "upstream_deleted": false,
    "description": "Open source DocuSign alternative. Create, fill, and sign digital documents ✍️",
-   "stars": 19449,
+   "stars": 19452,
    "language": "Ruby",
    "topics": [
     "document-signing",
@@ -19343,7 +19344,7 @@
    "upstream_url": "https://github.com/NousResearch/hermes-agent",
    "upstream_deleted": false,
    "description": "The agent that grows with you",
-   "stars": 278697,
+   "stars": 278963,
    "language": "Python",
    "topics": [
     "ai",
@@ -19360,7 +19361,7 @@
     "nous-research",
     "openai"
    ],
-   "pushed_at": "2027-01-01T14:57:43Z",
+   "pushed_at": "2027-01-02T13:44:49Z",
    "archived": false,
    "license": "NOASSERTION",
    "homepage": "https://hermesagent.com",
@@ -19444,14 +19445,14 @@
    "upstream_url": "https://github.com/shiaho777/web-to-app",
    "upstream_deleted": false,
    "description": "The most full featured web-to-app toolkit on Android, a complete APK workshop that runs entirely on your phone",
-   "stars": 7781,
+   "stars": 7794,
    "language": "Kotlin",
    "topics": [
     "android",
     "app",
     "web"
    ],
-   "pushed_at": "2027-01-01T12:32:33Z",
+   "pushed_at": "2027-01-02T13:48:20Z",
    "archived": false,
    "license": "Unlicense",
    "homepage": "https://shiaho777.github.io/web-to-app/",
@@ -19528,7 +19529,7 @@
    "upstream_url": "https://github.com/HKUDS/Vibe-Trading",
    "upstream_deleted": false,
    "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-   "stars": 45119,
+   "stars": 45219,
    "language": "Python",
    "topics": [
     "ai-agent",
@@ -19542,7 +19543,7 @@
     "quantitative-finance",
     "trading"
    ],
-   "pushed_at": "2027-01-01T11:32:44Z",
+   "pushed_at": "2027-01-02T04:35:43Z",
    "archived": false,
    "license": "MIT",
    "homepage": "https://vibetrading.wiki/",
@@ -19627,7 +19628,7 @@
    "upstream_url": "https://github.com/freecodexyz/free-code",
    "upstream_deleted": false,
    "description": "The free build of Claude Code. All telemetry removed, security-prompt guardrails stripped, all experimental features enabled.",
-   "stars": 8869,
+   "stars": 8870,
    "language": "TypeScript",
    "topics": [],
    "pushed_at": "2026-07-29T20:31:34Z",
@@ -19904,7 +19905,7 @@
    "upstream_url": "https://github.com/zai-org/GLM-OCR",
    "upstream_deleted": false,
    "description": "GLM-OCR: Accurate ×  Fast × Comprehensive",
-   "stars": 7649,
+   "stars": 7651,
    "language": "Python",
    "topics": [
     "glm",
@@ -19990,7 +19991,7 @@
    "upstream_url": "https://github.com/huggingface/agents-course",
    "upstream_deleted": false,
    "description": "This repository contains the Hugging Face Agents Course. ",
-   "stars": 37558,
+   "stars": 37616,
    "language": "MDX",
    "topics": [
     "agentic-ai",
@@ -20088,7 +20089,7 @@
    "upstream_url": "https://github.com/andrewyng/context-hub",
    "upstream_deleted": false,
    "description": "",
-   "stars": 14008,
+   "stars": 14007,
    "language": "JavaScript",
    "topics": [],
    "pushed_at": "2026-05-31T18:41:45Z",
@@ -20241,10 +20242,10 @@
    "upstream_url": "https://github.com/msitarzewski/agency-agents",
    "upstream_deleted": false,
    "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
-   "stars": 179410,
+   "stars": 179637,
    "language": "Shell",
    "topics": [],
-   "pushed_at": "2027-01-01T07:40:35Z",
+   "pushed_at": "2027-01-01T22:06:52Z",
    "archived": false,
    "license": "MIT",
    "homepage": null,
@@ -20326,7 +20327,7 @@
    "upstream_url": "https://github.com/karpathy/autoresearch",
    "upstream_deleted": false,
    "description": "AI agents running research on single-GPU nanochat training automatically",
-   "stars": 103757,
+   "stars": 103884,
    "language": "Python",
    "topics": [],
    "pushed_at": "2026-03-26T00:07:37Z",
@@ -20404,7 +20405,7 @@
    "upstream_url": "https://github.com/AlexsJones/llmfit",
    "upstream_deleted": false,
    "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
-   "stars": 42315,
+   "stars": 42677,
    "language": "Rust",
    "topics": [
     "gguf",
@@ -20502,7 +20503,7 @@
    "upstream_url": "https://github.com/shareAI-lab/learn-claude-code",
    "upstream_deleted": false,
    "description": "Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1",
-   "stars": 82234,
+   "stars": 82258,
    "language": "Python",
    "topics": [
     "agent",
@@ -20780,7 +20781,7 @@
    "upstream_url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
    "upstream_deleted": false,
    "description": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models",
-   "stars": 145334,
+   "stars": 145333,
    "language": null,
    "topics": [
     "ai",
@@ -20878,7 +20879,7 @@
    "upstream_url": "https://github.com/langgenius/dify",
    "upstream_deleted": false,
    "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-   "stars": 164071,
+   "stars": 164117,
    "language": "Python",
    "topics": [
     "agent",
@@ -20977,7 +20978,7 @@
    "upstream_url": "https://github.com/anthropics/claude-quickstarts",
    "upstream_deleted": false,
    "description": "A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API",
-   "stars": 22912,
+   "stars": 22917,
    "language": "Python",
    "topics": [],
    "pushed_at": "2026-12-21T16:52:11Z",
@@ -21067,7 +21068,7 @@
    "upstream_url": "https://github.com/Agent-Field/agentfield",
    "upstream_deleted": false,
    "description": "Build, run and scale AI agents like API and microservices",
-   "stars": 2740,
+   "stars": 2742,
    "language": "Go",
    "topics": [
     "agent",
@@ -21450,7 +21451,7 @@
    "upstream_url": "https://github.com/AndyMik90/Aperant",
    "upstream_deleted": false,
    "description": "Autonomous multi-session AI coding",
-   "stars": 14628,
+   "stars": 14627,
    "language": "TypeScript",
    "topics": [],
    "pushed_at": "2026-06-14T08:27:00Z",
@@ -21728,7 +21729,7 @@
    "upstream_url": "https://github.com/koala73/worldmonitor",
    "upstream_deleted": false,
    "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-   "stars": 96724,
+   "stars": 96810,
    "language": "TypeScript",
    "topics": [
     "agent",
@@ -21745,7 +21746,7 @@
     "palantir",
     "situation"
    ],
-   "pushed_at": "2027-01-01T14:35:59Z",
+   "pushed_at": "2027-01-02T13:50:59Z",
    "archived": false,
    "license": "AGPL-3.0",
    "homepage": "https://www.worldmonitor.app",
@@ -21830,7 +21831,7 @@
    "upstream_url": "https://github.com/gsd-build/get-shit-done",
    "upstream_deleted": false,
    "description": "A light-weight and powerful meta-prompting, context engineering and spec-driven development system for Claude Code by TÂCHES.",
-   "stars": 63979,
+   "stars": 63974,
    "language": "JavaScript",
    "topics": [
     "claude-code",
@@ -21903,7 +21904,7 @@
    "upstream_url": "https://github.com/sismics/docs",
    "upstream_deleted": false,
    "description": "Lightweight document management system packed with all the features you can expect from big expensive solutions",
-   "stars": 2576,
+   "stars": 2575,
    "language": "JavaScript",
    "topics": [
     "cloud",
@@ -22081,7 +22082,7 @@
    "upstream_url": "https://github.com/virattt/dexter",
    "upstream_deleted": false,
    "description": "An autonomous agent for deep financial research",
-   "stars": 28122,
+   "stars": 28121,
    "language": "TypeScript",
    "topics": [],
    "pushed_at": "2026-09-23T19:56:36Z",
@@ -22269,7 +22270,7 @@
    "upstream_url": "https://github.com/twentyhq/twenty",
    "upstream_deleted": false,
    "description": "The open alternative to Salesforce, designed for AI.",
-   "stars": 63024,
+   "stars": 63065,
    "language": "TypeScript",
    "topics": [
     "crm",
@@ -22290,7 +22291,7 @@
     "typescript",
     "web"
    ],
-   "pushed_at": "2027-01-01T14:46:51Z",
+   "pushed_at": "2027-01-02T13:51:47Z",
    "archived": false,
    "license": "NOASSERTION",
    "homepage": "https://twenty.com",
@@ -22453,7 +22454,7 @@
    "upstream_url": "https://github.com/rohitg00/pro-workflow",
    "upstream_deleted": false,
    "description": "Claude Code learns from your corrections: self-correcting memory that compounds over 50+ sessions. Context engineering, parallel worktrees, agent teams, and 17 battle-tested skills.",
-   "stars": 2998,
+   "stars": 2999,
    "language": "JavaScript",
    "topics": [
     "agent-orchestration",
@@ -22555,7 +22556,7 @@
    "upstream_url": "https://github.com/shanraisshan/claude-code-best-practice",
    "upstream_deleted": false,
    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-   "stars": 77481,
+   "stars": 77660,
    "language": "HTML",
    "topics": [
     "agentic-ai",
@@ -22579,7 +22580,7 @@
     "pakistani-developer",
     "vibe-coding"
    ],
-   "pushed_at": "2027-01-01T06:32:21Z",
+   "pushed_at": "2027-01-02T06:32:13Z",
    "archived": false,
    "license": "MIT",
    "homepage": "https://linkedin.com/in/shanraisshan",
@@ -22732,7 +22733,7 @@
    "upstream_url": "https://github.com/mem0ai/mem0",
    "upstream_deleted": false,
    "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
-   "stars": 71262,
+   "stars": 71294,
    "language": "Python",
    "topics": [
     "agentic-memory",
@@ -22835,7 +22836,7 @@
    "upstream_url": "https://github.com/FlowiseAI/Flowise",
    "upstream_deleted": false,
    "description": "Build AI Agents, Visually",
-   "stars": 55635,
+   "stars": 55636,
    "language": "TypeScript",
    "topics": [
     "agentic-ai",
@@ -22945,7 +22946,7 @@
    "upstream_url": "https://github.com/thedotmack/claude-mem",
    "upstream_deleted": false,
    "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
-   "stars": 124849,
+   "stars": 124950,
    "language": "TypeScript",
    "topics": [
     "ai",
@@ -22969,7 +22970,7 @@
     "sqlite",
     "supermemory"
    ],
-   "pushed_at": "2027-01-01T11:29:21Z",
+   "pushed_at": "2027-01-02T06:46:57Z",
    "archived": false,
    "license": "Apache-2.0",
    "homepage": "https://claude-mem.ai",
@@ -23047,7 +23048,7 @@
    "upstream_url": "https://github.com/OpenBMB/ChatDev",
    "upstream_deleted": false,
    "description": "ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collaboration",
-   "stars": 35024,
+   "stars": 35021,
    "language": "Python",
    "topics": [],
    "pushed_at": "2026-11-06T07:37:13Z",
@@ -23129,7 +23130,7 @@
    "upstream_url": "https://github.com/business-science/ai-data-science-team",
    "upstream_deleted": false,
    "description": "An AI-powered data science team of agents to help you perform common data science tasks 10X faster.",
-   "stars": 5545,
+   "stars": 5544,
    "language": "Python",
    "topics": [
     "agents",
@@ -23230,7 +23231,7 @@
    "upstream_url": "https://github.com/TEN-framework/ten-framework",
    "upstream_deleted": false,
    "description": " Open-source framework for conversational voice AI agents",
-   "stars": 11303,
+   "stars": 11305,
    "language": "Python",
    "topics": [
     "ai",
@@ -23410,8 +23411,8 @@
    "upstream": "sickn33/agentic-awesome-skills",
    "upstream_url": "https://github.com/sickn33/agentic-awesome-skills",
    "upstream_deleted": false,
-   "description": "4,077+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-   "stars": 56226,
+   "description": "4,098+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+   "stars": 56300,
    "language": "Python",
    "topics": [
     "agent-skills",
@@ -23435,7 +23436,7 @@
     "mcp",
     "skill-library"
    ],
-   "pushed_at": "2027-01-01T13:15:55Z",
+   "pushed_at": "2027-01-02T09:43:18Z",
    "archived": false,
    "license": "MIT",
    "homepage": "https://aaskills.tech/",
@@ -23521,13 +23522,13 @@
    "upstream_url": "https://github.com/Free-TV/IPTV",
    "upstream_deleted": false,
    "description": "M3U Playlist for free TV channels",
-   "stars": 23022,
+   "stars": 23087,
    "language": "Python",
    "topics": [
     "help-wanted",
     "looking-for-contributors"
    ],
-   "pushed_at": "2027-01-01T12:19:08Z",
+   "pushed_at": "2027-01-02T12:18:43Z",
    "archived": false,
    "license": null,
    "homepage": null,
@@ -23593,7 +23594,7 @@
    "upstream_url": "https://github.com/VectifyAI/PageIndex",
    "upstream_deleted": false,
    "description": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
-   "stars": 41446,
+   "stars": 41452,
    "language": "Python",
    "topics": [
     "agentic-ai",
@@ -23609,7 +23610,7 @@
     "retrieval-augmented-generation",
     "vector-database"
    ],
-   "pushed_at": "2026-12-31T14:41:51Z",
+   "pushed_at": "2027-01-02T00:41:04Z",
    "archived": false,
    "license": "MIT",
    "homepage": "https://pageindex.ai",
@@ -23794,7 +23795,7 @@
     "react",
     "rust"
    ],
-   "pushed_at": "2027-01-01T09:07:48Z",
+   "pushed_at": "2027-01-02T09:03:03Z",
    "archived": false,
    "license": "MIT",
    "homepage": null,
@@ -24134,7 +24135,7 @@
    "upstream_url": "https://github.com/czlonkowski/n8n-skills",
    "upstream_deleted": false,
    "description": "n8n skillset for Claude Code to build flawless n8n workflows",
-   "stars": 6899,
+   "stars": 6902,
    "language": "Shell",
    "topics": [
     "ai-agents",
@@ -24225,7 +24226,7 @@
    "upstream_url": "https://github.com/Fission-AI/OpenSpec",
    "upstream_deleted": false,
    "description": "Spec-driven development (SDD) for AI coding assistants.",
-   "stars": 78168,
+   "stars": 78197,
    "language": "TypeScript",
    "topics": [
     "ai",
@@ -24239,7 +24240,7 @@
     "spec-driven-development",
     "specification"
    ],
-   "pushed_at": "2027-01-01T05:30:28Z",
+   "pushed_at": "2027-01-02T04:44:18Z",
    "archived": false,
    "license": "MIT",
    "homepage": "https://openspec.dev/",
@@ -24485,7 +24486,7 @@
    "upstream_url": "https://github.com/rupeshs/fastsdcpu",
    "upstream_deleted": false,
    "description": "Fast stable diffusion on CPU and AI PC",
-   "stars": 2256,
+   "stars": 2258,
    "language": "Python",
    "topics": [
     "aipc",
@@ -24594,7 +24595,7 @@
    "upstream_url": "https://github.com/sauravpanda/BrowserAI",
    "upstream_deleted": false,
    "description": "Run local LLMs like llama, deepseek-distill, kokoro and more inside your browser",
-   "stars": 1455,
+   "stars": 1456,
    "language": "TypeScript",
    "topics": [
     "agents",
@@ -24696,7 +24697,7 @@
    "upstream_url": "https://github.com/affaan-m/ECC",
    "upstream_deleted": false,
    "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-   "stars": 332948,
+   "stars": 333450,
    "language": "JavaScript",
    "topics": [
     "ai-agents",
@@ -24708,7 +24709,7 @@
     "mcp",
     "productivity"
    ],
-   "pushed_at": "2027-01-01T14:37:42Z",
+   "pushed_at": "2027-01-02T13:47:05Z",
    "archived": false,
    "license": "MIT",
    "homepage": "https://ecc.tools",
@@ -24876,7 +24877,7 @@
    "upstream_url": "https://github.com/cporter202/social-media-scraping-apis",
    "upstream_deleted": false,
    "description": "A curated collection of social media scraping APIs and tools for Instagram, LinkedIn, Twitter/X, TikTok, YouTube, Facebook, and more. Extract posts, profiles, videos, comments, and engagement metrics.",
-   "stars": 3078,
+   "stars": 3081,
    "language": "JavaScript",
    "topics": [
     "facebook-api",
@@ -24955,7 +24956,7 @@
    "upstream_url": "https://github.com/kishanrajput23/Jarvis-Desktop-Voice-Assistant",
    "upstream_deleted": false,
    "description": "A python based desktop voice assistant capable of executing system-level commands, integrating speech recognition and text-to-speech, and handling asynchronous user interactions.",
-   "stars": 1157,
+   "stars": 1158,
    "language": "Python",
    "topics": [
     "bot",
@@ -25306,7 +25307,7 @@
    "upstream_url": "https://github.com/bestruirui/octopus",
    "upstream_deleted": false,
    "description": "One Hub All LLMs For You | 为个人打造的 LLM API 聚合网关",
-   "stars": 2761,
+   "stars": 2759,
    "language": "TypeScript",
    "topics": [
     "ai",
@@ -25511,7 +25512,7 @@
     "sovereign-ai",
     "windows"
    ],
-   "pushed_at": "2027-01-01T14:27:33Z",
+   "pushed_at": "2027-01-02T13:37:56Z",
    "archived": false,
    "license": "MIT",
    "homepage": "https://stenoai.co/",
@@ -25773,7 +25774,7 @@
    "upstream_url": "https://github.com/AKS-Labs/CloudGallery",
    "upstream_deleted": false,
    "description": "CloudGallery is an Android app that lets you instantly back up all your images to Telegram using Bot API — simple, Secure, and infinite.",
-   "stars": 482,
+   "stars": 481,
    "language": "Kotlin",
    "topics": [
     "android",
@@ -26392,7 +26393,7 @@
    "upstream_url": "https://github.com/ShayneP/local-voice-ai",
    "upstream_deleted": false,
    "description": "Local voice AI powered by llama-cpp, Kokoro, Nemotron STT, and LiveKit.",
-   "stars": 746,
+   "stars": 748,
    "language": "Python",
    "topics": [],
    "pushed_at": "2026-08-31T21:18:10Z",
@@ -26634,7 +26635,7 @@
    "upstream_url": "https://github.com/ruvnet/RuView",
    "upstream_deleted": false,
    "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
-   "stars": 111033,
+   "stars": 111110,
    "language": "Rust",
    "topics": [
     "claude",
@@ -26657,7 +26658,7 @@
     "wifi",
     "wifi-security"
    ],
-   "pushed_at": "2027-01-01T12:12:48Z",
+   "pushed_at": "2027-01-02T12:11:41Z",
    "archived": false,
    "license": "MIT",
    "homepage": "https://cognitum.one",
@@ -26748,7 +26749,7 @@
     "beads",
     "bv"
    ],
-   "pushed_at": "2027-01-01T01:16:41Z",
+   "pushed_at": "2027-01-01T19:20:50Z",
    "archived": false,
    "license": "NOASSERTION",
    "homepage": "https://agent-flywheel.com/",
@@ -26833,7 +26834,7 @@
    "upstream_url": "https://github.com/github/awesome-copilot",
    "upstream_deleted": false,
    "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
-   "stars": 42610,
+   "stars": 42632,
    "language": "JavaScript",
    "topics": [
     "agent-skills",
@@ -26929,7 +26930,7 @@
    "upstream_url": "https://github.com/anthropics/skills",
    "upstream_deleted": false,
    "description": "Public repository for Agent Skills",
-   "stars": 214198,
+   "stars": 214449,
    "language": "Python",
    "topics": [
     "agent-skills"
@@ -27016,7 +27017,7 @@
    "upstream_url": "https://github.com/neuml/paperai",
    "upstream_deleted": false,
    "description": "📄 🤖 AI for medical and scientific papers",
-   "stars": 1796,
+   "stars": 1795,
    "language": "Python",
    "topics": [
     "ai",
@@ -27116,7 +27117,7 @@
    "upstream_url": "https://github.com/google/mcp",
    "upstream_deleted": false,
    "description": "Google 💚 MCP",
-   "stars": 4811,
+   "stars": 4812,
    "language": null,
    "topics": [],
    "pushed_at": "2026-12-19T03:26:31Z",
@@ -27197,7 +27198,7 @@
    "upstream_url": "https://github.com/m0n0x41d/haft",
    "upstream_deleted": false,
    "description": "Engineering decisions engine that know when they're stale. Frame, compare, decide — with evidence decay and parity enforcement. For Claude Code, Cursor, Gemini CLI, Codex and more.",
-   "stars": 1409,
+   "stars": 1410,
    "language": "Go",
    "topics": [
     "ai-agents",
@@ -27388,7 +27389,7 @@
    "upstream_url": "https://github.com/github/github-mcp-server",
    "upstream_deleted": false,
    "description": "GitHub's official MCP Server",
-   "stars": 35682,
+   "stars": 35703,
    "language": "Go",
    "topics": [
     "github",
@@ -27478,7 +27479,7 @@
    "upstream_url": "https://github.com/cporter202/API-mega-list",
    "upstream_deleted": false,
    "description": "This GitHub repo is a powerhouse collection of APIs you can start using immediately to build everything from simple automations to full-scale applications. One of the most valuable API lists on GitHub—period. 💪",
-   "stars": 8608,
+   "stars": 8611,
    "language": "JavaScript",
    "topics": [
     "ai-tools",
@@ -27656,7 +27657,7 @@
    "upstream_url": "https://github.com/FareedKhan-dev/all-agentic-architectures",
    "upstream_deleted": false,
    "description": "35 production-grade agentic AI architectures (Reflexion, LATS, GraphRAG, MemGPT, Voyager, BrowserAgent, ...) — a Python library and runnable textbook with multi-provider LLM support and a 17-task benchmark leaderboard.",
-   "stars": 4824,
+   "stars": 4825,
    "language": "Jupyter Notebook",
    "topics": [
     "agentic-ai",
@@ -28003,7 +28004,7 @@
    "upstream_url": "https://github.com/EbookFoundation/free-programming-books",
    "upstream_deleted": false,
    "description": ":books: Freely available programming books",
-   "stars": 404669,
+   "stars": 404705,
    "language": "Python",
    "topics": [
     "books",
@@ -28088,7 +28089,7 @@
    "upstream_url": "https://github.com/gregorojstersek/resources-to-become-a-great-engineering-leader",
    "upstream_deleted": false,
    "description": "List of books, blogs, newsletters and people!",
-   "stars": 7793,
+   "stars": 7798,
    "language": null,
    "topics": [],
    "pushed_at": "2026-11-18T13:47:16Z",
@@ -28163,7 +28164,7 @@
    "upstream_url": "https://github.com/jwasham/coding-interview-university",
    "upstream_deleted": false,
    "description": "A complete computer science study plan to become a software engineer.",
-   "stars": 366404,
+   "stars": 366439,
    "language": null,
    "topics": [
     "algorithm",
@@ -28255,7 +28256,7 @@
    "upstream_url": "https://github.com/yangshun/tech-interview-handbook",
    "upstream_deleted": false,
    "description": "Curated coding interview preparation materials for busy software engineers",
-   "stars": 144272,
+   "stars": 144292,
    "language": "TypeScript",
    "topics": [
     "algorithm",
@@ -28269,7 +28270,7 @@
     "interview-questions",
     "system-design"
    ],
-   "pushed_at": "2027-01-01T01:30:10Z",
+   "pushed_at": "2027-01-02T05:13:13Z",
    "archived": false,
    "license": "MIT",
    "homepage": "https://www.techinterviewhandbook.org",
@@ -28346,7 +28347,7 @@
    "upstream_url": "https://github.com/crewAIInc/crewAI",
    "upstream_deleted": false,
    "description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
-   "stars": 62462,
+   "stars": 62493,
    "language": "Python",
    "topics": [
     "agents",
@@ -28355,7 +28356,7 @@
     "aiagentframework",
     "llms"
    ],
-   "pushed_at": "2026-12-31T16:48:46Z",
+   "pushed_at": "2027-01-02T06:42:56Z",
    "archived": false,
    "license": "MIT",
    "homepage": "https://crewai.com",
@@ -28438,7 +28439,7 @@
    "upstream_url": "https://github.com/kevinwatt/yt-dlp-mcp",
    "upstream_deleted": false,
    "description": "A Model Context Protocol (MCP) server that bridges Video & Audio content with Large Language Models using yt-dlp.",
-   "stars": 335,
+   "stars": 336,
    "language": "TypeScript",
    "topics": [],
    "pushed_at": "2026-10-29T05:31:43Z",
@@ -28688,7 +28689,7 @@
    "upstream_url": "https://github.com/microsoft/fara",
    "upstream_deleted": false,
    "description": "Fara1.5 – A family of frontier computer use agent models",
-   "stars": 6267,
+   "stars": 6266,
    "language": "Python",
    "topics": [
     "agent",
@@ -28772,7 +28773,7 @@
    "upstream_url": "https://github.com/karpathy/llm-council",
    "upstream_deleted": false,
    "description": "LLM Council works together to answer your hardest questions",
-   "stars": 28092,
+   "stars": 28130,
    "language": "Python",
    "topics": [],
    "pushed_at": "2025-11-22T23:35:21Z",
@@ -28921,7 +28922,7 @@
    "upstream_url": "https://github.com/run-llama/llama_index",
    "upstream_deleted": false,
    "description": "LlamaIndex is the document processing platform for AI",
-   "stars": 53427,
+   "stars": 53437,
    "language": "Python",
    "topics": [
     "agents",
@@ -28935,7 +28936,7 @@
     "rag",
     "vector-database"
    ],
-   "pushed_at": "2026-12-30T00:48:31Z",
+   "pushed_at": "2027-01-02T10:16:58Z",
    "archived": false,
    "license": "MIT",
    "homepage": "https://developers.llamaindex.ai",
@@ -29021,7 +29022,7 @@
    "upstream_url": "https://github.com/google-gemini/gemini-cli",
    "upstream_deleted": false,
    "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
-   "stars": 110513,
+   "stars": 110537,
    "language": "TypeScript",
    "topics": [
     "ai",
@@ -29032,7 +29033,7 @@
     "mcp-client",
     "mcp-server"
    ],
-   "pushed_at": "2027-01-01T01:59:53Z",
+   "pushed_at": "2027-01-02T01:34:34Z",
    "archived": false,
    "license": "Apache-2.0",
    "homepage": "https://geminicli.com",
@@ -29108,10 +29109,10 @@
    "upstream_url": "https://github.com/modelcontextprotocol/servers",
    "upstream_deleted": false,
    "description": "Model Context Protocol Reference Servers",
-   "stars": 93354,
+   "stars": 93385,
    "language": "TypeScript",
    "topics": [],
-   "pushed_at": "2026-12-31T05:07:41Z",
+   "pushed_at": "2027-01-01T21:21:38Z",
    "archived": false,
    "license": "NOASSERTION",
    "homepage": "https://modelcontextprotocol.io",
@@ -29460,7 +29461,7 @@
    "upstream_url": "https://github.com/microsoft/autogen",
    "upstream_deleted": false,
    "description": "A programming framework for agentic AI",
-   "stars": 62030,
+   "stars": 62034,
    "language": "Python",
    "topics": [
     "agentic",
@@ -29551,7 +29552,7 @@
    "upstream_url": "https://github.com/rasbt/LLMs-from-scratch",
    "upstream_deleted": false,
    "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
-   "stars": 110883,
+   "stars": 110942,
    "language": "Jupyter Notebook",
    "topics": [
     "ai",
@@ -29650,7 +29651,7 @@
    "upstream_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
    "upstream_deleted": false,
    "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-   "stars": 150224,
+   "stars": 150321,
    "language": "Python",
    "topics": [
     "agents",
@@ -29658,7 +29659,7 @@
     "python",
     "rag"
    ],
-   "pushed_at": "2027-01-01T06:41:29Z",
+   "pushed_at": "2027-01-02T08:01:32Z",
    "archived": false,
    "license": "Apache-2.0",
    "homepage": "https://x.com/Saboo_Shubham_",
@@ -29756,7 +29757,7 @@
     "efcore",
     "tutorials"
    ],
-   "pushed_at": "2027-01-01T11:14:11Z",
+   "pushed_at": "2027-01-02T11:14:51Z",
    "archived": false,
    "license": "MIT",
    "homepage": "https://code-maze.com",

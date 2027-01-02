@@ -15,7 +15,7 @@
     "full_name": "sauravpanda/BrowserAI",
     "url": "https://github.com/sauravpanda/BrowserAI",
     "description": "Run local LLMs like llama, deepseek-distill, kokoro and more inside your browser",
-    "stars": 1455,
+    "stars": 1456,
     "forks": 136,
     "watchers": 8,
     "open_issues": 24,
@@ -41,7 +41,7 @@
   },
   "meta": {
     "discovered_at": "2026-08-18T02:13:42Z",
-    "metadata_refreshed_at": "2026-12-23T13:59:26Z",
+    "metadata_refreshed_at": "2027-01-02T13:54:05Z",
     "signals": [
       "gh-actions",
       "nextjs",
